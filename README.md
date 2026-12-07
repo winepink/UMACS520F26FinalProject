@@ -10,11 +10,15 @@ We replicated [TypeCare](https://prl.korea.ac.kr/papers/icse26typecare.pdf) on t
 
 ![Accuracy gains for TIGER, TypeGen and both TypeT5 evaluation units](replication/results/slide-graphs/accuracy-gains.png)
 
-### Which component helped most?
+### Was each model’s first guess more accurate with re-ranking, augmentation, or both?
+
+Re-ranking changes the order of the types a model already suggests. Augmentation adds candidate types from the surrounding code. We compared how often the first suggestion exactly matched the benchmark type under each setting (Top-1 accuracy).
+
+In the paper, using both steps gave the best result for all three models. In our runs, **both steps worked best for TIGER (81.28%) and TypeT5 (80.04%)**. **TypeGen did best with augmentation alone (76.18%)**, 6.36 percentage points higher than using both steps (69.82%).
 
 ![Top-1 accuracy for re-ranking, augmentation and both](replication/results/slide-graphs/ablation-top1.png)
 
-TypeGen reached 76.18% Top-1 accuracy with augmentation alone and 69.82% with both components. In all three ablation charts, TypeT5 “Both” reuses the earlier full replication.
+The separate TypeT5 run with both steps was interrupted, so the “Both” scores for TypeT5 in all three charts come from the earlier full run.
 
 <details>
 <summary>Model-by-model results and Top-3 / Top-5 ablations</summary>
