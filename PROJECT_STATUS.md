@@ -7,7 +7,7 @@ Before submission: rehearse the seven-minute talk, incorporate TA feedback, add 
 
 ## Prepared files
 
-- The December 7 results presentation and PDF have 13 slides. Embedded notes and the rehearsal script are timed to 6:55.
+- The December 7 results presentation and PDF have 13 slides.
 - Editable Word report and six-page report PDF in report/. Five pages are main text and one is references. No contributions section, per the team's current request.
 - [Private GitHub repository](https://github.com/winepink/UMACS520F26FinalProject) with original experiment code, cleaned notebook, saved execution outputs, recovery scripts, measured tables and the figure. Copy of the unmodified notebook and supporting downloads stays in local-materials/, excluded from version control.
 - Verified every measured ablation score against its completed log or designated reused measurement. Rebuilt tables and figure locally. No full experiments were launched during packaging.

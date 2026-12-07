@@ -1,7 +1,5 @@
-import fs from 'node:fs/promises';
 import {PresentationFile,FileBlob} from '@oai/artifact-tool';
 const p=await PresentationFile.importPptx(await FileBlob.load('presentation/source/dec05.pptx'));
-const notes=(await fs.readFile('presentation/speaker_notes.md','utf8')).split(/^## /m).slice(1);
 const edits=[
 {8:'TypeCare raised first-choice accuracy on all three models. On TIGER it fixed 403 first choices and lost 40.',28:'Components',29:'Which component improves the first suggestion?'},
 {22:'Benchmarks',24:'3 models',25:'Two Python benchmarks',27:'Full evaluation sets'},
@@ -14,6 +12,5 @@ for(const [i,s] of p.slides.items.entries()){
  for(const [key,value] of Object.entries(edits[i])){
   const sh=s.shapes.items[Number(key)]; console.log(i+1,key,sh.text.toString().slice(0,35),'->',value.slice(0,35));sh.text.replace(sh.text.toString(),value);
  }
- s.speakerNotes.text=notes[i].trim()+'\n\nEvidence: executed notebook cells '+['19, 22, 25, 32, 44','4–16, 39–44','19','16, 32','41–44','44','12, 22, 25','50–54','19, 22, 25, 44, 54'][i]+'. Paper: https://doi.org/10.1145/3744916.3773213';
 }
 await (await PresentationFile.exportPptx(p)).save(process.argv[2] || 'presentation/rebuilt.pptx')
