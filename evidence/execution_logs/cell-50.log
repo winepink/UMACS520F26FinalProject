@@ -1,0 +1,410 @@
+Starting: Tiger ReRank
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model Tiger --mode ReRank
+Configuration: Tiger ReRank {'STATIC_ANALYSIS': True, 'CONTEXT_SCORE': True, 'CONTEXT_CANDIDATE': False} USE_CACHE=False
+16:42:39 - INFO - Loading Tiger transformed prediction results...
+16:42:39 - INFO - Tiger transformed prediction results loaded: 2687 projects
+16:42:39 - INFO - (1/2687) Processing 10sr/trigger
+16:42:40 - INFO - (1001/2687) Processing cympfh/fastcnn
+16:42:41 - INFO - (2001/2687) Processing raiden-network/raiden-contracts
+Released problems: 2687
+Loaded problems: 2687
+Missing examples: 0
+Extra examples: 0
+Benchmark examples matched successfully.
+Released baseline: {'1': 67.81, '3': 77.97, '5': 80.16}
+Loaded baseline: {'1': 67.81, '3': 77.97, '5': 80.16}
+Top-1 baseline difference: +0.00 pp
+Top-3 baseline difference: +0.00 pp
+Top-5 baseline difference: +0.00 pp
+Running 2687 full benchmark cases, 2687 evaluated annotations
+16:42:42 - INFO - (1/2687) Processing...
+16:48:59 - INFO - (501/2687) Processing...
+16:54:31 - INFO - (1001/2687) Processing...
+16:59:04 - INFO - (1501/2687) Processing...
+17:03:27 - INFO - (2001/2687) Processing...
+17:10:28 - INFO - (2501/2687) Processing...
+
+Saved: /content/vas_typecare_results/ablations/tiger_rerank.json
+Completed: 2687 / 2687
+Top-1: 67.81% -> 77.19% (+9.38 pp)
+Top-3: 77.97% -> 81.73% (+3.76 pp)
+Top-5: 80.16% -> 82.29% (+2.13 pp)
+
+Starting: Tiger Augment
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model Tiger --mode Augment
+status_0.py
+18:34:12 - DEBUG - Run static analysis for tests/detect_related_tweet/test_related_tweet_detector_0.py
+18:34:15 - DEBUG - Run static analysis for tests/testlibraries/fixturefilehandlerfortest/file_paths_for_test_0.py
+18:34:19 - DEBUG - Run static analysis for bench/dataclasses_class_0.py
+18:34:21 - DEBUG - Run static analysis for n26stats/money_0.py
+18:34:23 - DEBUG - Run static analysis for aiko/request_0.py
+18:34:23 - DEBUG - Run static analysis for aiko/request_1.py
+18:34:30 - DEBUG - Run static analysis for aiko/request_1.py
+18:34:30 - DEBUG - Run static analysis for aiko/request_0.py
+18:34:33 - DEBUG - Run static analysis for aiko/request_2.py
+18:34:35 - DEBUG - Run static analysis for aiko/utils_0.py
+18:34:38 - DEBUG - Run static analysis for adventure_anywhere/game_0.py
+18:34:40 - DEBUG - Run static analysis for sms_adventure/handler_0.py
+18:34:42 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+18:34:43 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+18:34:43 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_1.py
+18:34:46 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+18:34:47 - DEBUG - Run static analysis for front/delivery/aws_lambda/spotify_access_token_0.py
+18:34:48 - DEBUG - Run static analysis for front/delivery/graphql/util_0.py
+18:34:50 - DEBUG - Run static analysis for front/use_listens_0.py
+18:34:50 - DEBUG - Run static analysis for front/use_listens_1.py
+18:34:53 - DEBUG - Run static analysis for front/use_listens_0.py
+18:34:53 - DEBUG - Run static analysis for front/use_listens_1.py
+18:34:55 - DEBUG - Run static analysis for front/use_listens_0.py
+18:34:56 - DEBUG - Run static analysis for front/use_listens_0.py
+18:34:57 - DEBUG - Run static analysis for front/use_listens_0.py
+18:34:58 - DEBUG - Run static analysis for playlists/abc/music_gateway_0.py
+18:35:01 - DEBUG - Run static analysis for aoc2018/day15_1.py
+18:35:01 - DEBUG - Run static analysis for aoc2018/day15_0.py
+18:35:05 - DEBUG - Run static analysis for aoc2018/day15_2.py
+18:35:07 - DEBUG - Run static analysis for aoc2018/day15_1.py
+18:35:07 - DEBUG - Run static analysis for aoc2018/day15_0.py
+18:35:09 - DEBUG - Run static analysis for aoc2018/day15_1.py
+18:35:09 - DEBUG - Run static analysis for aoc2018/day15_0.py
+18:35:12 - DEBUG - Run static analysis for aoc2018/day15_2.py
+18:35:14 - DEBUG - Run static analysis for aoc2018/day17_0.py
+18:35:14 - DEBUG - Run static analysis for aoc2018/day17_1.py
+18:35:18 - DEBUG - Run static analysis for aoc2018/day17_0.py
+18:35:20 - DEBUG - Run static analysis for aoc2018/day17_0.py
+18:35:22 - DEBUG - Run static analysis for aoc2018/day21_0.py
+18:35:23 - DEBUG - Run static analysis for aoc2018/day21_0.py
+18:35:25 - DEBUG - Run static analysis for home_encrypt/main_0.py
+18:35:27 - DEBUG - Run static analysis for network_simulator/OrganList_0.py
+18:35:30 - DEBUG - Run static analysis for zulip_bots/zulip_bots/bots/incident/incident_0.py
+18:35:36 - DEBUG - Run static analysis for corporate/models_0.py
+18:35:36 - DEBUG - Run static analysis for corporate/models_1.py
+18:35:38 - DEBUG - Run static analysis for corporate/models_2.py
+18:35:44 - DEBUG - Run static analysis for zerver/migrations/0143_realm_bot_creation_policy_0.py
+18:35:45 - DEBUG - Run static analysis for zerver/migrations/0248_userprofile_role_start_0.py
+18:35:48 - DEBUG - Run static analysis for zerver/views/realm_0.py
+18:35:51 - DEBUG - Run static analysis for zerver/views/realm_0.py
+18:35:51 - DEBUG - Run static analysis for zerver/views/realm_1.py
+18:35:57 - DEBUG - Run static analysis for zerver/views/upload_0.py
+18:36:00 - DEBUG - Run static analysis for zerver/views/upload_0.py
+18:36:00 - DEBUG - Run static analysis for zerver/views/upload_1.py
+18:36:02 - DEBUG - Run static analysis for zerver/views/upload_2.py
+18:36:05 - DEBUG - Run static analysis for zerver/views/upload_0.py
+18:36:05 - DEBUG - Run static analysis for zerver/views/upload_1.py
+18:36:10 - DEBUG - Run static analysis for zerver/views/user_settings_1.py
+18:36:10 - DEBUG - Run static analysis for zerver/views/user_settings_0.py
+18:36:16 - DEBUG - Run static analysis for zerver/webhooks/circleci/view_1.py
+18:36:16 - DEBUG - Run static analysis for zerver/webhooks/circleci/view_0.py
+18:36:20 - DEBUG - Run static analysis for zerver/webhooks/circleci/view_2.py
+18:36:22 - DEBUG - Run static analysis for zerver/webhooks/hellosign/view_0.py
+18:36:22 - DEBUG - Run static analysis for zerver/webhooks/hellosign/view_1.py
+18:36:24 - DEBUG - Run static analysis for zerver/webhooks/hellosign/view_2.py
+18:36:27 - DEBUG - Run static analysis for zerver/webhooks/papertrail/view_0.py
+18:36:27 - DEBUG - Run static analysis for zerver/webhooks/papertrail/view_1.py
+18:36:31 - DEBUG - Run static analysis for zerver/webhooks/papertrail/view_2.py
+18:36:33 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_0.py
+18:36:33 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_1.py
+18:36:35 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_2.py
+18:36:38 - DEBUG - Run static analysis for app/files_0.py
+
+Saved: /content/vas_typecare_results/ablations/tiger_augment.json
+Completed: 2687 / 2687
+Top-1: 67.81% -> 78.82% (+11.01 pp)
+Top-3: 77.97% -> 87.53% (+9.56 pp)
+Top-5: 80.16% -> 88.76% (+8.60 pp)
+
+Starting: Tiger Both
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model Tiger --mode Both
+ed_tweet/test_related_tweet_detector_0.py
+20:34:31 - DEBUG - Run static analysis for tests/testlibraries/fixturefilehandlerfortest/file_paths_for_test_0.py
+20:34:36 - DEBUG - Run static analysis for bench/dataclasses_class_0.py
+20:34:39 - DEBUG - Run static analysis for n26stats/money_0.py
+20:34:43 - DEBUG - Run static analysis for aiko/request_0.py
+20:34:43 - DEBUG - Run static analysis for aiko/request_1.py
+20:34:53 - DEBUG - Run static analysis for aiko/request_1.py
+20:34:53 - DEBUG - Run static analysis for aiko/request_0.py
+20:34:56 - DEBUG - Run static analysis for aiko/request_2.py
+20:34:59 - DEBUG - Run static analysis for aiko/utils_0.py
+20:35:01 - DEBUG - Run static analysis for adventure_anywhere/game_0.py
+20:35:05 - DEBUG - Run static analysis for sms_adventure/handler_0.py
+20:35:08 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+20:35:11 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_1.py
+20:35:11 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+20:35:14 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+20:35:16 - DEBUG - Run static analysis for front/delivery/aws_lambda/spotify_access_token_0.py
+20:35:18 - DEBUG - Run static analysis for front/delivery/graphql/util_0.py
+20:35:20 - DEBUG - Run static analysis for front/use_listens_1.py
+20:35:20 - DEBUG - Run static analysis for front/use_listens_0.py
+20:35:23 - DEBUG - Run static analysis for front/use_listens_1.py
+20:35:23 - DEBUG - Run static analysis for front/use_listens_0.py
+20:35:27 - DEBUG - Run static analysis for front/use_listens_0.py
+20:35:29 - DEBUG - Run static analysis for front/use_listens_0.py
+20:35:31 - DEBUG - Run static analysis for front/use_listens_0.py
+20:35:33 - DEBUG - Run static analysis for playlists/abc/music_gateway_0.py
+20:35:38 - DEBUG - Run static analysis for aoc2018/day15_1.py
+20:35:38 - DEBUG - Run static analysis for aoc2018/day15_0.py
+20:35:41 - DEBUG - Run static analysis for aoc2018/day15_2.py
+20:35:44 - DEBUG - Run static analysis for aoc2018/day15_0.py
+20:35:44 - DEBUG - Run static analysis for aoc2018/day15_1.py
+20:35:47 - DEBUG - Run static analysis for aoc2018/day15_0.py
+20:35:47 - DEBUG - Run static analysis for aoc2018/day15_1.py
+20:35:49 - DEBUG - Run static analysis for aoc2018/day15_2.py
+20:35:52 - DEBUG - Run static analysis for aoc2018/day17_0.py
+20:35:52 - DEBUG - Run static analysis for aoc2018/day17_1.py
+20:35:56 - DEBUG - Run static analysis for aoc2018/day17_0.py
+20:35:59 - DEBUG - Run static analysis for aoc2018/day17_0.py
+20:36:02 - DEBUG - Run static analysis for aoc2018/day21_0.py
+20:36:05 - DEBUG - Run static analysis for aoc2018/day21_0.py
+20:36:07 - DEBUG - Run static analysis for home_encrypt/main_0.py
+20:36:10 - DEBUG - Run static analysis for network_simulator/OrganList_0.py
+20:36:12 - DEBUG - Run static analysis for network_simulator/OrganList_0.py
+20:36:15 - DEBUG - Run static analysis for zulip_bots/zulip_bots/bots/incident/incident_0.py
+20:36:30 - DEBUG - Run static analysis for corporate/models_1.py
+20:36:30 - DEBUG - Run static analysis for corporate/models_0.py
+20:36:32 - DEBUG - Run static analysis for corporate/models_2.py
+20:36:58 - DEBUG - Run static analysis for zerver/migrations/0143_realm_bot_creation_policy_0.py
+20:37:06 - DEBUG - Run static analysis for zerver/migrations/0248_userprofile_role_start_0.py
+20:37:49 - DEBUG - Run static analysis for zerver/views/realm_0.py
+20:37:58 - DEBUG - Run static analysis for zerver/views/realm_0.py
+20:37:58 - DEBUG - Run static analysis for zerver/views/realm_1.py
+20:38:15 - DEBUG - Run static analysis for zerver/views/upload_0.py
+20:38:22 - DEBUG - Run static analysis for zerver/views/upload_1.py
+20:38:22 - DEBUG - Run static analysis for zerver/views/upload_0.py
+20:38:25 - DEBUG - Run static analysis for zerver/views/upload_2.py
+20:38:32 - DEBUG - Run static analysis for zerver/views/upload_0.py
+20:38:32 - DEBUG - Run static analysis for zerver/views/upload_1.py
+20:38:46 - DEBUG - Run static analysis for zerver/views/user_settings_1.py
+20:38:46 - DEBUG - Run static analysis for zerver/views/user_settings_0.py
+20:39:02 - DEBUG - Run static analysis for zerver/webhooks/circleci/view_1.py
+20:39:02 - DEBUG - Run static analysis for zerver/webhooks/circleci/view_0.py
+20:39:04 - DEBUG - Run static analysis for zerver/webhooks/circleci/view_2.py
+20:39:11 - DEBUG - Run static analysis for zerver/webhooks/hellosign/view_0.py
+20:39:12 - DEBUG - Run static analysis for zerver/webhooks/hellosign/view_1.py
+20:39:14 - DEBUG - Run static analysis for zerver/webhooks/hellosign/view_2.py
+20:39:22 - DEBUG - Run static analysis for zerver/webhooks/papertrail/view_0.py
+20:39:22 - DEBUG - Run static analysis for zerver/webhooks/papertrail/view_1.py
+20:39:25 - DEBUG - Run static analysis for zerver/webhooks/papertrail/view_2.py
+20:39:34 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_0.py
+20:39:34 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_1.py
+20:39:36 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_2.py
+20:39:47 - DEBUG - Run static analysis for app/files_0.py
+
+Saved: /content/vas_typecare_results/ablations/tiger_both.json
+Completed: 2687 / 2687
+Top-1: 67.81% -> 81.28% (+13.47 pp)
+Top-3: 77.97% -> 86.45% (+8.48 pp)
+Top-5: 80.16% -> 88.35% (+8.19 pp)
+
+Starting: TypeGen ReRank
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeGen --mode ReRank
+Configuration: TypeGen ReRank {'STATIC_ANALYSIS': True, 'CONTEXT_SCORE': True, 'CONTEXT_CANDIDATE': False} USE_CACHE=False
+20:40:07 - INFO - Loading TypeGen transformed prediction results...
+20:40:07 - INFO - TypeGen transformed prediction results loaded: 2687 projects
+20:40:07 - INFO - (1/2687) Processing 10sr/trigger
+20:40:08 - INFO - (1001/2687) Processing cympfh/fastcnn
+20:40:09 - INFO - (2001/2687) Processing raiden-network/raiden-contracts
+Released problems: 2687
+Loaded problems: 2687
+Missing examples: 0
+Extra examples: 0
+Benchmark examples matched successfully.
+Released baseline: {'1': 65.39, '3': 73.43, '5': 75.03}
+Loaded baseline: {'1': 65.39, '3': 73.43, '5': 75.03}
+Top-1 baseline difference: +0.00 pp
+Top-3 baseline difference: +0.00 pp
+Top-5 baseline difference: +0.00 pp
+Running 2687 full benchmark cases, 2687 evaluated annotations
+20:40:10 - INFO - (1/2687) Processing...
+20:44:22 - INFO - (501/2687) Processing...
+20:47:13 - INFO - (1001/2687) Processing...
+20:49:40 - INFO - (1501/2687) Processing...
+20:51:56 - INFO - (2001/2687) Processing...
+20:55:46 - INFO - (2501/2687) Processing...
+
+Saved: /content/vas_typecare_results/ablations/typegen_rerank.json
+Completed: 2636 / 2687
+Top-1: 65.39% -> 64.76% (-0.63 pp)
+Top-3: 73.43% -> 73.28% (-0.15 pp)
+Top-5: 75.03% -> 75.14% (+0.11 pp)
+
+Starting: TypeGen Augment
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeGen --mode Augment
+ic analysis for neuralmonkey/checking_0.py
+21:35:29 - DEBUG - Run static analysis for src/conduit/comment/tests/test_comment_model_0.py
+21:35:31 - DEBUG - Run static analysis for draco/js_0.py
+21:35:31 - DEBUG - Run static analysis for draco/js_1.py
+21:35:34 - DEBUG - Run static analysis for draco/js_0.py
+21:35:34 - DEBUG - Run static analysis for draco/js_1.py
+21:35:37 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_0.py
+21:35:37 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_1.py
+21:35:39 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_2.py
+21:35:40 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_1.py
+21:35:40 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_0.py
+21:35:42 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_2.py
+21:35:43 - DEBUG - Run static analysis for ssa/bundle_0.py
+21:35:45 - DEBUG - Run static analysis for src/core_0.py
+21:37:32 - DEBUG - Run static analysis for windowsbuild/MSVC2017/python/3.7.7/Lib/site-packages/Sphinx-2.2.1-py3.7.egg/sphinx/environment/__init___0.py
+21:37:33 - DEBUG - Run static analysis for windowsbuild/MSVC2017/python/3.7.7/Lib/site-packages/Sphinx-2.2.1-py3.7.egg/sphinx/environment/__init___1.py
+21:37:43 - DEBUG - Run static analysis for strava_flow/api/strava/apis/activities_api_0.py
+21:37:44 - DEBUG - Run static analysis for strava_flow/api/strava/apis/activities_api_0.py
+21:37:47 - DEBUG - Run static analysis for markyp_bootstrap4/tabs_0.py
+21:37:47 - DEBUG - Run static analysis for markyp_bootstrap4/tabs_1.py
+21:37:48 - DEBUG - Run static analysis for markyp_bootstrap4/tabs_2.py
+21:37:50 - DEBUG - Run static analysis for markyp/elements_1.py
+21:37:50 - DEBUG - Run static analysis for markyp/elements_0.py
+21:37:54 - DEBUG - Run static analysis for wemake_python_styleguide/compat/functions_0.py
+21:37:54 - DEBUG - Run static analysis for wemake_python_styleguide/compat/functions_1.py
+21:37:56 - DEBUG - Run static analysis for wemake_python_styleguide/compat/functions_2.py
+21:37:57 - DEBUG - Run static analysis for wemake_python_styleguide/logic/tree/classes_1.py
+21:37:57 - DEBUG - Run static analysis for wemake_python_styleguide/logic/tree/classes_0.py
+21:38:01 - DEBUG - Run static analysis for wemake_python_styleguide/violations/base_0.py
+21:38:03 - DEBUG - Run static analysis for intervallum/box_functions_0.py
+21:38:05 - DEBUG - Run static analysis for src/celery_farmer/broker_0.py
+21:38:07 - DEBUG - Run static analysis for lotrpc/msgpack/rpc_0.py
+21:38:08 - DEBUG - Run static analysis for config-server/configserver/StatisticQueryier_0.py
+21:38:10 - DEBUG - Run static analysis for 445_add_two_numbers_II/solution_0.py
+21:38:13 - DEBUG - Run static analysis for data_structures/binary_tree/treap_0.py
+21:38:15 - DEBUG - Run static analysis for docs/examples/enums_0.py
+21:38:15 - DEBUG - Run static analysis for docs/examples/enums_1.py
+21:38:17 - DEBUG - Run static analysis for preacher/core/scenario/util/concurrency_0.py
+21:38:24 - DEBUG - Run static analysis for aiko/request_0.py
+21:38:24 - DEBUG - Run static analysis for aiko/request_1.py
+21:38:27 - DEBUG - Run static analysis for aiko/request_2.py
+21:38:29 - DEBUG - Run static analysis for aiko/utils_0.py
+21:38:31 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+21:38:33 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+21:38:33 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_1.py
+21:38:36 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+21:38:37 - DEBUG - Run static analysis for front/delivery/aws_lambda/spotify_access_token_0.py
+21:38:39 - DEBUG - Run static analysis for front/use_listens_0.py
+21:38:39 - DEBUG - Run static analysis for front/use_listens_1.py
+21:38:41 - DEBUG - Run static analysis for front/use_listens_0.py
+21:38:41 - DEBUG - Run static analysis for front/use_listens_1.py
+21:38:43 - DEBUG - Run static analysis for aoc2018/day15_1.py
+21:38:43 - DEBUG - Run static analysis for aoc2018/day15_0.py
+21:38:46 - DEBUG - Run static analysis for aoc2018/day15_2.py
+21:38:49 - DEBUG - Run static analysis for aoc2018/day15_0.py
+21:38:49 - DEBUG - Run static analysis for aoc2018/day15_1.py
+21:38:51 - DEBUG - Run static analysis for aoc2018/day15_2.py
+21:38:53 - DEBUG - Run static analysis for aoc2018/day17_1.py
+21:38:53 - DEBUG - Run static analysis for aoc2018/day17_0.py
+21:38:56 - DEBUG - Run static analysis for aoc2018/day17_0.py
+21:38:58 - DEBUG - Run static analysis for aoc2018/day21_0.py
+21:39:00 - DEBUG - Run static analysis for aoc2018/day21_0.py
+21:39:03 - DEBUG - Run static analysis for zulip_bots/zulip_bots/bots/incident/incident_0.py
+21:39:09 - DEBUG - Run static analysis for corporate/models_0.py
+21:39:09 - DEBUG - Run static analysis for corporate/models_1.py
+21:39:12 - DEBUG - Run static analysis for corporate/models_2.py
+21:39:18 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_0.py
+21:39:18 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_1.py
+21:39:21 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_2.py
+
+Saved: /content/vas_typecare_results/ablations/typegen_augment.json
+Completed: 2636 / 2687
+Top-1: 65.39% -> 76.18% (+10.79 pp)
+Top-3: 73.43% -> 82.36% (+8.93 pp)
+Top-5: 75.03% -> 83.62% (+8.59 pp)
+
+Starting: TypeGen Both
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeGen --mode Both
+ DEBUG - Run static analysis for src/conduit/comment/tests/test_comment_model_0.py
+22:23:50 - DEBUG - Run static analysis for draco/js_0.py
+22:23:50 - DEBUG - Run static analysis for draco/js_1.py
+22:23:53 - DEBUG - Run static analysis for draco/js_1.py
+22:23:53 - DEBUG - Run static analysis for draco/js_0.py
+22:23:57 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_1.py
+22:23:57 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_0.py
+22:23:58 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_2.py
+22:24:01 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_1.py
+22:24:01 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_0.py
+22:24:02 - DEBUG - Run static analysis for tracent/opentracing/binary_propagator_2.py
+22:24:04 - DEBUG - Run static analysis for ssa/bundle_0.py
+22:24:07 - DEBUG - Run static analysis for src/core_0.py
+22:24:09 - DEBUG - Run static analysis for src/core_0.py
+22:25:31 - DEBUG - Run static analysis for windowsbuild/MSVC2017/python/3.7.7/Lib/site-packages/Sphinx-2.2.1-py3.7.egg/sphinx/environment/__init___1.py
+22:25:31 - DEBUG - Run static analysis for windowsbuild/MSVC2017/python/3.7.7/Lib/site-packages/Sphinx-2.2.1-py3.7.egg/sphinx/environment/__init___0.py
+22:25:42 - DEBUG - Run static analysis for strava_flow/api/strava/apis/activities_api_0.py
+22:25:44 - DEBUG - Run static analysis for strava_flow/api/strava/apis/activities_api_0.py
+22:25:48 - DEBUG - Run static analysis for markyp_bootstrap4/tabs_0.py
+22:25:48 - DEBUG - Run static analysis for markyp_bootstrap4/tabs_1.py
+22:25:49 - DEBUG - Run static analysis for markyp_bootstrap4/tabs_2.py
+22:25:53 - DEBUG - Run static analysis for markyp/elements_1.py
+22:25:53 - DEBUG - Run static analysis for markyp/elements_0.py
+22:25:57 - DEBUG - Run static analysis for wemake_python_styleguide/compat/functions_0.py
+22:25:57 - DEBUG - Run static analysis for wemake_python_styleguide/compat/functions_1.py
+22:25:59 - DEBUG - Run static analysis for wemake_python_styleguide/compat/functions_2.py
+22:26:01 - DEBUG - Run static analysis for wemake_python_styleguide/logic/tree/classes_1.py
+22:26:01 - DEBUG - Run static analysis for wemake_python_styleguide/logic/tree/classes_0.py
+22:26:04 - DEBUG - Run static analysis for wemake_python_styleguide/violations/base_0.py
+22:26:07 - DEBUG - Run static analysis for intervallum/box_functions_0.py
+22:26:11 - DEBUG - Run static analysis for src/celery_farmer/broker_0.py
+22:26:13 - DEBUG - Run static analysis for lotrpc/msgpack/rpc_0.py
+22:26:15 - DEBUG - Run static analysis for config-server/configserver/StatisticQueryier_0.py
+22:26:16 - DEBUG - Run static analysis for 445_add_two_numbers_II/solution_0.py
+22:26:19 - DEBUG - Run static analysis for data_structures/binary_tree/treap_0.py
+22:26:21 - DEBUG - Run static analysis for docs/examples/enums_1.py
+22:26:21 - DEBUG - Run static analysis for docs/examples/enums_0.py
+22:26:24 - DEBUG - Run static analysis for preacher/core/scenario/util/concurrency_0.py
+22:26:32 - DEBUG - Run static analysis for aiko/request_1.py
+22:26:32 - DEBUG - Run static analysis for aiko/request_0.py
+22:26:36 - DEBUG - Run static analysis for aiko/request_2.py
+22:26:38 - DEBUG - Run static analysis for aiko/utils_0.py
+22:26:40 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+22:26:42 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+22:26:42 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_1.py
+22:26:44 - DEBUG - Run static analysis for front/delivery/aws_lambda/graphql_0.py
+22:26:46 - DEBUG - Run static analysis for front/delivery/aws_lambda/spotify_access_token_0.py
+22:26:48 - DEBUG - Run static analysis for front/use_listens_0.py
+22:26:48 - DEBUG - Run static analysis for front/use_listens_1.py
+22:26:50 - DEBUG - Run static analysis for front/use_listens_0.py
+22:26:50 - DEBUG - Run static analysis for front/use_listens_1.py
+22:26:54 - DEBUG - Run static analysis for aoc2018/day15_0.py
+22:26:54 - DEBUG - Run static analysis for aoc2018/day15_1.py
+22:26:56 - DEBUG - Run static analysis for aoc2018/day15_2.py
+22:26:59 - DEBUG - Run static analysis for aoc2018/day15_1.py
+22:26:59 - DEBUG - Run static analysis for aoc2018/day15_0.py
+22:27:02 - DEBUG - Run static analysis for aoc2018/day15_2.py
+22:27:04 - DEBUG - Run static analysis for aoc2018/day17_0.py
+22:27:04 - DEBUG - Run static analysis for aoc2018/day17_1.py
+22:27:07 - DEBUG - Run static analysis for aoc2018/day17_0.py
+22:27:09 - DEBUG - Run static analysis for aoc2018/day21_0.py
+22:27:11 - DEBUG - Run static analysis for aoc2018/day21_0.py
+22:27:39 - DEBUG - Run static analysis for zulip_bots/zulip_bots/bots/incident/incident_0.py
+22:27:45 - DEBUG - Run static analysis for corporate/models_0.py
+22:27:45 - DEBUG - Run static analysis for corporate/models_1.py
+22:27:47 - DEBUG - Run static analysis for corporate/models_2.py
+22:28:00 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_1.py
+22:28:00 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_0.py
+22:28:02 - DEBUG - Run static analysis for zerver/webhooks/zapier/view_2.py
+
+Saved: /content/vas_typecare_results/ablations/typegen_both.json
+Completed: 2636 / 2687
+Top-1: 65.39% -> 69.82% (+4.43 pp)
+Top-3: 73.43% -> 80.28% (+6.85 pp)
+Top-5: 75.03% -> 82.66% (+7.63 pp)
+
+Starting: TypeT5 ReRank
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeT5 --mode ReRank
+Configuration: TypeT5 ReRank {'STATIC_ANALYSIS': True, 'CONTEXT_SCORE': True, 'CONTEXT_CANDIDATE': False} USE_CACHE=False
+22:28:27 - INFO - Loading TypeT5 transformed prediction results...
+22:28:27 - INFO - TypeT5 transformed prediction results loaded: 7547 projects
+22:28:27 - INFO - (1/7547) Processing ohjames__babies
+22:28:29 - INFO - (1001/7547) Processing marcosschroh__dataclasses-avroschema
+22:28:31 - INFO - (2001/7547) Processing everyclass__everyclass-server
+22:28:32 - INFO - (3001/7547) Processing kornicameister__axion
+22:28:33 - INFO - (4001/7547) Processing lucaswerkmeister__tool-quickcategories
+22:28:34 - INFO - (5001/7547) Processing albertyw__albertyw.com
+22:28:36 - INFO - (6001/7547) Processing basilisp-lang__basilisp
+22:28:37 - INFO - (7001/7547) Processing webrecorder__browsertrix
+Released problems: 7293
+Loaded problems: 7293
+Missing examples: 1226
+Extra examples: 1226
+Sample missing: [(('brettkromkamp__topic-db', 'src/topicdb/models/topic.py', 'Topic.__init__', ('identifier', 'instance_of', 'name', 'scope', 'language', '__RET__')), 1), (('brettkromkamp__topic-db', 'src/topicdb/models/topic.py', 'Topic.base_names', ('__RET__',)), 1), (('brettkromkamp__topic-db', 'src/topicdb/models/topic.py', 'Topic.occurrences', ('__RET__',)), 1), (('brettkromkamp__topic-db', 'src/topicdb/models/topic.py', 'Topic.first_base_name', ('__RET__',)), 1), (('brettkromkamp__topic-db', 'src/topicdb/models/topic.py', 'Topic.get_base_name', ('identifier', '__RET__')), 1)]
+Sample extra: [(('brettkromkamp__topic-db', 'topicdb/models/topic.py', 'Topic.__init__', ('identifier', 'instance_of', 'name', 'scope', 'language', '__RET__')), 1), (('brettkromkamp__topic-db', 'topicdb/models/topic.py', 'Topic.base_names', ('__RET__',)), 1), (('brettkromkamp__topic-db', 'topicdb/models/topic.py', 'Topic.occurrences', ('__RET__',)), 1), (('brettkromkamp__topic-db', 'topicdb/models/topic.py', 'Topic.first_base_name', ('__RET__',)), 1), (('brettkromkamp__topic-db', 'topicdb/models/topic.py', 'Topic.get_base_name', ('identifier', '__RET__')), 1)]
+Traceback (most recent call last):
+  File "/content/vas_typecare_results/replicate_ablation.py", line 320, in <module>
+    run(args.model, args.mode)
+  File "/content/vas_typecare_results/replicate_ablation.py", line 187, in run
+    raise ValueError(
+ValueError: Benchmark identities differ after path normalization.
+

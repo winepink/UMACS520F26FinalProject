@@ -1,0 +1,124 @@
+
+Starting: TypeT5 ReRank
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeT5 --mode ReRank
+Configuration: TypeT5 ReRank {'STATIC_ANALYSIS': True, 'CONTEXT_SCORE': True, 'CONTEXT_CANDIDATE': False} USE_CACHE=False
+22:41:08 - INFO - Loading TypeT5 transformed prediction results...
+22:41:08 - INFO - TypeT5 transformed prediction results loaded: 7547 projects
+22:41:08 - INFO - (1/7547) Processing ohjames__babies
+22:41:09 - INFO - (1001/7547) Processing marcosschroh__dataclasses-avroschema
+22:41:09 - INFO - (2001/7547) Processing everyclass__everyclass-server
+22:41:10 - INFO - (3001/7547) Processing kornicameister__axion
+22:41:10 - INFO - (4001/7547) Processing lucaswerkmeister__tool-quickcategories
+22:41:11 - INFO - (5001/7547) Processing albertyw__albertyw.com
+22:41:11 - INFO - (6001/7547) Processing basilisp-lang__basilisp
+22:41:12 - INFO - (7001/7547) Processing webrecorder__browsertrix
+Released problems: 7293
+Loaded problems: 7293
+Missing examples: 0
+Extra examples: 0
+Benchmark examples matched successfully.
+Released baseline: {'1': 71.36, '3': 77.18, '5': 78.91}
+Loaded baseline: {'1': 71.36, '3': 77.36, '5': 79.13}
+Top-1 baseline difference: +0.00 pp
+Top-3 baseline difference: +0.18 pp
+WARNING: Top-3 baseline differs from released results.
+Top-5 baseline difference: +0.22 pp
+WARNING: Top-5 baseline differs from released results.
+Running 7293 full benchmark cases, 15224 evaluated annotations
+22:41:14 - INFO - (1/7293) Processing...
+22:45:32 - INFO - (501/7293) Processing...
+22:48:28 - INFO - (1001/7293) Processing...
+22:51:42 - INFO - (1501/7293) Processing...
+22:55:00 - INFO - (2001/7293) Processing...
+22:59:00 - INFO - (2501/7293) Processing...
+23:02:10 - INFO - (3001/7293) Processing...
+23:05:28 - INFO - (3501/7293) Processing...
+23:08:17 - INFO - (4001/7293) Processing...
+23:11:51 - INFO - (4501/7293) Processing...
+23:16:35 - INFO - (5001/7293) Processing...
+23:36:03 - INFO - (5501/7293) Processing...
+23:54:51 - INFO - (6001/7293) Processing...
+00:21:01 - INFO - (6501/7293) Processing...
+00:26:05 - INFO - (7001/7293) Processing...
+Model loaded from file.
+
+Saved: /content/vas_typecare_results/ablations/typet5_rerank.json
+Completed: 7293 / 7293
+Top-1: 71.36% -> 77.99% (+6.63 pp)
+Top-3: 77.36% -> 79.89% (+2.53 pp)
+Top-5: 79.13% -> 80.33% (+1.20 pp)
+
+Completed: TypeT5 ReRank
+
+Starting: TypeT5 Augment
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeT5 --mode Augment
+atic analysis for tests/core/data/test_rst_repositoy_0.py
+05:35:56 - DEBUG - Run static analysis for tests/core/data/test_rst_repositoy_1.py
+05:35:57 - DEBUG - Run static analysis for tests/core/data/test_rst_repositoy_2.py
+05:35:58 - DEBUG - Run static analysis for tests/core/data/test_rst_task_repositoy_0.py
+05:35:58 - DEBUG - Run static analysis for tests/core/data/test_rst_task_repositoy_1.py
+05:36:00 - DEBUG - Run static analysis for tests/core/data/test_rst_task_repositoy_2.py
+05:36:01 - DEBUG - Run static analysis for tests/core/data/json/test_json_repository_0.py
+05:36:04 - DEBUG - Run static analysis for tests/core/data/json/test_json_repository_0.py
+05:36:05 - DEBUG - Run static analysis for tests/core/data/test_rst_classification_repositoy_0.py
+05:36:05 - DEBUG - Run static analysis for tests/core/data/test_rst_classification_repositoy_1.py
+05:36:06 - DEBUG - Run static analysis for tests/core/data/test_rst_classification_repositoy_2.py
+05:36:08 - DEBUG - Run static analysis for estimark/presenters/shell/shell_0.py
+05:36:09 - DEBUG - Run static analysis for estimark/presenters/shell/shell_0.py
+05:36:10 - DEBUG - Run static analysis for estimark/presenters/shell/shell_0.py
+05:36:12 - DEBUG - Run static analysis for estimark/presenters/shell/shell_0.py
+05:36:13 - DEBUG - Run static analysis for estimark/presenters/shell/shell_0.py
+05:36:15 - DEBUG - Run static analysis for estimark/presenters/shell/shell_0.py
+05:36:17 - DEBUG - Run static analysis for estimark/application/informers/estimark_informer_0.py
+05:36:18 - DEBUG - Run static analysis for estimark/application/informers/estimark_informer_0.py
+05:36:19 - DEBUG - Run static analysis for estimark/application/domain/repositories/repository_0.py
+05:36:20 - DEBUG - Run static analysis for estimark/application/domain/repositories/repository_0.py
+05:36:21 - DEBUG - Run static analysis for estimark/application/domain/repositories/repository_0.py
+05:36:22 - DEBUG - Run static analysis for estimark/application/domain/repositories/memory_repository_0.py
+05:36:23 - DEBUG - Run static analysis for estimark/application/domain/repositories/memory_repository_0.py
+05:36:25 - DEBUG - Run static analysis for estimark/application/domain/repositories/memory_repository_0.py
+05:36:26 - DEBUG - Run static analysis for estimark/application/domain/repositories/memory_repository_0.py
+05:36:28 - DEBUG - Run static analysis for estimark/application/domain/services/plot_service_0.py
+05:36:29 - DEBUG - Run static analysis for estimark/application/domain/services/plot_service_0.py
+05:36:30 - DEBUG - Run static analysis for estimark/application/domain/services/plot_service_0.py
+05:36:32 - DEBUG - Run static analysis for estimark/application/managers/estimation_manager_0.py
+05:36:33 - DEBUG - Run static analysis for estimark/application/managers/estimation_manager_0.py
+05:36:36 - DEBUG - Run static analysis for estimark/factories/rst_factory_0.py
+05:36:37 - DEBUG - Run static analysis for estimark/factories/rst_factory_0.py
+05:36:38 - DEBUG - Run static analysis for estimark/factories/rst_factory_0.py
+05:36:40 - DEBUG - Run static analysis for estimark/factories/rst_factory_0.py
+05:36:41 - DEBUG - Run static analysis for estimark/core/data/rst_repository_0.py
+05:36:42 - DEBUG - Run static analysis for estimark/core/data/rst_repository_0.py
+05:36:44 - DEBUG - Run static analysis for estimark/core/data/rst_repository_0.py
+05:36:45 - DEBUG - Run static analysis for estimark/core/data/rst_repository_0.py
+05:36:47 - DEBUG - Run static analysis for estimark/core/data/rst_task_repository_0.py
+05:36:48 - DEBUG - Run static analysis for estimark/core/data/rst_classification_repository_0.py
+05:36:49 - DEBUG - Run static analysis for estimark/core/data/rst_loader_0.py
+05:36:51 - DEBUG - Run static analysis for estimark/core/data/rst_loader_0.py
+05:36:53 - DEBUG - Run static analysis for estimark/core/data/rst_loader_0.py
+05:36:54 - DEBUG - Run static analysis for estimark/core/data/json/json_model_repositories_0.py
+05:36:56 - DEBUG - Run static analysis for estimark/core/data/json/json_model_repositories_0.py
+05:36:57 - DEBUG - Run static analysis for estimark/core/data/json/json_model_repositories_0.py
+05:36:58 - DEBUG - Run static analysis for estimark/core/data/json/json_model_repositories_0.py
+05:36:59 - DEBUG - Run static analysis for estimark/core/data/json/json_model_repositories_0.py
+05:37:00 - DEBUG - Run static analysis for estimark/core/data/json/json_model_repositories_0.py
+05:37:02 - DEBUG - Run static analysis for estimark/core/data/json/json_repository_0.py
+05:37:04 - DEBUG - Run static analysis for estimark/core/data/json/json_repository_0.py
+05:37:06 - DEBUG - Run static analysis for estimark/core/data/json/json_repository_0.py
+05:37:09 - DEBUG - Run static analysis for estimark/core/data/json/json_repository_0.py
+05:37:11 - DEBUG - Run static analysis for estimark/core/data/json/json_repository_0.py
+05:37:13 - DEBUG - Run static analysis for estimark/core/data/rst_link_repository_0.py
+05:37:16 - DEBUG - Run static analysis for estimark/core/plot/altair_plot_service_0.py
+05:37:19 - DEBUG - Run static analysis for estimark/core/plot/altair_plot_service_0.py
+05:37:23 - DEBUG - Run static analysis for estimark/core/plot/altair_plot_service_0.py
+
+Saved: /content/vas_typecare_results/ablations/typet5_augment.json
+Completed: 7293 / 7293
+Top-1: 71.36% -> 75.42% (+4.06 pp)
+Top-3: 77.36% -> 79.11% (+1.75 pp)
+Top-5: 79.13% -> 82.22% (+3.09 pp)
+
+Completed: TypeT5 Augment
+
+Starting: TypeT5 Both
+$ /content/typecare_py310/bin/python /content/vas_typecare_results/replicate_ablation.py --model TypeT5 --mode Both

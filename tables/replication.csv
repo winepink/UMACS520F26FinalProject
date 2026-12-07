@@ -1,0 +1,13 @@
+model,n,metric,released_before,released_after,our_before,our_after
+TIGER,2687,Top-1,67.8,78.1,67.8,81.3
+TIGER,2687,Top-3,78.0,83.7,78.0,86.5
+TIGER,2687,Top-5,80.2,85.0,80.2,88.4
+TypeGen,2687,Top-1,65.4,73.6,65.4,69.8
+TypeGen,2687,Top-3,73.4,79.0,73.4,80.3
+TypeGen,2687,Top-5,75.0,80.1,75.0,82.7
+TypeT5 annotation,15224,Top-1,71.36,80.91,71.36,80.04
+TypeT5 annotation,15224,Top-3,77.18,82.86,77.36,82.19
+TypeT5 annotation,15224,Top-5,78.91,83.47,79.13,82.87
+TypeT5 signature,7293,Top-1,59.1,74.45,59.1,72.96
+TypeT5 signature,7293,Top-3,66.65,76.95,66.94,75.87
+TypeT5 signature,7293,Top-5,68.68,77.49,69.01,76.64

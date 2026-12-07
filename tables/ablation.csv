@@ -1,0 +1,28 @@
+model,configuration,metric,n,paper,observed,gap_pp,gain_pp,provenance
+Tiger,ReRank,Top-1,2687,76.7,77.19,0.49,9.38,Recovered execution log
+Tiger,ReRank,Top-3,2687,81.6,81.73,0.13,3.76,Recovered execution log
+Tiger,ReRank,Top-5,2687,82.2,82.29,0.09,2.13,Recovered execution log
+Tiger,Augment,Top-1,2687,75.5,78.82,3.32,11.01,Recovered execution log
+Tiger,Augment,Top-3,2687,83.5,87.53,4.03,9.56,Recovered execution log
+Tiger,Augment,Top-5,2687,84.8,88.76,3.96,8.60,Recovered execution log
+Tiger,Both,Top-1,2687,78.1,81.28,3.18,13.47,Recovered execution log
+Tiger,Both,Top-3,2687,83.7,86.45,2.75,8.48,Recovered execution log
+Tiger,Both,Top-5,2687,85.0,88.35,3.35,8.19,Recovered execution log
+TypeGen,ReRank,Top-1,2687,70.8,64.76,-6.04,-0.63,Recovered execution log
+TypeGen,ReRank,Top-3,2687,75.3,73.28,-2.02,-0.15,Recovered execution log
+TypeGen,ReRank,Top-5,2687,76.1,75.14,-0.96,0.11,Recovered execution log
+TypeGen,Augment,Top-1,2687,71.1,76.18,5.08,10.79,Recovered execution log
+TypeGen,Augment,Top-3,2687,78.1,82.36,4.26,8.93,Recovered execution log
+TypeGen,Augment,Top-5,2687,79.4,83.62,4.22,8.59,Recovered execution log
+TypeGen,Both,Top-1,2687,73.6,69.82,-3.78,4.43,Recovered execution log
+TypeGen,Both,Top-3,2687,79.0,80.28,1.28,6.85,Recovered execution log
+TypeGen,Both,Top-5,2687,80.1,82.66,2.56,7.63,Recovered execution log
+TypeT5,ReRank,Top-1,15224,77.7,77.99,0.29,6.63,Recovered execution log
+TypeT5,ReRank,Top-3,15224,79.6,79.89,0.29,2.53,Recovered execution log
+TypeT5,ReRank,Top-5,15224,80.1,80.33,0.23,1.20,Recovered execution log
+TypeT5,Augment,Top-1,15224,75.8,75.42,-0.38,4.06,Recovered execution log
+TypeT5,Augment,Top-3,15224,79.4,79.11,-0.29,1.75,Recovered execution log
+TypeT5,Augment,Top-5,15224,82.3,82.22,-0.08,3.09,Recovered execution log
+TypeT5,Both (reused),Top-1,15224,81.0,80.04,-0.96,8.68,Earlier full replication
+TypeT5,Both (reused),Top-3,15224,82.8,82.19,-0.61,4.83,Earlier full replication
+TypeT5,Both (reused),Top-5,15224,83.5,82.87,-0.63,3.74,Earlier full replication

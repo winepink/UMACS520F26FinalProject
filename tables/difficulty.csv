@@ -1,0 +1,6 @@
+original_rank,n,improved,unchanged,worsened,top1_after
+Rank 1,1822,0,1782,40,97.8%
+Ranks 2–3,273,218,42,13,74.0%
+Ranks 4–5,59,55,3,1,81.4%
+Ranks 6–10,64,64,0,0,87.5%
+Not in top 10,469,237,232,0,20.7%
