@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 root = Path(__file__).resolve().parents[1]
-rows = [r for r in csv.DictReader((root/"tables/replication.csv").read_text().splitlines()) if r["metric"]=="Top-1"]
+rows = [r for r in csv.DictReader((root/"results/replication.csv").read_text().splitlines()) if r["metric"]=="Top-1"]
 im = Image.new("RGB",(1440,440),"white")
 d = ImageDraw.Draw(im)
 def font(size):
@@ -30,4 +30,4 @@ for label,pos,color in [("Before TypeCare",680,"#788591"),("After TypeCare",1010
     d.ellipse((pos,17,pos+18,35),fill=color)
     d.text((pos+30,25),label,font=font(27),anchor="lm",fill="#173c51")
 d.text((20,26),"Top-1 exact match (%)",font=font(27),fill="#173c51",anchor="lm")
-im.save(root/"figures/top1.png")
+im.save(root/"results/top1.png")

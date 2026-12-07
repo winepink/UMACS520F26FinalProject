@@ -10,7 +10,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 
 root = Path(__file__).resolve().parents[1]
 def rows(name):
-    with (root/"tables"/(name+".csv")).open() as f:
+    with (root/"results"/(name+".csv")).open() as f:
         return list(csv.DictReader(f))
 doc=Document()
 section=doc.sections[0]
@@ -84,7 +84,7 @@ table(["Evaluation unit","Source","Before (%)","After (%)"],summary,[1.55,.75,2.
 caption("Table 1. Exact match at Top-1 / Top-3 / Top-5. Display precision follows the saved notebook tables.")
 p("TIGER’s rerun exceeded the release at every cutoff. TypeGen finished 3.8 points below the release at Top-1 but above it at Top-3 and Top-5. A longer candidate list therefore gave a different impression of replication success than the first suggestion alone.")
 h("Replication results across evaluation units",2).paragraph_format.page_break_before=True
-doc.add_picture(str(root/"figures/top1.png"),width=Inches(6.5))
+doc.add_picture(str(root/"results/top1.png"),width=Inches(6.5))
 caption("Figure 1. First-choice accuracy in the main reruns. The two TypeT5 rows score the same functions at different levels.")
 p("TypeT5 gained more at the signature level (+13.86 points) than at the annotation level (+8.68). Its final Top-1 values were 72.96% and 80.04%, respectively. The paper reports 74.5% and 81.0%. The release differs slightly from the printed annotation scores, particularly at Top-1 and Top-3. Even before refinement our annotation Top-3/5 baselines were 0.18/0.22 points higher than the release. We retained the observed baselines.")
 h("Component comparison",2)
@@ -125,4 +125,4 @@ for ref in [
     p(ref)
 doc.core_properties.author="Team VAS"
 doc.core_properties.title="When Does TypeCare Fix a Wrong Type Prediction?"
-doc.save(root/"report/final_report.docx")
+doc.save(root.parent/"editable/report.docx")

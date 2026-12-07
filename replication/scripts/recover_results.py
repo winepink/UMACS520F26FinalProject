@@ -7,7 +7,7 @@ from math import comb
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-cells = json.loads((ROOT / "notebooks/executed.ipynb").read_text())["cells"]
+cells = json.loads((ROOT / "evidence/executed.ipynb").read_text())["cells"]
 
 
 def grids(index):
@@ -20,7 +20,7 @@ def grids(index):
 
 
 def save(name, headers, rows):
-    with (ROOT / "tables" / (name + ".csv")).open("w", newline="") as f:
+    with (ROOT / "results" / (name + ".csv")).open("w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(headers)
         writer.writerows(rows)
