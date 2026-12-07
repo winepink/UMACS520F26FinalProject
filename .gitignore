@@ -4,3 +4,8 @@ local-materials/
 __pycache__/
 *.pyc
 .venv/
+
+# Local Canvas submission and editing copies
+/report.pdf
+/slides.pdf
+/editable/

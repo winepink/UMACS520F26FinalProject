@@ -47,9 +47,7 @@ TypeGen reached 76.18% Top-1 accuracy with augmentation alone and 69.82% with bo
 
 ## Project files
 
-- [Report](report.pdf) and [presentation slides](slides.pdf) for Canvas.
 - [Notebook walkthrough](replication/walkthrough.ipynb) to explore the study.
 - [Results](replication/results) for the tables, figure and paired test.
 - [Reproduction instructions](replication/README.md) to check the results or run an experiment.
-
-The [editable Word and PowerPoint files](editable) are for team revisions. The [executed Colab notebook](replication/evidence/executed.ipynb) preserves the original outputs.
+- [Run records](replication/run-records) contain the executed notebook and experiment logs.

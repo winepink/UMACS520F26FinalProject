@@ -125,4 +125,5 @@ for ref in [
     p(ref)
 doc.core_properties.author="Team VAS"
 doc.core_properties.title="When Does TypeCare Fix a Wrong Type Prediction?"
+(root.parent/"editable").mkdir(exist_ok=True)
 doc.save(root.parent/"editable/report.docx")

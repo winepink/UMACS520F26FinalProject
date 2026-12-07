@@ -7,7 +7,7 @@ from math import comb
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-cells = json.loads((ROOT / "evidence/executed.ipynb").read_text())["cells"]
+cells = json.loads((ROOT / "run-records/executed.ipynb").read_text())["cells"]
 
 
 def grids(index):
