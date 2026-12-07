@@ -4,7 +4,9 @@
 
 We replicated [TypeCare](https://prl.korea.ac.kr/papers/icse26typecare.pdf) on three Python type prediction models. All three improved. On TIGER, TypeCare fixed 403 wrong first choices and displaced 40 correct ones. On TypeGen, adding candidates alone worked better than adding and re-ranking them together.
 
-[Report (PDF)](report/final_report.pdf) · [Slides (PDF)](presentation/final_presentation.pdf) · [Notebook](notebooks/final.ipynb)
+[Report (PDF)](report/final_report.pdf) · [Slides (PDF)](presentation/final_presentation.pdf)
+
+Open [final.ipynb](notebooks/final.ipynb) for the walkthrough. The second notebook, [executed.ipynb](notebooks/executed.ipynb), preserves the original Colab outputs that the table script reads.
 
 ## Reproduce the tables and figure
 
