@@ -2,7 +2,7 @@
 
 ## Reproduce the tables and figure
 
-Run these commands from the replication folder with Python 3.10 or newer. They read the saved experiment outputs without downloading the benchmarks.
+Run these commands from the replication folder with Python 3.10 or newer. They read the saved outputs in the [original Colab run](original_colab_run.ipynb).
 
 ```sh
 python3 -m venv .venv
@@ -20,7 +20,7 @@ python scripts/generate_figures.py
 | Figure 1. First-choice accuracy | [top1.png](results/top1.png) |
 | Paired test for TIGER fixes and losses | [paired.json](results/paired.json) |
 
-Eight component runs finished independently. We recovered their scores from execution logs. The **TypeT5 Both** entry uses the earlier full run because its separate run was interrupted. The [run records](run-records/provenance.md) identifies the source of each result and explains the limits of the TIGER rank analysis.
+Eight component runs finished independently. We recovered their scores from execution logs. The **TypeT5 Both** entry uses the earlier full run because its separate run was interrupted. See the [source for each result](results/SOURCES.md) and the [experiment logs](results/logs).
 
 ## Run a fresh experiment
 

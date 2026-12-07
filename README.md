@@ -6,7 +6,9 @@ We replicated [TypeCare](https://prl.korea.ac.kr/papers/icse26typecare.pdf) on t
 
 ## Main results
 
-### How much did accuracy improve?
+### How much did TypeCare improve type prediction accuracy for each model?
+
+In our rerun, first-choice accuracy rose by 13.5 percentage points for TIGER, 4.4 for TypeGen, and 8.68 for individual TypeT5 annotations. For entire TypeT5 function signatures, the gain was 13.86 points.
 
 ![Accuracy gains for TIGER, TypeGen and both TypeT5 evaluation units](replication/results/slide-graphs/accuracy-gains.png)
 
@@ -51,7 +53,6 @@ The separate TypeT5 run with both steps was interrupted, so the “Both” score
 
 ## Project files
 
-- [Notebook walkthrough](replication/walkthrough.ipynb) to explore the study.
+- [Analyze the TypeCare results](replication/analyze_typecare_results.ipynb) to explore model accuracy, component comparisons and TIGER rank changes.
 - [Results](replication/results) for the tables, figure and paired test.
 - [Reproduction instructions](replication/README.md) to check the results or run an experiment.
-- [Run records](replication/run-records) contain the executed notebook and experiment logs.
