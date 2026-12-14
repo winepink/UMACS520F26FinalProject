@@ -1,0 +1,7 @@
+comparison,model_or_checker,n,baseline_top1_percent,both_top1_percent,both_gain_points
+model,TIGER,500,70.8,78.4,7.6
+model,Qwen2.5-Coder 7B,500,79.4,85.8,6.4
+model,Type4Py,500,39.8,61.4,21.6
+checker,Pyright,500,70.8,78.4,7.6
+checker,mypy,500,70.8,80.8,10.0
+checker,Pyrefly,500,70.8,78.6,7.8

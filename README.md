@@ -51,6 +51,8 @@ The separate TypeT5 run with both steps was interrupted, so the “Both” score
 
 </details>
 
+The [shared 500-target extension summary](replication/results/extension-summary.csv) and its [reproduction limits](replication/README.md#shared-500-target-extension) are also included.
+
 ## Project files
 
 - [Analyze the TypeCare results](replication/analyze_typecare_results.ipynb) to explore model accuracy, component comparisons and TIGER rank changes.

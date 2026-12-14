@@ -18,7 +18,7 @@ python scripts/generate_figures.py
 | Table 2. Re-ranking, augmentation and both | [ablation.csv](results/ablation.csv) |
 | Table 3. TIGER outcomes by starting rank | [difficulty.csv](results/difficulty.csv) |
 | Figure 1. First-choice accuracy | [top1.png](results/top1.png) |
-| Paired test for TIGER fixes and losses | [paired.json](results/paired.json) |
+| TIGER first-choice fixes and losses | [paired.json](results/paired.json) |
 
 Eight component runs finished independently. We recovered their scores from execution logs. The **TypeT5 Both** entry uses the earlier full run because its separate run was interrupted. See the [source for each result](results/SOURCES.md) and the [experiment logs](results/logs).
 
@@ -61,3 +61,9 @@ python "$PKG/scripts/analyze_rank_difficulty.py" "$out/replication.json" "$out/f
 Full runs can take hours. Copy each completed result from `/content/vas_typecare_results` to persistent storage along with its console log. If Colab disconnects, rerun only the unfinished configuration.
 
 </details>
+
+## Shared 500-target extension
+
+The report compares Qwen and Type4Py with TIGER, then compares Pyright, mypy and Pyrefly on the same 500 targets. The reported Top-1 values are in [extension-summary.csv](results/extension-summary.csv). The report's vector graphs are [Figure 2](results/model-gains.pdf) and [Figure 3](results/checker-gains.pdf).
+
+The saved materials contain the final scores and graphs. They do not contain the individual 500 targets, the sampling seed, or the scripts and raw outputs for the Qwen, Type4Py and checker runs. Those runs cannot be independently reproduced from this repository.
