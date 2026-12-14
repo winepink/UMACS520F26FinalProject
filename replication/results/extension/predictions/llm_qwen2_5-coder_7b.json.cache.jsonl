@@ -1,0 +1,500 @@
+{"key": "Basic-Components/security-center|security_center/model/user/hash_password_mixin.py|HashPasswordMixin.set_password|new_password", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "HuangShaoyan/baidu-bce-auth|bceauth/auth.py|make_auth|path", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "lunamystry/scripts|tmux_sel/sel.py|combine|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "malramsay64/statdyn-analysis|src/sdanalysis/figures/interactive_config.py|TrimerFigure.get_selected_file|__RET__", "types": ["Optional[str]", "Optional[Any]", "Optional[Path]", "Optional[Trimer]", "Any"], "error": null, "votes": {"Optional[str]": 5, "Optional[Any]": 2, "Optional[Path]": 1, "Optional[Trimer]": 1, "Any": 1}, "raw_count": 5}
+{"key": "adamtheturtle/vws-python|tests/conftest.py|vws_client|__RET__", "types": ["Iterator[VWS]"], "error": null, "votes": {"Iterator[VWS]": 10}, "raw_count": 1}
+{"key": "ocf/ocfweb|ocfweb/about/staff.py|about_staff|request", "types": ["HttpRequest"], "error": null, "votes": {"HttpRequest": 10}, "raw_count": 1}
+{"key": "nathanielobrown/yachtsyachtsyachts|yyy/app.py|search_task|manufacturer", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "medtagger/MedTagger|backend/medtagger/api/scans/business.py|add_label_element|files", "types": ["Dict[str, Any]", "Dict[str, bytes]"], "error": null, "votes": {"Dict[str, Any]": 6, "Dict[str, bytes]": 4}, "raw_count": 2}
+{"key": "bkgoksel/squid|model/corpus.py|TrainDataset.__init__|corpus", "types": ["Corpus"], "error": null, "votes": {"Corpus": 10}, "raw_count": 1}
+{"key": "data61/landshark|landshark/dataprocess.py|_slices_from_patches|__RET__", "types": ["List[Range]"], "error": null, "votes": {"List[Range]": 10}, "raw_count": 1}
+{"key": "lancelote/advent_of_code|src/year2019/intcode.py|RelativeBaseOffset.execute|computer", "types": ["Computer"], "error": null, "votes": {"Computer": 10}, "raw_count": 1}
+{"key": "medtagger/MedTagger|backend/medtagger/api/scans/business.py|get_scan|__RET__", "types": ["Scan", "Optional[Scan]"], "error": null, "votes": {"Scan": 8, "Optional[Scan]": 2}, "raw_count": 2}
+{"key": "awslabs/gluon-ts|src/gluonts/dataset/split/splitter.py|AbstractBaseSplitter.split|__RET__", "types": ["TrainTestSplit"], "error": null, "votes": {"TrainTestSplit": 10}, "raw_count": 1}
+{"key": "trezor/trezor-firmware|core/src/trezor/log.py|info|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "mlenzen/lenzm_utils|lenzm_utils/flask/url_converters.py|UUIDConverter.to_python|__RET__", "types": ["UUID"], "error": null, "votes": {"UUID": 10}, "raw_count": 1}
+{"key": "Shougo/deoplete.nvim|rplugin/python3/deoplete/context.py|Context.__init__|vim", "types": ["Nvim"], "error": null, "votes": {"Nvim": 10}, "raw_count": 1}
+{"key": "k8s-team/asynql|asynql/gqlmodel.py|_get_fields_from_annotations|namespace", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "icgood/pymap|pymap/backend/maildir/subscriptions.py|Subscriptions.__init__|base_dir", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "rotkehlchenio/rotkehlchen|rotkehlchen/args.py|CommandAction.__init__|option_strings", "types": ["List[str]", "Sequence[str]"], "error": null, "votes": {"List[str]": 6, "Sequence[str]": 4}, "raw_count": 2}
+{"key": "bradwood/pyskyq|src/pyskyq/examples/cli_remote.py|parse_args|__RET__", "types": ["argparse.Namespace"], "error": null, "votes": {"argparse.Namespace": 10}, "raw_count": 1}
+{"key": "ChrisCummins/phd|programl/task/dataflow/ggnn.py|TrainDataflowGGNN|run_id", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "kurusugawa-computer/annofab-cli|annofabcli/task/list_tasks_added_task_history.py|ListTasksAddedTaskHistory._add_task_history_info_by_phase|phase", "types": ["TaskPhase"], "error": null, "votes": {"TaskPhase": 10}, "raw_count": 1}
+{"key": "courageousillumination/django-flags|flags/flag_overrider.py|FlagOverrider.get_override|flag", "types": ["Flag"], "error": null, "votes": {"Flag": 10}, "raw_count": 1}
+{"key": "barufa/TriviaSolver|code/Solvers/Method.py|Method.solve|data", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "pycontw/mail_handler|mail_handler/render_mail.py|render_all_content|template", "types": ["Template"], "error": null, "votes": {"Template": 10}, "raw_count": 1}
+{"key": "ratkins7/best-practices-template|best_practices_template/best_practices_template.py|fib|n", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "arnavb/github_unfollower.py|github_unfollower.py|AuthenticatedGithubUser.__init__|password", "types": ["str", "Any"], "error": null, "votes": {"str": 9, "Any": 1}, "raw_count": 2}
+{"key": "SUNET/cnaas-nms|src/cnaas_nms/scheduler/wrapper.py|insert_job_id|__RET__", "types": ["JobResult"], "error": null, "votes": {"JobResult": 10}, "raw_count": 1}
+{"key": "dpnova/pynerstat|minerstat/utils.py|Config.__init__|accesskey", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "saswata-dutta/aws-feature-store|featurestore/clients/spark_utils.py|read|fname", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "amnda-d/sideeye|sideeye/parser/experiment.py|parse|experiment_file", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "playpauseandstop/rororo|src/rororo/openapi/openapi.py|create_schema_and_spec|path", "types": ["str", "Path", "Union[str, Path]"], "error": null, "votes": {"str": 5, "Path": 4, "Union[str, Path]": 1}, "raw_count": 3}
+{"key": "ahawker/lopper|chalicelib/payload.py|is_acceptable_payload|__RET__", "types": ["response.Response", "lopper.response.Response"], "error": null, "votes": {"response.Response": 9, "lopper.response.Response": 1}, "raw_count": 2}
+{"key": "zhammer/morning-cd-front|front/use_listens.py|get_song_of_listen|listen", "types": ["Listen", "ListenInput"], "error": null, "votes": {"Listen": 8, "ListenInput": 2}, "raw_count": 2}
+{"key": "michaelAlvarino/NaiveBayesDemo|nbc/main.py|normalize_column|__RET__", "types": ["Tuple[float, float]"], "error": null, "votes": {"Tuple[float, float]": 10}, "raw_count": 1}
+{"key": "lefta/ehlit-prototype|ehlit/parser/grammar.py|parenthesised_expression|__RET__", "types": ["Sequence[RegExMatch, 'expression', RegExMatch]", "Sequence", "Sequence[RegExMatch, Any, RegExMatch]", "Tuple[RegExMatch, Any, RegExMatch]"], "error": null, "votes": {"Sequence[RegExMatch, 'expression', RegExMatch]": 4, "Sequence": 3, "Sequence[RegExMatch, Any, RegExMatch]": 2, "Tuple[RegExMatch, Any, RegExMatch]": 1}, "raw_count": 4}
+{"key": "spectria/tildes|tildes/tildes/lib/datetime.py|SimpleHoursPeriod.as_short_form|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ymoch/preacher|tests/core/test_status.py|test_merge_statuses|expected", "types": ["Status"], "error": null, "votes": {"Status": 10}, "raw_count": 1}
+{"key": "zackmdavis/Finetooth|core/colorize.py|populate_stops|__RET__", "types": ["Dict[int, str]"], "error": null, "votes": {"Dict[int, str]": 10}, "raw_count": 1}
+{"key": "jauhararifin/ugrade|server/contests/contest/resolvers.py|update_user_permissions_mutate|permissions", "types": ["Dict[str, Any]", "Optional[Dict[str, Any]]"], "error": null, "votes": {"Dict[str, Any]": 9, "Optional[Dict[str, Any]]": 1}, "raw_count": 2}
+{"key": "PetrochukM/allennlp|allennlp/commands/__init__.py|main|prog", "types": ["Optional[str]", "str"], "error": null, "votes": {"Optional[str]": 9, "str": 1}, "raw_count": 2}
+{"key": "RMeli/pynn|pynn/layer.py|Activation.__repr__|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|transitive_roll|surface", "types": ["TemplateObjectVariable", "OntologyNode"], "error": null, "votes": {"TemplateObjectVariable": 9, "OntologyNode": 1}, "raw_count": 2}
+{"key": "naoki344/PhotoLog|app/application/folder.py|FolderCommandService.register|folder", "types": ["Folder"], "error": null, "votes": {"Folder": 10}, "raw_count": 1}
+{"key": "quinoa42/dotfiles|applications/nvim/pack/ui/opt/denite.nvim/rplugin/python3/denite/kind/file.py|Kind._get_preview_window|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "Zabolekar/jezik|lookup/noun/paradigms.py|c_m|suff", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "andrewychoi/cryptopals-challenges|challenge11.py|generate_16_random_bytes|__RET__", "types": ["bytes"], "error": null, "votes": {"bytes": 10}, "raw_count": 1}
+{"key": "rsksmart/lumino|raiden/tests/utils/protocol.py|WaitForMessage.wait_for_message|attributes", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "arnavb/github_unfollower.py|github_unfollower.py|AuthenticatedGithubUser.following|__RET__", "types": ["List[AuthenticatedGithubUser]", "List[str]", "Optional[List[str]]"], "error": null, "votes": {"List[AuthenticatedGithubUser]": 6, "List[str]": 3, "Optional[List[str]]": 1}, "raw_count": 3}
+{"key": "spectria/tildes|tildes/tildes/models/comment/comment.py|Comment.label_counts|__RET__", "types": ["Counter[str]", "Counter"], "error": null, "votes": {"Counter[str]": 7, "Counter": 3}, "raw_count": 2}
+{"key": "wemake-services/wemake-python-styleguide|wemake_python_styleguide/logic/complexity/overuses.py|is_primitive|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "zhammer/morning-cd-front|front/delivery/aws_lambda/graphql.py|_from_graphql_playground|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "CzarSimon/text-service|python/flask/app/routes.py|get_text_group|group_id", "types": ["str", "int"], "error": null, "votes": {"str": 8, "int": 2}, "raw_count": 2}
+{"key": "tir-bogo/BeoAnalyzer|logfile/operations/types/convert_files.py|ConvertFiles.list_item_in_string|arr", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "auredentan/DiscordBdBot|cogs/ping.py|Ping.__init__|bot", "types": ["Bot", "commands.Bot"], "error": null, "votes": {"Bot": 9, "commands.Bot": 1}, "raw_count": 2}
+{"key": "BenevolentAI/guacamol|tests/test_goal_directed_benchmark.py|MockGenerator.generate_optimized_molecules|starting_population", "types": ["Optional[List[str]]"], "error": null, "votes": {"Optional[List[str]]": 10}, "raw_count": 1}
+{"key": "fnl/syntok|syntok/_segmentation_states.py|End.at_sentence|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "tb0hdan/twigator_project|twigator/db/queries.py|get_author_by_id|limit", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/model/gpvar/_network.py|GPVARNetwork.unroll|lags", "types": ["Tensor"], "error": null, "votes": {"Tensor": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-auth|users/arxiv/users/auth/decorators.py|scoped|resource", "types": ["Optional[Callable[..., str]]", "Callable", "Optional[Callable]", "Optional[Callable[..., Any]]", "Optional[Callable[[Any, Any], Any]]"], "error": null, "votes": {"Optional[Callable[..., str]]": 3, "Callable": 3, "Optional[Callable]": 2, "Optional[Callable[..., Any]]": 1, "Optional[Callable[[Any, Any], Any]]": 1}, "raw_count": 5}
+{"key": "piccolo-orm/piccolo|piccolo/query/methods/alter.py|Alter.add_column|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "rebase-helper/rebase-helper|rebasehelper/plugins/plugin_manager.py|PluginManager.get_options|__RET__", "types": ["List[Options]"], "error": null, "votes": {"List[Options]": 10}, "raw_count": 1}
+{"key": "Pegase745/py-intervals|intervals/__init__.py|get_nb_enclosures|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "vmarceau/strava-flow|strava_flow/api/strava/http_client.py|StravaHttpClient.put|url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "crazerace/game-service|app/service/game_service.py|get_game|id", "types": ["str", "UUID", "int"], "error": null, "votes": {"str": 8, "UUID": 1, "int": 1}, "raw_count": 3}
+{"key": "QuTech-Delft/quantuminspire|src/quantuminspire/projectq/backend_qx.py|QIBackend._map_state_to_bit_string|qureg", "types": ["List[Qubit]"], "error": null, "votes": {"List[Qubit]": 10}, "raw_count": 1}
+{"key": "cassinyio/cassiny-spawner|spawner/probe.py|Probe.get_env|__RET__", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "apple/apple-llvm-infrastructure-tools|test/pr/github_mock_pr_tool.py|_GitHubRepo.__init__|prs", "types": ["List[_GitHubPullRequest]"], "error": null, "votes": {"List[_GitHubPullRequest]": 10}, "raw_count": 1}
+{"key": "swabhs/scaffolding|allennlp/service/predictors/predictor.py|Predictor.predict_batch_json|cuda_device", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "robertvunabandi/safe|safe/common/store.py|Store._get_exception|__RET__", "types": ["Union[PasswordNotSetException, UnknownStoreException]"], "error": null, "votes": {"Union[PasswordNotSetException, UnknownStoreException]": 10}, "raw_count": 1}
+{"key": "TheAlgorithms/Python|compression/lempel_ziv_decompress.py|remove_prefix|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "aresik/Cisco_Web_Portal|.venv/lib/python3.5/site-packages/mypy/metastore.py|FilesystemMetadataStore.read|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "jgirardet/mapistarbak|mapistar/actes/permissions.py|ActesWritePermission.has_permission|auth", "types": ["Auth"], "error": null, "votes": {"Auth": 10}, "raw_count": 1}
+{"key": "medtagger/MedTagger|backend/medtagger/api/scans/service_web_socket.py|Slices._send_slices|count", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "uwdata/draco|draco/js.py|cql2asp|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "flexiooss/flexio-flow|src/FlexioFlow/options/Option.py|Option.process|arg", "types": ["Any", "Optional[str]"], "error": null, "votes": {"Any": 9, "Optional[str]": 1}, "raw_count": 2}
+{"key": "everyclass/everyclass-server|everyclass/server/entity/domain.py|semester_calculate|semester_list", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "oyarsa/literate-lamp|literate_lamp/models/relational_xlnet.py|RelationalXL.__init__|relation_encoder", "types": ["Seq2VecEncoder"], "error": null, "votes": {"Seq2VecEncoder": 10}, "raw_count": 1}
+{"key": "chezou/molehill|molehill/stats.py|compute_stats|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ZippeyKeys12/ambrosia|python3/spiderbot.py|generate|__RET__", "types": ["Set[str]"], "error": null, "votes": {"Set[str]": 10}, "raw_count": 1}
+{"key": "sherry-ummen/rop|src/rop/result.py|Result.fail|__RET__", "types": ["Result", "Result[bool, str]"], "error": null, "votes": {"Result": 6, "Result[bool, str]": 4}, "raw_count": 2}
+{"key": "kinecosystem/payment-service|payment/watcher.py|on_payment|address", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "k8s-team/asynql|asynql/gqlmodel.py|GQLModel.one|__RET__", "types": ["GQLQuery"], "error": null, "votes": {"GQLQuery": 10}, "raw_count": 1}
+{"key": "public-service-academy/ngsc-app|backend/src/sheets_commands/validation.py|protected_range_request|tab_id", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "zulip/zulip|zerver/webhooks/papertrail/view.py|api_papertrail_webhook|__RET__", "types": ["HttpResponse"], "error": null, "votes": {"HttpResponse": 10}, "raw_count": 1}
+{"key": "rsksmart/lumino|raiden/transfer/node.py|get_token_network_by_address|token_network_address", "types": ["TokenNetworkAddress"], "error": null, "votes": {"TokenNetworkAddress": 10}, "raw_count": 1}
+{"key": "matthewdeanmartin/jiggle_version|jiggle_version/utils.py|ifnull|val", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "elarivie/pyReaderWriterLock|setup.py|read|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Caballero93/Hackathon_site|hackathon/hackathon/energy/rating.py|main_grid|power_reference", "types": ["float"], "error": null, "votes": {"float": 10}, "raw_count": 1}
+{"key": "hackobi/AI-Scalpel-Trading-Bot|freqtrade/optimize/hyperopt.py|Hyperopt.run_optimizer_parallel|__RET__", "types": ["List[Any]", "List[Dict[str, Any]]", "Any"], "error": null, "votes": {"List[Any]": 8, "List[Dict[str, Any]]": 1, "Any": 1}, "raw_count": 3}
+{"key": "matq007/fusion-report|fusion_report/parsers/arriba.py|Arriba.parse|__RET__", "types": ["List[Tuple[str, Dict[str, Any]]]"], "error": null, "votes": {"List[Tuple[str, Dict[str, Any]]]": 10}, "raw_count": 1}
+{"key": "henne90gen/tower_defense|tower_defense/user_interface/menu.py|MainMenu.mouse_click_handler|click", "types": ["MouseClick"], "error": null, "votes": {"MouseClick": 10}, "raw_count": 1}
+{"key": "zulip/zulip|zerver/migrations/0248_userprofile_role_start.py|update_role|schema_editor", "types": ["DatabaseSchemaEditor"], "error": null, "votes": {"DatabaseSchemaEditor": 10}, "raw_count": 1}
+{"key": "freshollie/bacprop|tests/bacnet/test_network.py|TestVirtualSensorNetwork.test_get_sensor|mocker", "types": ["MockFixture"], "error": null, "votes": {"MockFixture": 10}, "raw_count": 1}
+{"key": "zulip/zulip|zerver/migrations/0143_realm_bot_creation_policy.py|reverse_code|apps", "types": ["StateApps"], "error": null, "votes": {"StateApps": 10}, "raw_count": 1}
+{"key": "grammofy/whattime|src/whattime/day.py|DayTimeInfo.is_midmorning|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "kelsos/test-environment-scripts|raiden_api/api.py|Api.payment|request", "types": ["PaymentRequest"], "error": null, "votes": {"PaymentRequest": 10}, "raw_count": 1}
+{"key": "lyft/amundsenfrontendlibrary|amundsen_application/proxy/issue_tracker_clients/jira_client.py|JiraClient.create_issue|table_uri", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "mclearning2/Baseline_RL|common/abstract/base_project.py|BaseProject.init_agent|env", "types": ["Union[Atari, Gym]", "EnvType", "Any"], "error": null, "votes": {"Union[Atari, Gym]": 8, "EnvType": 1, "Any": 1}, "raw_count": 3}
+{"key": "ChazZeromus/web-switch|tests/common.py|TimeBox.__init__|window", "types": ["float", "int"], "error": null, "votes": {"float": 9, "int": 1}, "raw_count": 2}
+{"key": "nelson-liu/contextual-repr-analysis|contexteval/models/word_conditional_majority_selective_tagger.py|WordConditionalMajoritySelectiveTagger.get_metrics|reset", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-references|references/services/scienceparse/__init__.py|extract_references|filename", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "kigawas/minichain|chain/transaction.py|Transaction.__repr__|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "sara0871/railsgirls|homeassistant/helpers/__init__.py|extract_domain_configs|config", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "betagouv/zam|repondeur/zam_repondeur/views/import_liasse.py|upload_liasse_xml|request", "types": ["Request"], "error": null, "votes": {"Request": 10}, "raw_count": 1}
+{"key": "rsksmart/lumino|raiden/transfer/state_change.py|ActionChannelClose.__init__|signed_close_tx", "types": ["SignedTransaction", "TransactionHash"], "error": null, "votes": {"SignedTransaction": 9, "TransactionHash": 1}, "raw_count": 2}
+{"key": "Hanaasagi/rikka|rikka/protocol.py|PKGBuilder.pbuild_hs_s2m|__RET__", "types": ["bytes"], "error": null, "votes": {"bytes": 10}, "raw_count": 1}
+{"key": "bachya/py17track|py17track/client.py|Client._request|params", "types": ["Optional[dict]"], "error": null, "votes": {"Optional[dict]": 10}, "raw_count": 1}
+{"key": "pdasigi/generative-semparse|tests/modules/rnn_grammar_state_test.py|is_nonterminal|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "qutebrowser/qutebrowser|qutebrowser/config/configcommands.py|ConfigCommands.config_list_remove|value", "types": ["str", "Any"], "error": null, "votes": {"str": 9, "Any": 1}, "raw_count": 2}
+{"key": "i-lovelife/allennlp-speech|src/data/mel_spectrogram.py|MelSpectrogram.__init__|frame_shift", "types": ["float"], "error": null, "votes": {"float": 10}, "raw_count": 1}
+{"key": "HyperionGray/trio-chrome-devtools-protocol|trio_cdp/generated/network.py|set_cookie|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "NeonSpectrum/neonbot-python|neonbot/cogs/administration.py|Administration.prune|count", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "stan-dev/httpstan|tests/test_user_inits.py|test_user_inits|api_url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "kurusugawa-computer/annofab-cli|annofabcli/input_data/list_input_data.py|ListInputData.get_input_data_list|add_details", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "stan-dev/httpstan|tests/helpers.py|sample_then_extract|fit_payload", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "kkew3/cse291g-sv2p|src/sv2p/cdna.py|CDNA.transform_inputs|inputs", "types": ["torch.Tensor"], "error": null, "votes": {"torch.Tensor": 10}, "raw_count": 1}
+{"key": "rotkehlchenio/rotkehlchen|rotkehlchen/serialization/deserialize.py|deserialize_fee|__RET__", "types": ["Fee"], "error": null, "votes": {"Fee": 10}, "raw_count": 1}
+{"key": "Gsllchb/Handright|handright/_template.py|Template.set_perturb_theta_sigma|perturb_theta_sigma", "types": ["float", "_DEFAULT_PERTURB_THETA_SIGMA", "Optional[float]"], "error": null, "votes": {"float": 8, "_DEFAULT_PERTURB_THETA_SIGMA": 1, "Optional[float]": 1}, "raw_count": 3}
+{"key": "mihirkale815/augment|allennlp/allennlp/semparse/worlds/text2sql_world.py|Text2SqlWorld._initialize_grammar_dictionary|grammar_dictionary", "types": ["Dict[str, List[str]]"], "error": null, "votes": {"Dict[str, List[str]]": 10}, "raw_count": 1}
+{"key": "melizeche/listaHu|backend/extras.py|create_thumbnail|basewidth", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "crazyfish1111/home|homeassistant/components/geo_location/__init__.py|GeolocationEvent.longitude|__RET__", "types": ["Optional[float]"], "error": null, "votes": {"Optional[float]": 10}, "raw_count": 1}
+{"key": "SamDudley/triplestore|triplestore/store/memory.py|MemoryStore.delete|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "lyutyuh/semantic_parser|allennlp/allennlp/training/trainer_base.py|TrainerBase.from_params|params", "types": ["Params"], "error": null, "votes": {"Params": 10}, "raw_count": 1}
+{"key": "lschlessinger1/MS-project|src/autoks/postprocessing/report_generator.py|ExperimentReportGenerator._add_model_plot|width", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "babbush/Cirq|docs/conf.py|convert_markdown_mathjax_for_rst|lines", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "edmondburnett/coding-challenges|leetcode/01_twosum.py|Solution.TwoSum2|nums", "types": ["List[int]"], "error": null, "votes": {"List[int]": 10}, "raw_count": 1}
+{"key": "IvanVrecicDev/Python|ariadne-master/ariadne/wsgi_middleware.py|GraphQLMiddleware.get_request_body|environ", "types": ["Dict[str, Any]", "dict", "Any"], "error": null, "votes": {"Dict[str, Any]": 8, "dict": 1, "Any": 1}, "raw_count": 3}
+{"key": "apache/incubator-superset|superset/models/slice.py|Slice.get_explore_url|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "deavid/pineboo|pineboolib/core/system.py|System.getenv|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "zeromake/aiko|aiko/request.py|Request.href|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "eecs-autograder/autograder-sandbox|autograder_sandbox/autograder_sandbox.py|AutograderSandbox._raise_sandbox_command_error|stdout", "types": ["IO[bytes]"], "error": null, "votes": {"IO[bytes]": 10}, "raw_count": 1}
+{"key": "ezsetup/ezsetup|api/cloudops/configurations/__init__.py|generate_userdata|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Gtrxs/Dotfiles|.config/sublime-text-3/Packages/Anaconda/commands/goto.py|AnacondaGotoPythonObject.input_package|package", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "yoppinews/yoppinews-calendar-bot|src/layers/shared_files/python/calendar_config.py|GoogleCalendar.__init__|notification_message_template", "types": ["Optional[str]", "str"], "error": null, "votes": {"Optional[str]": 9, "str": 1}, "raw_count": 2}
+{"key": "src-d/formatml|formatml/data/vocabulary.py|Vocabulary.get_index|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "MPI-Dortmund/transphire_transform|transphire_transform/dump_load/xml.py|get_level_0_xml|key", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "victorpoluceno/find-station-toy|src/core.py|enrich_stations_with_power|device", "types": ["Device"], "error": null, "votes": {"Device": 10}, "raw_count": 1}
+{"key": "lk-geimfari/mimesis|mimesis/providers/text.py|Text._hex_to_rgb|__RET__", "types": ["Tuple[int, int, int]"], "error": null, "votes": {"Tuple[int, int, int]": 10}, "raw_count": 1}
+{"key": "karol-gruszczyk/forex-trader|oanda/api.py|OandaApi.instruments|account_id", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "hackobi/AI-Scalpel-Trading-Bot|freqtrade/optimize/hyperopt.py|Hyperopt.get_lock_filename|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ptzianos/hermes|carbon-ledger/bin/carbon-ledger.py|schedule_streams|logging_level", "types": ["str", "Literal['INFO', 'WARNING', 'ERROR', 'CRITICAL', 'DEBUG']"], "error": null, "votes": {"str": 9, "Literal['INFO', 'WARNING', 'ERROR', 'CRITICAL', 'DEBUG']": 1}, "raw_count": 2}
+{"key": "arkutils/Purlovia|export/maps/region_maps/func.py|make_biome_link|biome_name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "matq007/fusion-report|fusion_report/common/logger.py|Logger.get_critical_handler|__RET__", "types": ["TimedRotatingFileHandler"], "error": null, "votes": {"TimedRotatingFileHandler": 10}, "raw_count": 1}
+{"key": "medtagger/MedTagger|backend/medtagger/repositories/tasks.py|update|image_path", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "radeklat/issue-watcher|tests/unit/github/test_live.py|TestChecksLive.test_closed_issue_check_does_not_fail_when_closed|assert_github_issue_no_cache", "types": ["AssertGitHubIssue"], "error": null, "votes": {"AssertGitHubIssue": 10}, "raw_count": 1}
+{"key": "robertvunabandi/safe|safe/common/store.py|Store.set|key", "types": ["StoreKey"], "error": null, "votes": {"StoreKey": 10}, "raw_count": 1}
+{"key": "zspatter/network-simulation|network_simulator/OrganList.py|OrganList.add_organ|organ", "types": ["Organ"], "error": null, "votes": {"Organ": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-references|references/services/scienceparse/__init__.py|extract_references|__RET__", "types": ["List[Reference]"], "error": null, "votes": {"List[Reference]": 10}, "raw_count": 1}
+{"key": "dragonchain/dragonchain|dragonchain/lib/dto/btc.py|BitcoinNetwork.get_network_string|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "nix-community/pypi2nix|integrationtests/framework.py|IntegrationTest.rendered_dependency_graph|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "SUNET/cnaas-nms|src/cnaas_nms/confpush/init_device.py|discover_device|scheduled_by", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|make_drink_from_template|agent", "types": ["TemplateObjectVariable", "SituationObject"], "error": null, "votes": {"TemplateObjectVariable": 9, "SituationObject": 1}, "raw_count": 2}
+{"key": "JustFixNYC/tenants2|project/util/testing_util.py|one_field_err|field", "types": ["str", "Optional[str]"], "error": null, "votes": {"str": 9, "Optional[str]": 1}, "raw_count": 2}
+{"key": "smart-minds/smart-home|api/homeassistant/util/package.py|package_loadable|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "JakobGM/WikiLinks|dataporten/api.py|usergroups|token", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "zadaya/CourseTB|.venv/Lib/site-packages/mypy/server/target.py|trigger_to_target|s", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "kigawas/minichain|chain/mempool.py|Mempool.is_double_spent|transaction", "types": ["Transaction"], "error": null, "votes": {"Transaction": 10}, "raw_count": 1}
+{"key": "saswata-dutta/aws-feature-store|featurestore/clients/spark_utils.py|_get_file|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "mbarkhau/markdown-aafigure|src/markdown_aafigure/extension.py|make_marker_id|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "tqa236/python_exercism|yacht/yacht.py|THREES|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "ChrisCummins/phd|deeplearning/ml4pl/models/log_analysis.py|RunLogAnalyzer.NodeConfusionMatrix|output_graph", "types": ["graph_tuple.GraphTuple"], "error": null, "votes": {"graph_tuple.GraphTuple": 10}, "raw_count": 1}
+{"key": "octoenergy/tentaclio|src/tentaclio/clients/gs_client.py|GSClient.get|key_name", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "mokamoto12/pairpair|src/domain/model/pair/history.py|EvaluationService.pair_should_not_exist_same_pair_in_near_history|__RET__", "types": ["List[Pairs]"], "error": null, "votes": {"List[Pairs]": 10}, "raw_count": 1}
+{"key": "guilhermehas/crypto|src/transaction_pool.py|TransactionPool.receive_transaction|blockchain", "types": ["Blockchain"], "error": null, "votes": {"Blockchain": 10}, "raw_count": 1}
+{"key": "henne90gen/tower_defense|tower_defense/entities/entity.py|SmallBoulder.__init__|position", "types": ["Vector"], "error": null, "votes": {"Vector": 10}, "raw_count": 1}
+{"key": "lyutyuh/semantic_parser|allennlp/allennlp/models/event2mind.py|StateDecoder.__init__|num_classes", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "MaximBoyarskiy/DrawingToolELE|drawing/__init__.py|Canvas.set_point|value", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "jmickey/logmon|logmon/log_utils.py|LogTailer.get_new_lines|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "ddionrails/ddionrails|ddionrails/workspace/views/script.py|script_raw|__RET__", "types": ["HttpResponse"], "error": null, "votes": {"HttpResponse": 10}, "raw_count": 1}
+{"key": "AlexLemna/rosevomit|rosevomit/programcli/formatting.py|menu_title|ARG_menuname", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|make_drink_from_template|__RET__", "types": ["Phase1SituationTemplate"], "error": null, "votes": {"Phase1SituationTemplate": 10}, "raw_count": 1}
+{"key": "jstern/aoc2018|aoc2018/grid.py|Rect.points|__RET__", "types": ["Iterable[Point2D]"], "error": null, "votes": {"Iterable[Point2D]": 10}, "raw_count": 1}
+{"key": "lancelote/advent_of_code|src/year2017/day6a.py|solve|task", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "PacktPublishing/Mastering-Python-3.x|section4/video1/union.py|filter|__RET__", "types": ["List[Single]"], "error": null, "votes": {"List[Single]": 10}, "raw_count": 1}
+{"key": "spectria/tildes|tildes/tildes/schemas/group.py|GroupSchema.validate_path|value", "types": ["Group", "GroupPath", "Any", "GroupSchema"], "error": null, "votes": {"Group": 5, "GroupPath": 2, "Any": 2, "GroupSchema": 1}, "raw_count": 4}
+{"key": "mblayman/conductor|conductor/tests/request_factory.py|RequestFactory.post|path", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "RMeli/pynn|pynn/layer.py|Linear.__repr__|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "volfpeter/markyp-bootstrap4|markyp_bootstrap4/popovers.py|popover|auto_dismissed", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "IntelAI/nauta|applications/tensorboard-service/app/k8s/client.py|K8SAPIClient.delete_deployment|namespace", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "lschlessinger1/MS-project|src/autoks/postprocessing/report_generator.py|ExperimentReportGenerator._add_model_scores|doc", "types": ["Document"], "error": null, "votes": {"Document": 10}, "raw_count": 1}
+{"key": "Chatie/python-wechaty|src/wechaty/user/mini_program.py|MiniProgram.create_from_json|__RET__", "types": ["MiniProgram"], "error": null, "votes": {"MiniProgram": 10}, "raw_count": 1}
+{"key": "golemfactory/concent|concent_api/core/validation.py|validate_that_golem_messages_are_signed_with_key|public_key", "types": ["str", "bytes"], "error": null, "votes": {"str": 8, "bytes": 2}, "raw_count": 2}
+{"key": "betagouv/zam|repondeur/zam_repondeur/models/events/lecture.py|AmendementsRecuperes.summary_template|__RET__", "types": ["Template"], "error": null, "votes": {"Template": 10}, "raw_count": 1}
+{"key": "pandas-dev/pandas|scripts/validate_rst_title_capitalization.py|correct_title_capitalization|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "nickciaravella/bullwatcher|bullwatcher.api/app/handlers/watchlist_handler.py|get_watchlists|user_id", "types": ["int", "str"], "error": null, "votes": {"int": 6, "str": 4}, "raw_count": 2}
+{"key": "medtagger/MedTagger|backend/medtagger/api/scans/business.py|_add_brush_element|files", "types": ["Dict[str, Any]", "Dict[str, bytes]", "Dict[str, io.BytesIO]"], "error": null, "votes": {"Dict[str, Any]": 5, "Dict[str, bytes]": 4, "Dict[str, io.BytesIO]": 1}, "raw_count": 3}
+{"key": "rrwt/daily-coding-challenge|gfg/dp/fibonacci_numbers.py|fibonacci_space_optimized|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "douglasdaly/frequent-py|tests/test_messaging.py|TestMessageBus.test_create|__RET__", "types": ["None"], "error": null, "votes": {"None": 10}, "raw_count": 1}
+{"key": "zeromake/aiko|aiko/utils.py|ProxyAttr.access|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "khoihd/pyDcop|pydcop/computations_graph/objects.py|ComputationGraph.computation|node_name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "misterfusion/shmooganography2019|stegano/tools.py|n_at_a_time|__RET__", "types": ["Iterator[Tuple[Union[int, str]]]", "Iterator[Tuple[int, Union[int, str]]]", "Iterator[Tuple[Union[int, str], ...]]", "Iterator[Tuple[int, ...]]", "Iterator[Tuple[int, str]]"], "error": null, "votes": {"Iterator[Tuple[Union[int, str]]]": 3, "Iterator[Tuple[int, Union[int, str]]]": 2, "Iterator[Tuple[Union[int, str], ...]]": 2, "Iterator[Tuple[int, ...]]": 2, "Iterator[Tuple[int, str]]": 1}, "raw_count": 5}
+{"key": "zulip/zulip|zerver/views/realm.py|update_realm|name", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "neiljdo/dotfiles|.config/sublime-text-3/osx/Packages/Anaconda/anaconda_lib/explore_panel.py|ExplorerPanel.on_select|index", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "public-service-academy/ngsc-app|scripts/utils/git.py|_generate_commit_reminder|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "halhorn/openapi_tutorial|openapitutorial/controller/auth.py|AuthData._get_data_from_db|api_key", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "oyarsa/literate-lamp|literate_lamp/models/util.py|attention_over_sequence|vector", "types": ["torch.Tensor"], "error": null, "votes": {"torch.Tensor": 10}, "raw_count": 1}
+{"key": "JustFixNYC/nycdb-k8s-loader|wowutil.py|main|argv", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "gacou54/pyorthanc|pyorthanc/patient.py|Patient.is_empty|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "kurusugawa-computer/annofab-cli|annofabcli/input_data/list_input_data.py|ListInputData._find_task_id_list|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "wemake-services/wemake-python-styleguide|wemake_python_styleguide/logic/tree/loops.py|has_break|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "tulustul/MusicPlayer|src/core/plugging.py|Plugin.__init__|module", "types": ["ModuleType"], "error": null, "votes": {"ModuleType": 10}, "raw_count": 1}
+{"key": "home-assistant/home-assistant|homeassistant/components/insteon/climate.py|InsteonClimateEntity.target_temperature_high|__RET__", "types": ["Optional[float]"], "error": null, "votes": {"Optional[float]": 10}, "raw_count": 1}
+{"key": "zhammer/morning-cd-front|front/use_listens.py|get_listen|context", "types": ["Context"], "error": null, "votes": {"Context": 10}, "raw_count": 1}
+{"key": "pmulcaire/rosita|allennlp/data/dataset_readers/universal_dependencies.py|UniversalDependenciesDatasetReader.text_to_instance|upos_tags", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "naturalness/sensibility|sensibility/format_fix.py|Replace.pos|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "eddieantonio/pseudo-plains-cree|pseudo_plains_cree/_grammar.py|Concatenation.to_regex|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "takahi-i/hideout|hideout/area.py|Keeper.resume_or_generate|func", "types": ["Callable", "Callable[..., Any]"], "error": null, "votes": {"Callable": 9, "Callable[..., Any]": 1}, "raw_count": 2}
+{"key": "guilhermehas/crypto|src/transaction_pool.py|TransactionPool.get_best_transactions|n", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "bkgoksel/squid|model/text_processor.py|TextProcessor.process|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "kigawas/minichain|chain/transaction.py|Transaction.total_input|__RET__", "types": ["Decimal"], "error": null, "votes": {"Decimal": 10}, "raw_count": 1}
+{"key": "ZhengDeQuan/allennlp-dureader|allennlp/models/model.py|Model.decode|output_dict", "types": ["Dict[str, torch.Tensor]"], "error": null, "votes": {"Dict[str, torch.Tensor]": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-base|arxiv/mail/mail.py|_send|password", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "crazerace/game-service|app/service/game_service.py|start_game|game_id", "types": ["str", "int"], "error": null, "votes": {"str": 9, "int": 1}, "raw_count": 2}
+{"key": "eddieantonio/ad-hoc-miner|sensibility/miner/util.py|filehashes|__RET__", "types": ["Iterator[str]"], "error": null, "votes": {"Iterator[str]": 10}, "raw_count": 1}
+{"key": "amackillop/pymonads|tests/applicative_laws.py|applicative_is_interchangeable|ap", "types": ["Applicative", "Applicative[A]"], "error": null, "votes": {"Applicative": 9, "Applicative[A]": 1}, "raw_count": 2}
+{"key": "excars/excars-back|excars/config.py|get_bool|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "volfpeter/markyp-bootstrap4|markyp_bootstrap4/collapses.py|collapse|accordion_id", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "public-service-academy/ngsc-app|scripts/utils/git.py|assert_on_branch|error_message", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "mbarkhau/lib3to6|src/lib3to6/utils.py|transpile_and_dump|module_str", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "rsksmart/lumino|raiden/lightclient/lightclientmessages/light_client_protocol_message.py|DbLightClientProtocolMessage.__init__|light_client_protocol_message", "types": ["LightClientProtocolMessage"], "error": null, "votes": {"LightClientProtocolMessage": 10}, "raw_count": 1}
+{"key": "lschlessinger1/MS-project|src/autoks/core/covariance.py|Covariance.as_dot|__RET__", "types": ["str", "None"], "error": null, "votes": {"str": 9, "None": 1}, "raw_count": 2}
+{"key": "rrwt/daily-coding-challenge|daily_problems/problem_201_to_300/220.py|_max_amount_rec|size", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "cheeseywhiz/dotfiles|.config/sublime-text-3/Packages/Anaconda/commands/get_lines.py|AnacondaGetLines._harvest_errors|error_type", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "kurusugawa-computer/annofab-api-python-client|annofabapi/generated_api2.py|AbstractAnnofabApi2.get_organization_members_v2|__RET__", "types": ["Tuple[OrganizationMemberList, requests.Response]"], "error": null, "votes": {"Tuple[OrganizationMemberList, requests.Response]": 10}, "raw_count": 1}
+{"key": "zulip/zulip|zerver/webhooks/circleci/view.py|api_circleci_webhook|user_profile", "types": ["UserProfile"], "error": null, "votes": {"UserProfile": 10}, "raw_count": 1}
+{"key": "piccolo-orm/piccolo|piccolo/query/methods/alter.py|Alter.add_foreign_key_constraint|referenced_table_name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "dragorhast/server|tests/service/test_verify_token.py|TestFirebaseVerifier.test_verify|passes", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-base|arxiv/mail/mail.py|_get_default_sender|__RET__", "types": ["Optional[str]", "str"], "error": null, "votes": {"Optional[str]": 7, "str": 3}, "raw_count": 2}
+{"key": "ChrisCummins/phd|datasets/benchmarks/gpgpu/gpgpu.py|RodiniaBenchmarkSuite.benchmarks|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "PennyDreadfulMTG/Penny-Dreadful-Tools|decksite/controllers/people.py|achievements_redirect|__RET__", "types": ["Response", "wrappers.Response"], "error": null, "votes": {"Response": 9, "wrappers.Response": 1}, "raw_count": 2}
+{"key": "skeept/dotvim|pack/bundle/opt/denite/rplugin/python3/denite/filter/matcher/clap.py|Filter._get_clap_result|candidates", "types": ["List[Dict[str, Any]]"], "error": null, "votes": {"List[Dict[str, Any]]": 10}, "raw_count": 1}
+{"key": "AnesBenmerzoug/depender|depender/graph/structure.py|StructureGraph.add_edge|source", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "radekm/guitar-tricks-downloader|gtd.py|get_lessons|course_url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ChrisCummins/phd|deeplearning/ml4pl/testing/random_unlabelled_graph_database_generator_test.py|node_y_dimensionality|__RET__", "types": ["Any", "int"], "error": null, "votes": {"Any": 8, "int": 2}, "raw_count": 2}
+{"key": "3lpsy/bountydns|boucanpy/api/routers/dns_record/router.py|destroy|dns_record_id", "types": ["int", "str"], "error": null, "votes": {"int": 8, "str": 2}, "raw_count": 2}
+{"key": "szymanskir/SpeechCommands-RNN|rnnhearer/data_reader.py|DataReader.read|__RET__", "types": ["Tuple[List[Tuple[Path, str]], List[Tuple[Path, str]]]"], "error": null, "votes": {"Tuple[List[Tuple[Path, str]], List[Tuple[Path, str]]]": 10}, "raw_count": 1}
+{"key": "dragonchain/dragonchain|dragonchain/lib/interfaces/local/disk.py|does_superkey_exist|location", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "chernals/zgoubidoo|zgoubidoo/outputs.py|read_fai_file|path", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "openzipkin-contrib/apache-release-verification|src/main.py|fetch_project|base_url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "recipeyak/recipeyak|backend/core/schedule/test_team_calendar.py|test_fetching_team_cal_v2_content|recipe", "types": ["Recipe"], "error": null, "votes": {"Recipe": 10}, "raw_count": 1}
+{"key": "icgood/pymap|pymap/interfaces/backend.py|ServiceInterface.__init__|backend", "types": ["BackendInterface", "LoginProtocol", "Any"], "error": null, "votes": {"BackendInterface": 7, "LoginProtocol": 2, "Any": 1}, "raw_count": 3}
+{"key": "identinetics/PVZDweb|portaladmin/tests/test_mdstatement_model.py|assert_equal|ed_path_no", "types": ["Optional[int]", "int"], "error": null, "votes": {"Optional[int]": 9, "int": 1}, "raw_count": 2}
+{"key": "icgood/pymap|pymap/parsing/response/code.py|UidNext.__init__|next_", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "pyslackers/slack-sansio|slack/io/aiohttp.py|SlackAPI._request|__RET__", "types": ["Tuple[int, bytes, MutableMapping[str, Any]]", "Tuple[int, bytes, MutableMapping[str, str]]"], "error": null, "votes": {"Tuple[int, bytes, MutableMapping[str, Any]]": 6, "Tuple[int, bytes, MutableMapping[str, str]]": 4}, "raw_count": 2}
+{"key": "datawire/kubernaut|kubernaut/config/cmd.py|_fmt_backend|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "tir-bogo/BeoAnalyzer|logfile/operations/operation_base.py|OperationBase.regex_expression_instruction|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "hpand3/amundsen-test|amundsenfrontendlibrary/amundsen_application/api/metadata/v0.py|_update_table_owner|owner", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "adbpy/wire-protocol|adbwp/message.py|write|__RET__", "types": ["Message"], "error": null, "votes": {"Message": 10}, "raw_count": 1}
+{"key": "aharabara/psyduck|psy/client/message.py|Message.__str__|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "steemit/jussi|jussi/cache/ttl.py|TTL.__hash__|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "jmolinski/traktpy|trakt/core/paths/endpoint_mappings/scrobble.py|ScrobbleI._prepare_episode_data|show", "types": ["Optional[Union[Show, Dict[str, Any]]]", "Optional[Show]", "Union[Show, Dict[str, Any]]"], "error": null, "votes": {"Optional[Union[Show, Dict[str, Any]]]": 5, "Optional[Show]": 2, "Union[Show, Dict[str, Any]]": 1}, "raw_count": 3}
+{"key": "zspatter/network-simulation|network_simulator/OrganAllocator.py|OrganAllocator.find_best_match|weights", "types": ["Dict[str, int]"], "error": null, "votes": {"Dict[str, int]": 10}, "raw_count": 1}
+{"key": "visit-dav/visit-deps|windowsbuild/MSVC2017/python/3.7.7/Lib/site-packages/Sphinx-2.2.1-py3.7.egg/sphinx/environment/__init__.py|BuildEnvironment._read_parallel|docnames", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "NeonSpectrum/neonbot-python|neonbot/cogs/administration.py|Administration.reload|ext", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "myslak71/koles|src/koles/checker.py|KolesChecker._get_bad_words|__RET__", "types": ["Generator[str, None, None]"], "error": null, "votes": {"Generator[str, None, None]": 10}, "raw_count": 1}
+{"key": "ChrisCummins/phd|deeplearning/ml4pl/testing/random_unlabelled_graph_database_generator_test.py|graph_x_dimensionality|__RET__", "types": ["Any", "int"], "error": null, "votes": {"Any": 9, "int": 1}, "raw_count": 2}
+{"key": "sashgorokhov/edp|edp/journal.py|JournalReader.get_latest_file_events|__RET__", "types": ["List[Event]"], "error": null, "votes": {"List[Event]": 10}, "raw_count": 1}
+{"key": "eecs-autograder/autograder-sandbox|autograder_sandbox/autograder_sandbox.py|AutograderSandbox.run_command|args", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "spectria/tildes|tildes/tildes/models/comment/comment.py|Comment.labels_by_user|user", "types": ["User"], "error": null, "votes": {"User": 10}, "raw_count": 1}
+{"key": "trustlines-protocol/contract-deploy-tools|src/deploy_tools/deploy.py|decrypt_private_key|password", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "lk-geimfari/mimesis|mimesis/providers/text.py|Text.title|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "rrwt/daily-coding-challenge|daily_problems/problem_101_to_200/problem_157.py|has_palindrome|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "TheAlgorithms/Python|ciphers/atbash.py|atbash_slow|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "zulip/zulip|zerver/views/upload.py|serve_file_url_backend|filename", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "lmacken/binance-chain-python|binancechain/wallet.py|Wallet.__init__|testnet", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "dbgrigsby/Postr|postr/instagram_postr.py|Instagram.post_video|url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "hnakamur/sphinx-deb|doc/usage/extensions/example_google.py|function_with_pep484_type_annotations|param1", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "fyndata/gcp-utils-python|fd_gcp/gcp_kms.py|compose_key_ring_grn|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "pycodegen/python-codegen|py_type_extractor/test_fixtures/func_return_none.py|func_return_none|__RET__", "types": ["None", "NoneType"], "error": null, "votes": {"None": 5, "NoneType": 5}, "raw_count": 2}
+{"key": "hellonarrativ/stilly|src/stilly/actors/base_actor.py|BaseActor.__init__|address", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "eecs230/code|lec03/collisions.py|input_circle|__RET__", "types": ["Circle"], "error": null, "votes": {"Circle": 10}, "raw_count": 1}
+{"key": "JojiKoike/OMWebAppEngine|app/omwebapp/entity/response/body/default_values.py|DefaultValues.__init__|simulation_options", "types": ["Dict[str, Any]", "Dict[str, Union[str, int, float, bool]]", "Any"], "error": null, "votes": {"Dict[str, Any]": 5, "Dict[str, Union[str, int, float, bool]]": 4, "Any": 1}, "raw_count": 3}
+{"key": "ChrisCummins/phd|datasets/benchmarks/gpgpu/gpgpu.py|AmdAppSdkBenchmarkSuite.benchmarks|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "spectria/tildes|tildes/scripts/lift_expired_temporary_bans.py|lift_expired_temporary_bans|config_path", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Hanaasagi/pymem|pymem/debugger/lldb.py|LLDBDebugger._format_command|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "oyarsa/literate-lamp|literate_lamp/models/advanced_xlnet.py|AdvancedXLNetClassifier.__init__|encoder_dropout", "types": ["float"], "error": null, "votes": {"float": 10}, "raw_count": 1}
+{"key": "matthewdeanmartin/jiggle_version|jiggle_version/utils.py|die|why", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/learner/functional_learner.py|FunctionalLearner.enrich_during_description|__RET__", "types": ["None", "PerceptionSemanticAlignment"], "error": null, "votes": {"None": 9, "PerceptionSemanticAlignment": 1}, "raw_count": 2}
+{"key": "lefta/ehlit-prototype|ehlit/parser/grammar.py|statement|__RET__", "types": ["List[Union[return_instruction, variable_assignment, local_variable_declaration, expression]]", "List[Union[FunctionType, VariableType, DeclarationType, ExpressionType]]", "List[Union[Callable[[], Any], Callable[[], Any], Callable[[], Any], Callable[[], Any]]]", "List[Union[function, function, function, function]]"], "error": null, "votes": {"List[Union[return_instruction, variable_assignment, local_variable_declaration, expression]]": 7, "List[Union[FunctionType, VariableType, DeclarationType, ExpressionType]]": 1, "List[Union[Callable[[], Any], Callable[[], Any], Callable[[], Any], Callable[[], Any]]]": 1, "List[Union[function, function, function, function]]": 1}, "raw_count": 4}
+{"key": "HyperionGray/trio-chrome-devtools-protocol|trio_cdp/generated/audits.py|get_encoded_response|__RET__", "types": ["Tuple[Optional[str], int, int]"], "error": null, "votes": {"Tuple[Optional[str], int, int]": 10}, "raw_count": 1}
+{"key": "irrdnet/irrd4|irrd/utils/pgp.py|validate_pgp_signature|__RET__", "types": ["Tuple[Optional[str], Optional[str]]"], "error": null, "votes": {"Tuple[Optional[str], Optional[str]]": 10}, "raw_count": 1}
+{"key": "ZubAnt/lingany-data-access|manage/data_manager/manager/models/category.py|Category.__init__|uid", "types": ["UUID"], "error": null, "votes": {"UUID": 10}, "raw_count": 1}
+{"key": "GoC-Spending/fuzzy-tribble|src/tribble/transformers/vendor_name_normalizer.py|VendorNameNormalizer._remove_punctuation|vendor_name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "zeromake/aiko|aiko/request.py|Request.schema|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "bitpanda-labs/loggo|loggo/_loggo.py|Loggo.stop|allow_errors", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "TheAlgorithms/Python|maths/armstrong_numbers.py|narcissistic_number|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "jonasrauber/foolbox|foolbox/attacks/fast_gradient_method.py|LinfFastGradientAttack.__init__|random_start", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "Curt-Park/rainbow-is-all-you-need|segment_tree.py|SegmentTree.__init__|capacity", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "kitovu-bot/kitovu|src/kitovu/sync/syncplugin.py|AbstractSyncPlugin.retrieve_file|path", "types": ["pathlib.Path", "str"], "error": null, "votes": {"pathlib.Path": 8, "str": 2}, "raw_count": 2}
+{"key": "francislata/Image-Caption-Generator|image_caption_generator/datasets/coco2014.py|COCO2014._create_img_to_lbl_csv|ds_path", "types": ["Path", "Union[Path, str]", "str"], "error": null, "votes": {"Path": 7, "Union[Path, str]": 2, "str": 1}, "raw_count": 3}
+{"key": "redzej/graphene-permissions|graphene_permissions/permissions.py|BasePermission.has_filter_permission|info", "types": ["ResolveInfo"], "error": null, "votes": {"ResolveInfo": 10}, "raw_count": 1}
+{"key": "common-workflow-language/cwltool|cwltool/docker_id.py|boot2docker_running|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "hpand3/amundsen-test|amundsenfrontendlibrary/amundsen_application/base/base_preview_client.py|BasePreviewClient.get_preview_data|params", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "bitranox/lib_list|lib_list/lib_list.py|ls_strip_list|list_of_strings", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/model/transformer/_estimator.py|TransformerEstimator.__init__|time_features", "types": ["Optional[List[TimeFeature]]", "Optional[Sequence[TimeFeature]]", "Optional[Callable[[int], List[TimeFeature]]]", "List[TimeFeature]"], "error": null, "votes": {"Optional[List[TimeFeature]]": 7, "Optional[Sequence[TimeFeature]]": 1, "Optional[Callable[[int], List[TimeFeature]]]": 1, "List[TimeFeature]": 1}, "raw_count": 4}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|make_drink_from_template|noise_objects", "types": ["Iterable[TemplateObjectVariable]", "List[TemplateObjectVariable]"], "error": null, "votes": {"Iterable[TemplateObjectVariable]": 8, "List[TemplateObjectVariable]": 2}, "raw_count": 2}
+{"key": "srittau/dbupgrade|dbupgrade/args.py|Arguments.__init__|api_level", "types": ["Optional[int]"], "error": null, "votes": {"Optional[int]": 10}, "raw_count": 1}
+{"key": "byceps/byceps|byceps/services/attendance/service.py|_get_attendee_ticket_sort_key|__RET__", "types": ["Tuple[bool, Optional[str], bool]"], "error": null, "votes": {"Tuple[bool, Optional[str], bool]": 10}, "raw_count": 1}
+{"key": "TheAlgorithms/Python|cellular_automata/one_dimensional.py|new_generation|__RET__", "types": ["List[int]"], "error": null, "votes": {"List[int]": 10}, "raw_count": 1}
+{"key": "raiden-network/raiden|tools/debugging/replay_wal.py|print_attributes|translator", "types": ["Optional[Translator]"], "error": null, "votes": {"Optional[Translator]": 10}, "raw_count": 1}
+{"key": "icgood/pymap|pymap/parsing/specials/options.py|ExtensionOptions._parse_paren|buf", "types": ["memoryview", "bytes"], "error": null, "votes": {"memoryview": 9, "bytes": 1}, "raw_count": 2}
+{"key": "dtr-org/unit-e-experiments|blockchain/simnet.py|SimNet.__init__|num_blocks_for_median_timestamp", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "crazerace/game-service|app/service/game_service.py|_map_questions_to_game|game_id", "types": ["UUID", "str", "uuid.UUID"], "error": null, "votes": {"UUID": 6, "str": 3, "uuid.UUID": 1}, "raw_count": 3}
+{"key": "h4nyu/aplf|app/aplf/t3tsc/train.py|train_cv|val_indices", "types": ["t.Sequence[int]"], "error": null, "votes": {"t.Sequence[int]": 10}, "raw_count": 1}
+{"key": "henne90gen/tower_defense|tower_defense/entities/entity.py|Entity.render|batch", "types": ["Batch", "pyglet.graphics.Batch"], "error": null, "votes": {"Batch": 9, "pyglet.graphics.Batch": 1}, "raw_count": 2}
+{"key": "qt/qtqa|scripts/jira/jira-bug-closer/config/config.py|Config.__init__|section", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "spectria/tildes|tildes/tildes/lib/datetime.py|SimpleHoursPeriod.from_short_form|short_form", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "raccoonrat/nucypher|nucypher/blockchain/eth/constants.py|datetime_to_period|datetime", "types": ["maya.core.MayaDT", "maya.MayaDT", "maya.OpenMaya.MayaDT", "maya.core.api.MayaDT"], "error": null, "votes": {"maya.core.MayaDT": 5, "maya.MayaDT": 3, "maya.OpenMaya.MayaDT": 1, "maya.core.api.MayaDT": 1}, "raw_count": 4}
+{"key": "wemake-services/wemake-python-styleguide|wemake_python_styleguide/logic/naming/logical.py|is_too_short_name|trim", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "stxnext/pymongo-migrate|src/pymongo_migrate/loader.py|load_module_migrations|__RET__", "types": ["Generator[MigrationModuleWrapper, None, None]"], "error": null, "votes": {"Generator[MigrationModuleWrapper, None, None]": 10}, "raw_count": 1}
+{"key": "naturalness/sensibility|sensibility/vocabulary.py|Vocabulary.__init__|entries", "types": ["Iterable[Entry]"], "error": null, "votes": {"Iterable[Entry]": 10}, "raw_count": 1}
+{"key": "18-2-SKKU-OSS/2018-2-OSS-L5|tools/droplets/create.py|exit_if_droplet_exists|recreate", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "betagouv/zam|repondeur/zam_repondeur/models/__init__.py|_get_one|__RET__", "types": ["Tuple[Any, bool]", "Tuple[Model, bool]", "Tuple[Base, bool]"], "error": null, "votes": {"Tuple[Any, bool]": 5, "Tuple[Model, bool]": 4, "Tuple[Base, bool]": 1}, "raw_count": 3}
+{"key": "extsoft/dp-151|oct/tests/web/login.py|Login.login_nonexistent_email|grid", "types": ["str", "Remote"], "error": null, "votes": {"str": 9, "Remote": 1}, "raw_count": 2}
+{"key": "epiqc/qutrits|cirq/contrib/paulistring/pauli_string_optimize.py|pauli_string_optimized_circuit|__RET__", "types": ["circuits.Circuit", "cirq.Circuit"], "error": null, "votes": {"circuits.Circuit": 9, "cirq.Circuit": 1}, "raw_count": 2}
+{"key": "capnfabs/emoji-haiku|emoji/spec_parser.py|_scan_codepoints_file|__RET__", "types": ["Iterable[Tuple[str, str, str]]", "Iterable[Tuple[str, str, Optional[str]]]"], "error": null, "votes": {"Iterable[Tuple[str, str, str]]": 8, "Iterable[Tuple[str, str, Optional[str]]]": 2}, "raw_count": 2}
+{"key": "rrwt/daily-coding-challenge|daily_problems/problem_0_to_100/problem_41.py|backtrack_fi|start", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|_x_has_y_template|person", "types": ["TemplateObjectVariable"], "error": null, "votes": {"TemplateObjectVariable": 10}, "raw_count": 1}
+{"key": "emkor/audiopyle|backend/audiopyle/lib/models/metric_transform.py|SegmentLabelShareRatioTransformation._call_on_variable_step|feature", "types": ["VampyVariableStepFeature"], "error": null, "votes": {"VampyVariableStepFeature": 10}, "raw_count": 1}
+{"key": "braveheart12/Raiden|raiden/utils/upgrades.py|get_file_lock|db_filename", "types": ["str", "Path"], "error": null, "votes": {"str": 9, "Path": 1}, "raw_count": 2}
+{"key": "ChazZeromus/web-switch|webswitch/router/connection.py|ConnectionList.__len__|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "extsoft/dp-151|oct/pages/brands.py|BrandsPage.load|device", "types": ["Device"], "error": null, "votes": {"Device": 10}, "raw_count": 1}
+{"key": "tqa236/python_exercism|yacht/yacht.py|FOURS|dice", "types": ["List[int]"], "error": null, "votes": {"List[int]": 10}, "raw_count": 1}
+{"key": "zhammer/adventure-anywhere|adventure_anywhere/game.py|GameEngine.last_output|__RET__", "types": ["Optional[str]", "Optional[io.StringIO]", "str"], "error": null, "votes": {"Optional[str]": 7, "Optional[io.StringIO]": 2, "str": 1}, "raw_count": 3}
+{"key": "tir-bogo/BeoAnalyzer|logfile/operations/operation_base.py|OperationBase.sort_type_instruction|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "zulip/zulip|zerver/webhooks/papertrail/view.py|api_papertrail_webhook|request", "types": ["HttpRequest"], "error": null, "votes": {"HttpRequest": 10}, "raw_count": 1}
+{"key": "ymoch/preacher|examples/plugin/custom_matcher.py|IsEven._matches|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "rrwt/daily-coding-challenge|gfg/trees/tree_density.py|density|root_node", "types": ["Optional[Node]"], "error": null, "votes": {"Optional[Node]": 10}, "raw_count": 1}
+{"key": "persephone-tools/persephone-web-API|persephone_api/api_endpoints/audio.py|create_audio|base_path", "types": ["Optional[Path]"], "error": null, "votes": {"Optional[Path]": 10}, "raw_count": 1}
+{"key": "zackhsi/n26stats|n26stats/money.py|quantize|value", "types": ["Decimal"], "error": null, "votes": {"Decimal": 10}, "raw_count": 1}
+{"key": "NRCan/energuide_api|extract_endpoint/tests/test_azure_utils.py|sample_filename|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "CarlBeek/eth2.0-deposit-tooling|utils/crypto.py|scrypt|n", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-filemanager|filemanager/domain/index.py|FileIndex.items|is_removed", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "lykius/bdd-yolo|yolo/darknet.py|Darknet.__init__|height", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "python-dirbtuves/it-brandos-egzaminai|exams/E2014/pagrindinis/u2/u2.py|main|path", "types": ["Path"], "error": null, "votes": {"Path": 10}, "raw_count": 1}
+{"key": "cympfh/fastcnn|core/entity/metadata.py|Metadata.dump|file_path", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ABitMoreDepth/twitterELK|containers/ingress/ingress/data_processing/processing.py|DataProcessor.store_data|data", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "TheAlgorithms/Python|maths/volume.py|vol_cone|height", "types": ["float"], "error": null, "votes": {"float": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/mx/representation/mean_scaling.py|MeanScaling.post_transform|rep_params", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/model/deep_factor/_estimator.py|DeepFactorEstimator.__init__|context_length", "types": ["Optional[int]"], "error": null, "votes": {"Optional[int]": 10}, "raw_count": 1}
+{"key": "DeepDarkOdyssey/uatu|uatu/core/run.py|Run.save|metrics", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "AleksanderGondek/pipwatch|api/pipwatch_api/namespaces/v1/tags.py|Tag.delete|tag_id", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ZhengDeQuan/allennlp-dureader|allennlp/models/model.py|Model.load|cuda_device", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/model/seq2seq/_seq2seq_estimator.py|RNN2QRForecaster.__init__|encoder_rnn_layer", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "raiden-network/raiden-services|tests/monitoring/monitoring_service/test_handlers.py|setup_state_with_closed_channel|__RET__", "types": ["Context"], "error": null, "votes": {"Context": 10}, "raw_count": 1}
+{"key": "nikialeksey/imeerk|imeerk/migrations/DbVersion.py|DbVersion.__init__|table", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "byceps/byceps|byceps/util/checkdigit.py|calculate_check_digit|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "zulip/zulip|corporate/models.py|get_customer_by_realm|realm", "types": ["Realm"], "error": null, "votes": {"Realm": 10}, "raw_count": 1}
+{"key": "zeromake/aiko|aiko/request.py|Request.fresh|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "homeworkprod/byceps|byceps/services/news/service.py|find_aggregated_item_by_slug|published_only", "types": ["bool", "Optional[bool]"], "error": null, "votes": {"bool": 9, "Optional[bool]": 1}, "raw_count": 2}
+{"key": "robinhood/faust|faust/tables/base.py|Collection.remove_from_stream|stream", "types": ["StreamT"], "error": null, "votes": {"StreamT": 10}, "raw_count": 1}
+{"key": "akeebismail/tradebot|trade/data/history.py|load_cached_data_for_updating|timerage", "types": ["Optional[TimeRange]"], "error": null, "votes": {"Optional[TimeRange]": 10}, "raw_count": 1}
+{"key": "nikitanovosibirsk/jj|jj/logs/formatters/_simple_formatter.py|SimpleFormatter.format_response|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "BNDKPNTR/EmployeeScheduler|DeepQScheduler/addOnlyEnvironment.py|AddOnlyEnvironment.num_actions|__RET__", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "OpenAgInitiative/openag-device-software|device/peripherals/common/adt7470/driver.py|ADT7470Driver.read_version|retry", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "equinor/gordo-components|gordo/util/text.py|replace_all_non_ascii_chars|s", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "rotkehlchenio/rotkehlchen|tools/data_faker/data_faker/fake_binance.py|FakeBinance.get_balance|__RET__", "types": ["Optional[FVal]", "Optional[Asset]"], "error": null, "votes": {"Optional[FVal]": 9, "Optional[Asset]": 1}, "raw_count": 2}
+{"key": "ocf/ocfweb|ocfweb/docs/views/buster_upgrade.py|ThingToUpgrade.from_hostname|comments", "types": ["Optional[str]"], "error": null, "votes": {"Optional[str]": 10}, "raw_count": 1}
+{"key": "src-d/formatml|formatml/training/trainer.py|Trainer._compute_metrics|send_event", "types": ["Callable[[], None]", "Callable", "Callable[[None], None]"], "error": null, "votes": {"Callable[[], None]": 7, "Callable": 2, "Callable[[None], None]": 1}, "raw_count": 3}
+{"key": "scality/metalk8s|buildchain/buildchain/utils.py|bind_mount|source", "types": ["Path", "str"], "error": null, "votes": {"Path": 8, "str": 2}, "raw_count": 2}
+{"key": "rrwt/daily-coding-challenge|daily_problems/problem_101_to_200/problem_172.py|get_indices|text", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "naturalness/sensibility|sensibility/miner/corpus.py|Corpus.get_source|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "jstern/aoc2018|aoc2018/grid.py|cross|o", "types": ["Point2D"], "error": null, "votes": {"Point2D": 10}, "raw_count": 1}
+{"key": "steemit/jussi|jussi/cache/ttl.py|TTL.__ge__|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "barufa/TriviaSolver|code/Solvers/Method.py|zip|__RET__", "types": ["List[Tuple[Tvar1, Tvar2]]"], "error": null, "votes": {"List[Tuple[Tvar1, Tvar2]]": 10}, "raw_count": 1}
+{"key": "rrwt/daily-coding-challenge|daily_problems/problem_101_to_200/problem_192.py|can_reach_end|arr", "types": ["List[int]"], "error": null, "votes": {"List[int]": 10}, "raw_count": 1}
+{"key": "mihirkale815/augment|allennlp/allennlp/commands/evaluate.py|evaluate|instances", "types": ["Iterable[Instance]"], "error": null, "votes": {"Iterable[Instance]": 10}, "raw_count": 1}
+{"key": "reddit/baseplate.py|baseplate/lib/message_queue.py|MessageQueue.put|message", "types": ["str", "Any"], "error": null, "votes": {"str": 8, "Any": 2}, "raw_count": 2}
+{"key": "bocadilloproject/bocadillo|bocadillo/compat.py|is_asgi3|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "Curt-Park/rainbow-is-all-you-need|segment_tree.py|SegmentTree._operate_helper|node_end", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "Zenith00/aur-sync|aursync/sync.py|Sync.publish|channels", "types": ["Optional[mpmc.Channels]", "Optional[Union[mpmc.T_m, Iterable[mpmc.T_m]]]", "Optional[Union[str, Iterable[str]]]", "Optional[List[mpmc.T_m]]", "Optional[mpmc.T_m]", "Optional[mpmc.T_c]"], "error": null, "votes": {"Optional[mpmc.Channels]": 2, "Optional[Union[mpmc.T_m, Iterable[mpmc.T_m]]]": 2, "Optional[Union[str, Iterable[str]]]": 2, "Optional[List[mpmc.T_m]]": 2, "Optional[mpmc.T_m]": 1, "Optional[mpmc.T_c]": 1}, "raw_count": 6}
+{"key": "Bigfootjon/lowerpines|lowerpines/endpoints/group.py|GroupMessagesManager.recent|count", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "golemfactory/concent|concent_api/core/validation.py|validate_resolution|resolution", "types": ["List[int]"], "error": null, "votes": {"List[int]": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/mx/representation/representation_chain.py|RepresentationChain.post_transform|rep_params", "types": ["Any", "Dict[str, Any]"], "error": null, "votes": {"Any": 9, "Dict[str, Any]": 1}, "raw_count": 2}
+{"key": "CrossR/nvim_diary_template|rplugin/python3/nvim_diary_template/helpers/neovim_helpers.py|set_line_content|line_offset", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "kurusugawa-computer/annofab-api-python-client|annofabapi/generated_api2.py|AbstractAnnofabApi2.get_annotation_specs_v2|project_id", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "fnl/syntok|syntok/_segmentation_states.py|State.next_is_alphanumeric|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|bare_move_template|background", "types": ["Iterable[OntologyNode]", "immutableset"], "error": null, "votes": {"Iterable[OntologyNode]": 9, "immutableset": 1}, "raw_count": 2}
+{"key": "ddionrails/ddionrails|ddionrails/data/views.py|variable_json|request", "types": ["WSGIRequest"], "error": null, "votes": {"WSGIRequest": 10}, "raw_count": 1}
+{"key": "abmazhr/lets_talk|bidirectional-communication-service/src/domain/gateway/http_client.py|HttpClient.post|url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "p7g/py262|py262/environment/global_environment_record.py|GlobalEnvironmentRecord.get_binding_value|strict", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "raiden-network/raiden|tools/debugging/stress_test_transfers.py|transfer_and_assert_successful|base_url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "PennyDreadfulMTG/Penny-Dreadful-Tools|modo_bugs/scrape_announcements.py|parse_build_notes|h", "types": ["Tag", "BeautifulSoup"], "error": null, "votes": {"Tag": 9, "BeautifulSoup": 1}, "raw_count": 2}
+{"key": "zhammer/adventure-anywhere|sms_adventure/handler.py|preprocess_command|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "oughtinc/patchwork|patchwork/interface.py|UserInterface.do_ask|arg", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ahawker/lopper|chalicelib/payload.py|_is_pull_request_head_branch_included|head_branch_exclusion", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "i-lovelife/allennlp-speech|src/data/mel_spectrogram.py|MelSpectrogram.__init__|max_db", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "quinoa42/dotfiles|applications/nvim/pack/ui/opt/denite.nvim/rplugin/python3/denite/kind/file.py|Kind.action_preview|__RET__", "types": ["None"], "error": null, "votes": {"None": 10}, "raw_count": 1}
+{"key": "eddieantonio/pseudo-plains-cree|pseudo_plains_cree/_grammar.py|Grammar.__setitem__|definition", "types": ["Production", "Union[Production, Grammar, ProductionReference, Terminal, Maybe, Concatenation, Alternation, Parser]", "Production | ProductionReference | Terminal | Maybe | Concatenation | Alternation", "Union[Production, str]", "Any"], "error": null, "votes": {"Production": 6, "Union[Production, Grammar, ProductionReference, Terminal, Maybe, Concatenation, Alternation, Parser]": 1, "Production | ProductionReference | Terminal | Maybe | Concatenation | Alternation": 1, "Union[Production, str]": 1, "Any": 1}, "raw_count": 5}
+{"key": "PacktPublishing/Mastering-Object-Oriented-Python-Second-Edition|Chapter_4/ch04_ex4.py|Card.__init__|suit", "types": ["Suit"], "error": null, "votes": {"Suit": 10}, "raw_count": 1}
+{"key": "invinst/invisible-flow|invisible_flow/storage/local_storage.py|LocalStorage.store_byte_string|path", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "jamescooke/flake8-aaa|src/flake8_aaa/checker.py|Checker.__init__|filename", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Abstract-Tech/derex.runner|tests/test_project.py|create_settings_file|project_root", "types": ["Path"], "error": null, "votes": {"Path": 10}, "raw_count": 1}
+{"key": "raiden-network/raiden|tools/debugging/stress_test_transfers.py|restart_network|running_nodes", "types": ["List[RunningNode]"], "error": null, "votes": {"List[RunningNode]": 10}, "raw_count": 1}
+{"key": "pyslackers/website|pyslackersweb/middleware.py|request_context_middleware|__RET__", "types": ["web.StreamResponse"], "error": null, "votes": {"web.StreamResponse": 10}, "raw_count": 1}
+{"key": "home-assistant/home-assistant|homeassistant/components/elgato/light.py|ElgatoLight.device_info|__RET__", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/model/gpvar/_network.py|GPVARPredictionNetwork.hybrid_forward|past_target_cdf", "types": ["Tensor"], "error": null, "votes": {"Tensor": 10}, "raw_count": 1}
+{"key": "kkweon/icarebot|icarebot/main.py|with_reddit_prefix|url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Caballero93/Hackathon_site|hackathon/hackathon/energy/rating.py|get_physics_metrics|match", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "feluxe/sty|make.py|build_wheel|cfg", "types": ["Cfg"], "error": null, "votes": {"Cfg": 10}, "raw_count": 1}
+{"key": "healty-diet/nutrition|nutrition/recipe_planner_widget/widgets/plan.py|PlanWidget.__init__|meals_amount", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "zeromake/restful_model|restful_model/utils.py|insert_sql|__RET__", "types": ["dml.Insert", "Insert"], "error": null, "votes": {"dml.Insert": 9, "Insert": 1}, "raw_count": 2}
+{"key": "PhilippSchindler/hydrand|hydrand/ed25519/test_signatures.py|test_raw|v", "types": ["TestVector"], "error": null, "votes": {"TestVector": 10}, "raw_count": 1}
+{"key": "fire015/run-my-image|app/monitor.py|process_log|message", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "dbgrigsby/Postr|postr/discord_api.py|post_text|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "aaront/puckdb|tests/test_fetch.py|database_teams|pool", "types": ["Pool"], "error": null, "votes": {"Pool": 10}, "raw_count": 1}
+{"key": "jaywink/socialhome|socialhome/users/serializers.py|ProfileSerializer.get_followed_tags|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "nikialeksey/meerk|meerk/slack/SimpleApi.py|SimpleApi.call|__RET__", "types": ["Dict[str, Any]", "Any"], "error": null, "votes": {"Dict[str, Any]": 9, "Any": 1}, "raw_count": 2}
+{"key": "kobinpy/kobin|tests/test_routes.py|view_int|__RET__", "types": ["Response"], "error": null, "votes": {"Response": 10}, "raw_count": 1}
+{"key": "Kartones/finished-games|finishedgames/catalogsources/admin/decorators.py|hyperlink_fg_platform|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "apache/incubator-superset|superset/utils/webdriver.py|WebDriverProxy.destroy|driver", "types": ["WebDriver"], "error": null, "votes": {"WebDriver": 10}, "raw_count": 1}
+{"key": "cdgreenidge/leabra7|leabra7/layer.py|Layer.observe_parts_attr|__RET__", "types": ["Any", "None"], "error": null, "votes": {"Any": 9, "None": 1}, "raw_count": 2}
+{"key": "trustlines-protocol/contract-deploy-tools|src/deploy_tools/cli.py|transact|function_name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "volfpeter/markyp-html|markyp_html/text.py|StyledTextFactory.p|kwargs", "types": ["Dict[str, PropertyValue]", "Dict[str, Any]"], "error": null, "votes": {"Dict[str, PropertyValue]": 6, "Dict[str, Any]": 4}, "raw_count": 2}
+{"key": "ChrisCummins/phd|tools/format/formatters/base/file_formatter.py|FileFormatter.Action|paths", "types": ["List[pathlib.Path]"], "error": null, "votes": {"List[pathlib.Path]": 10}, "raw_count": 1}
+{"key": "byceps/byceps|byceps/services/seating/seat_service.py|find_seat|__RET__", "types": ["Optional[DbSeat]"], "error": null, "votes": {"Optional[DbSeat]": 10}, "raw_count": 1}
+{"key": "reddit/baseplate.py|baseplate/lib/ratelimit/ratelimit.py|RateLimiter.__init__|backend", "types": ["RateLimitBackend"], "error": null, "votes": {"RateLimitBackend": 10}, "raw_count": 1}
+{"key": "rsksmart/lumino-contracts|raiden_contracts/tests/test_token.py|test_approve_transfer|get_accounts", "types": ["Callable[[int], List[Web3.Account]]", "Callable[[int], List[Web3]]", "Callable[[int], List[str]]", "Callable[[int], Tuple[Web3.Account, Web3.Account]]", "Callable[[int], Tuple[str, str]]"], "error": null, "votes": {"Callable[[int], List[Web3.Account]]": 4, "Callable[[int], List[Web3]]": 2, "Callable[[int], List[str]]": 2, "Callable[[int], Tuple[Web3.Account, Web3.Account]]": 1, "Callable[[int], Tuple[str, str]]": 1}, "raw_count": 5}
+{"key": "AleksanderGondek/pipwatch|api/pipwatch_api/core/after_request_handlers.py|allow_any_cors_request|__RET__", "types": ["response", "Response", "request"], "error": null, "votes": {"response": 7, "Response": 2, "request": 1}, "raw_count": 3}
+{"key": "awslabs/gluon-ts|src/gluonts/mx/trainer/_base.py|Trainer.__init__|minimum_learning_rate", "types": ["float"], "error": null, "votes": {"float": 10}, "raw_count": 1}
+{"key": "qt/qtqa|scripts/jira/jira-bug-closer/gerrit/streamparser.py|GerritStreamParser.parse|data", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Metatavu/reifer-monitor|src/serverconnection.py|ServerConnection.refresh_work_run|workstation_code", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "kurusugawa-computer/annofab-cli|annofabcli/input_data/list_input_data_merged_task.py|ListInputDataMergedTaskMain._filter_input_data|input_data_name_list", "types": ["Optional[List[str]]"], "error": null, "votes": {"Optional[List[str]]": 10}, "raw_count": 1}
+{"key": "jaywhy13/ml-mentorship|mentorship/gmail/api.py|GmailApi.get_messages|__RET__", "types": ["List[MessageId]"], "error": null, "votes": {"List[MessageId]": 10}, "raw_count": 1}
+{"key": "JakobGM/WikiLinks|examiner/models.py|PdfUrl.__repr__|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Bigfootjon/lowerpines|lowerpines/endpoints/group.py|GroupsChangeOwnersRequest.__init__|group_id", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/curriculum/phase1_curriculum.py|_make_come_curriculum|num_samples", "types": ["Optional[int]", "int"], "error": null, "votes": {"Optional[int]": 7, "int": 3}, "raw_count": 2}
+{"key": "ChrisCummins/phd|programl/task/dataflow/ggnn.py|TrainDataflowGGNN|val_seed", "types": ["Optional[int]", "int"], "error": null, "votes": {"Optional[int]": 9, "int": 1}, "raw_count": 2}
+{"key": "fabiandevia/home|homeassistant/components/switcher_kis/switch.py|SwitcherControl.name|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "src-d/formatml|formatml/data/fields/roles_field.py|RolesField.to|tensor", "types": ["RolesField", "RolesFieldOutput"], "error": null, "votes": {"RolesField": 6, "RolesFieldOutput": 4}, "raw_count": 2}
+{"key": "zulip/zulip|zerver/views/user_settings.py|json_change_settings|email", "types": ["str", "Optional[str]"], "error": null, "votes": {"str": 8, "Optional[str]": 2}, "raw_count": 2}
+{"key": "mozilla/redash-ui-tests|tests/conftest.py|fixture_root_user|org", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ChrisCummins/phd|deeplearning/ml4pl/models/logger.py|Logger.OnBatchEnd|data", "types": ["Any", "Optional[Any]"], "error": null, "votes": {"Any": 9, "Optional[Any]": 1}, "raw_count": 2}
+{"key": "ChazZeromus/web-switch|tests/common.py|filter_records|records", "types": ["List[Tuple[str, str, str]]"], "error": null, "votes": {"List[Tuple[str, str, str]]": 10}, "raw_count": 1}
+{"key": "dbgrigsby/Postr|postr/main2.py|setup|__RET__", "types": ["Tk"], "error": null, "votes": {"Tk": 10}, "raw_count": 1}
+{"key": "NRCan/energuide_api|nrcan_etl/tests/conftest.py|database_coordinates|port", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "p7g/py262|py262/environment/global_environment_record.py|GlobalEnvironmentRecord.create_global_var_binding|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-fulltext|fulltext/services/store/tests.py|TestRetrieveExtraction.create_meta|version", "types": ["str", "Any", "int"], "error": null, "votes": {"str": 8, "Any": 1, "int": 1}, "raw_count": 3}
+{"key": "nlpodyssey/colonel|colonel/conllu/parser.py|ConlluParserBuilder.p_sentence_without_comments|prod", "types": ["YaccProduction"], "error": null, "votes": {"YaccProduction": 10}, "raw_count": 1}
+{"key": "zoeimogen/AoC2018|aoc2018/day15.py|runpart2rounds|inputs", "types": ["List[List[List[Any]]]", "List[List[List[Union[int, bool]]]]", "List[List[List[int]]]", "List[List[List[Union[int, bool, str, None]]]]", "List[List[List[Union[int, bool, str, List[Any]]]]]"], "error": null, "votes": {"List[List[List[Any]]]": 3, "List[List[List[Union[int, bool]]]]": 2, "List[List[List[int]]]": 2, "List[List[List[Union[int, bool, str, None]]]]": 2, "List[List[List[Union[int, bool, str, List[Any]]]]]": 1}, "raw_count": 5}
+{"key": "shashigowdak/zulip|zerver/webhooks/github_legacy/view.py|api_github_landing|commit_stream", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "jmolinski/traktpy|trakt/core/components/oauth.py|DefaultOauthComponent.get_token|redirect_uri", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "jmuelbert/jmopenorders|noxfile.py|tests|session", "types": ["Session"], "error": null, "votes": {"Session": 10}, "raw_count": 1}
+{"key": "NRCan/energuide_api|nrcan_etl/tests/conftest.py|production|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "Watemlifts/Alfa|homeassistant/components/stream/hls.py|HlsStreamOutput.video_codec|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "equinor/gordo-components|gordo/util/disk_registry.py|write_key|registry_dir", "types": ["Union[os.PathLike, str]"], "error": null, "votes": {"Union[os.PathLike, str]": 10}, "raw_count": 1}
+{"key": "p7g/py262|py262/environment/global_environment_record.py|GlobalEnvironmentRecord.initialize_binding|__RET__", "types": ["Completion", "Value"], "error": null, "votes": {"Completion": 9, "Value": 1}, "raw_count": 2}
+{"key": "IntelAI/nauta|applications/tensorboard-service/app/k8s/client.py|K8SAPIClient.get_ingress|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "tommilligan/pytest-jobserver|pytest_jobserver/system.py|environ_get_first|keys", "types": ["Iterable[str]"], "error": null, "votes": {"Iterable[str]": 10}, "raw_count": 1}
+{"key": "rickygalliani/Hanna|src/api.py|HoldingInfo.__init__|name", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "ubclaunchpad/rocket2|app/controller/webhook/github/events/base.py|GitHubEventHandler.__init__|conf", "types": ["Config", "Dict[str, Any]"], "error": null, "votes": {"Config": 9, "Dict[str, Any]": 1}, "raw_count": 2}
+{"key": "allenai/vampire|vampire/data/dataset_readers/vampire_reader.py|VampireReader.text_to_instance|__RET__", "types": ["Instance"], "error": null, "votes": {"Instance": 10}, "raw_count": 1}
+{"key": "macklenc/mtnlion|mtnlion/loader.py|collect_files|format_key", "types": ["Callable[[str], str]"], "error": null, "votes": {"Callable[[str], str]": 10}, "raw_count": 1}
+{"key": "pynamodb/PynamoDB|pynamodb/expressions/condition.py|Condition.serialize|placeholder_names", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "colonelpringles/pringles|pringles/serializers/json.py|JsonSerializer.model_to_dict|__RET__", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "zoeimogen/AoC2018|aoc2018/day21.py|runpart1|program", "types": ["Program", "List[Program]"], "error": null, "votes": {"Program": 9, "List[Program]": 1}, "raw_count": 2}
+{"key": "HTTP-APIs/falcon-http-hydra|hydrus/data/exceptions.py|ClassNotFound.get_HTTP|__RET__", "types": ["Tuple[HTTPStatus, Dict[str, str]]"], "error": null, "votes": {"Tuple[HTTPStatus, Dict[str, str]]": 10}, "raw_count": 1}
+{"key": "apple/apple-llvm-infrastructure-tools|git_apple_llvm/pr/pr_tool.py|PRTool.create_pr|base_branch", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "je-l/fmi.py|fmi/model.py|Coordinates.__init__|lon", "types": ["float"], "error": null, "votes": {"float": 10}, "raw_count": 1}
+{"key": "dyntopia/luoda|luoda/plugins/markdown.py|Render.header|raw", "types": ["Optional[str]", "Optional[Any]"], "error": null, "votes": {"Optional[str]": 7, "Optional[Any]": 3}, "raw_count": 2}
+{"key": "sara0871/dev|homeassistant/components/switch/rachio.py|RachioStandbySwitch.icon|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Galbar/norfs|norfs/client.py|FileSystemClient.file|__RET__", "types": ["File"], "error": null, "votes": {"File": 10}, "raw_count": 1}
+{"key": "bitranox/lib_list|lib_list/lib_list.py|ls_strip_elements|__RET__", "types": ["List[str]"], "error": null, "votes": {"List[str]": 10}, "raw_count": 1}
+{"key": "arXiv/arxiv-base|arxiv/taxonomy/__init__.py|get_category_display|canonical", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "HyperionGray/trio-chrome-devtools-protocol|trio_cdp/generated/log.py|disable|__RET__", "types": ["None", "NoneType"], "error": null, "votes": {"None": 9, "NoneType": 1}, "raw_count": 2}
+{"key": "kelsos/test-environment-scripts|scripts/start_private_chain.py|MineJob.__init__|web3", "types": ["Web3"], "error": null, "votes": {"Web3": 10}, "raw_count": 1}
+{"key": "F-shakalaka/abcd|Anaconda3/Lib/site-packages/astroid/_ast.py|parse_function_type_comment|__RET__", "types": ["Optional[FunctionType]"], "error": null, "votes": {"Optional[FunctionType]": 10}, "raw_count": 1}
+{"key": "3lpsy/bountydns|boucanpy/api/routers/user/router.py|update|user_repo", "types": ["UserRepo"], "error": null, "votes": {"UserRepo": 10}, "raw_count": 1}
+{"key": "UKPLab/naacl2019-like-humans-visual-attacks|code/AllenNLP_Modifications/allennlp_selmo30k/allennlp/modules/similarity_functions/dot_product.py|DotProductSimilarity.__init__|scale_output", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "WyzePal/api|wyzepal_bots/wyzepal_bots/bots/beeminder/beeminder.py|get_beeminder_response|message_content", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "bayesbench/bayesbench|bayesbench_stan/bayesbench_stan/__init__.py|nuts|method_specific_arguments", "types": ["Dict[str, Any]", "Mapping[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 7, "Mapping[str, Any]": 3}, "raw_count": 2}
+{"key": "k8s-team/asynql|asynql/gqlmodel.py|_get_fields_from_annotations|__RET__", "types": ["Dict[str, Union[Field, GQLModel]]"], "error": null, "votes": {"Dict[str, Union[Field, GQLModel]]": 10}, "raw_count": 1}
+{"key": "awslabs/gluon-ts|src/gluonts/transform/_base.py|MapTransformation.__call__|data_it", "types": ["Iterator[DataEntry]", "Iterable[DataEntry]"], "error": null, "votes": {"Iterator[DataEntry]": 6, "Iterable[DataEntry]": 4}, "raw_count": 2}
+{"key": "ChrisCummins/phd|programl/graph/format/py/graph_serializer.py|SerializeInstructionsInProgramGraph|max_nodes", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "datawire/kubernaut|kubernaut/config/cmd.py|remove_backend|name_url", "types": ["str", "Optional[str]"], "error": null, "votes": {"str": 9, "Optional[str]": 1}, "raw_count": 2}
+{"key": "shashigowdak/zulip|zerver/lib/url_preview/preview.py|link_embed_data_from_cache|url", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "Instagram/MonkeyType|tests/util.py|Dummy.a_property|__RET__", "types": ["FrameType"], "error": null, "votes": {"FrameType": 10}, "raw_count": 1}
+{"key": "src-d/formatml|formatml/modules/graph_encoders/ggnn.py|GGNN.__init__|out_feats", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "pyinv/damm32|tests/utils.py|random_string|length", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "waltermoreira/gmailchecker|gmailchecker.py|notify|title", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "tiangolo/full-stack-fastapi-postgresql|{{cookiecutter.project_slug}}/backend/app/app/core/security.py|verify_password|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "mihirkale815/augment|allennlp/allennlp/data/dataset_readers/conll2000.py|Conll2000DatasetReader.__init__|lazy", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "JustFixNYC/tenants2|hpaction/hotdocs_cmp.py|HDRepeatedVariables.py_prop_name|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "mihirkale815/augment|allennlp/allennlp/semparse/worlds/text2sql_world.py|Text2SqlWorld.get_action_sequence_and_all_actions|__RET__", "types": ["Tuple[Optional[List[str]], List[str]]", "Tuple[List[str], List[str]]", "Tuple[List[object], List[object]]", "Tuple[Optional[List[object]], List[object]]"], "error": null, "votes": {"Tuple[Optional[List[str]], List[str]]": 4, "Tuple[List[str], List[str]]": 4, "Tuple[List[object], List[object]]": 1, "Tuple[Optional[List[object]], List[object]]": 1}, "raw_count": 4}
+{"key": "lendingblock/lb-py|lendingblock/component.py|ReadComponent.get_list|__RET__", "types": ["Any"], "error": null, "votes": {"Any": 10}, "raw_count": 1}
+{"key": "turfaa/url-shortener-api|url_shortener/services/ip_address.py|IpAddressService.is_valid_ip|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "rakitaj/daily-programmer|challenge335/cribbage_tests.py|CribbageTests.hand_0_nobs|__RET__", "types": ["Hand"], "error": null, "votes": {"Hand": 10}, "raw_count": 1}
+{"key": "Metatavu/reifer-monitor|src/client_test.py|FakeSensorSystem.proximity|__RET__", "types": ["bool"], "error": null, "votes": {"bool": 10}, "raw_count": 1}
+{"key": "babbush/Cirq|cirq/ops/pauli_string.py|PauliString.merge_and_kickback|inv", "types": ["bool", "int"], "error": null, "votes": {"bool": 8, "int": 2}, "raw_count": 2}
+{"key": "public-service-academy/ngsc-app|backend/src/data/sheet_formulas.py|count_if|__RET__", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "PennyDreadfulMTG/Penny-Dreadful-Tools|decksite/auth.py|decorated_function|kwargs", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "latk/ggga.py|ggga/tests/test_ggga.py|fmt_loc_info|msg", "types": ["str"], "error": null, "votes": {"str": 10}, "raw_count": 1}
+{"key": "isi-vista/adam|adam/learner/functional_learner.py|ConceptFunctionCounter.sort_by_counts|tok_to_count", "types": ["Tuple[Any, int]"], "error": null, "votes": {"Tuple[Any, int]": 10}, "raw_count": 1}
+{"key": "dharmab/mangadex-ranker|mangadex.py|format_tag_list|c", "types": ["List[str]", "Set[str]"], "error": null, "votes": {"List[str]": 6, "Set[str]": 4}, "raw_count": 2}
+{"key": "raiden-network/raiden-contracts|raiden_contracts/tests/fixtures/contracts.py|f|kwargs", "types": ["Dict[str, Any]"], "error": null, "votes": {"Dict[str, Any]": 10}, "raw_count": 1}
+{"key": "pilosus/pili|pili/connectors/redis.py|_inner|args", "types": ["Tuple[Any, ...]", "Tuple[Any]", "Iterable[Any]"], "error": null, "votes": {"Tuple[Any, ...]": 6, "Tuple[Any]": 2, "Iterable[Any]": 2}, "raw_count": 3}
+{"key": "tf-encrypted/tf-encrypted|examples/deprecated/bench_conv2d_sigmoid.py|provide_input_conv11weights|__RET__", "types": ["tf.Tensor"], "error": null, "votes": {"tf.Tensor": 10}, "raw_count": 1}
+{"key": "karlch/vimiv-qt|tests/unit/utils/test_files.py|create_subdirectory|index", "types": ["int"], "error": null, "votes": {"int": 10}, "raw_count": 1}
+{"key": "PennyDreadfulMTG/Penny-Dreadful-Tools|decksite/auth.py|decorated_function|__RET__", "types": ["wrappers.Response"], "error": null, "votes": {"wrappers.Response": 10}, "raw_count": 1}

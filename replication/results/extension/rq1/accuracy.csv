@@ -1,0 +1,7 @@
+Run,n,No final ranking,Top-1 before,Top-1 after,Top-1 gain,Top-3 before,Top-3 after,Top-3 gain,Top-5 before,Top-5 after,Top-5 gain
+tiger_rerank,500,0,70.8,76.6,5.8,78.0,81.0,3.0,79.6,81.2,1.6
+tiger_both,500,0,70.8,78.4,7.6,78.0,83.8,5.8,79.6,85.0,5.4
+llm_qwen2_5-coder_7b_both,500,0,79.4,85.8,6.4,85.4,88.0,2.6,85.4,88.2,2.8
+llm_qwen2_5-coder_7b_rerank,500,0,79.4,84.4,5.0,85.4,85.4,0.0,85.4,85.4,0.0
+type4py_both,500,0,39.8,61.4,21.6,50.8,67.0,16.2,52.4,69.0,16.6
+type4py_rerank,500,0,39.8,51.4,11.6,50.8,52.2,1.4,52.4,52.4,0.0

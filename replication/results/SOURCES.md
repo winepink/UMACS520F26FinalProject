@@ -14,4 +14,4 @@ The [original Colab run](../original_colab_run.ipynb) contains the saved outputs
 
 The original TIGER runner builds the first ten candidate indices **after** get_after_solutions(), then uses the current correct-index list to find the original rank. Current upstream TigerAnalysis constructs sequential initial indices, can add correct indices and can register added predictions. The saved notebook does not pin the historical checkout or freeze the pre-run list, so the extension cannot be independently certified from aggregate data. See analysis/run.py in https://github.com/kupl/TypeCare. Per-case counts are descriptive of the saved analysis.
 
-The planned additional prediction model and checker substitution have no completed evaluation in the supplied materials. Older slides and midpoint prose describe plans. The team has not supplied a revised plan file separately.
+The shared 500-target extension (new checkers and new prediction models) is documented separately. Its scripts, targets, per-target results and run logs are in [extension](extension). See the [reproduction instructions](../README.md#shared-500-target-extension).

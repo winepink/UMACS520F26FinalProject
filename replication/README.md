@@ -64,6 +64,16 @@ Full runs can take hours. Copy each completed result from `/content/vas_typecare
 
 ## Shared 500-target extension
 
-The report compares Qwen and Type4Py with TIGER, then compares Pyright, mypy and Pyrefly on the same 500 targets. The reported Top-1 values are in [extension-summary.csv](results/extension-summary.csv). The report's vector graphs are [Figure 2](results/model-gains.pdf) and [Figure 3](results/checker-gains.pdf).
+The report compares Qwen and Type4Py with TIGER, then compares Pyright, mypy and Pyrefly on the same 500 targets. The reported Top-1 values are in [extension-summary.csv](results/extension-summary.csv). The report's vector graphs are [Figure 2](results/model-gains.pdf) and [Figure 3](results/checker-gains.pdf). The targets, per-target results, predictions and logs are in [results/extension](results/extension).
 
-The saved materials contain the final scores and graphs. They do not contain the individual 500 targets, the sampling seed, or the scripts and raw outputs for the Qwen, Type4Py and checker runs. Those runs cannot be independently reproduced from this repository.
+To rebuild the extension tables from the saved results:
+
+```sh
+python scripts/summarize_extension.py
+```
+
+To rerun the extension after `setup_colab.py`, start the Type4Py and Ollama servers for RQ1, then run:
+
+```sh
+python scripts/run_extension.py smoke rq2 predict rq1
+```

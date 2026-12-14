@@ -1,0 +1,12154 @@
+[
+ {
+  "repo_name": "Basic-Components/security-center",
+  "file_path": "security_center/model/user/hash_password_mixin.py",
+  "target": "HashPasswordMixin.set_password",
+  "params": [
+   "new_password"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "HuangShaoyan/baidu-bce-auth",
+  "file_path": "bceauth/auth.py",
+  "target": "make_auth",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ],
+   [
+    "Optional[bytes]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "raiden.utils.Dict"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "lunamystry/scripts",
+  "file_path": "tmux_sel/sel.py",
+  "target": "combine",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Callable"
+   ],
+   [
+    "pathlib.Path"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "malramsay64/statdyn-analysis",
+  "file_path": "src/sdanalysis/figures/interactive_config.py",
+  "target": "TrimerFigure.get_selected_file",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[Path]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "adamtheturtle/vws-python",
+  "file_path": "tests/conftest.py",
+  "target": "vws_client",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterator[VWS]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ocf/ocfweb",
+  "file_path": "ocfweb/about/staff.py",
+  "target": "about_staff",
+  "params": [
+   "request"
+  ],
+  "predictions": [
+   [
+    "django.http.HttpRequest"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "HttpRequest"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "nathanielobrown/yachtsyachtsyachts",
+  "file_path": "yyy/app.py",
+  "target": "search_task",
+  "params": [
+   "manufacturer"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "medtagger/MedTagger",
+  "file_path": "backend/medtagger/api/scans/business.py",
+  "target": "add_label_element",
+  "params": [
+   "files"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, bytes]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "bkgoksel/squid",
+  "file_path": "model/corpus.py",
+  "target": "TrainDataset.__init__",
+  "params": [
+   "corpus"
+  ],
+  "predictions": [
+   [
+    "allennlp.data.vocabulary.Vocabulary"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Corpus"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "data61/landshark",
+  "file_path": "landshark/dataprocess.py",
+  "target": "_slices_from_patches",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "numpy.ndarray"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[FixedSlice]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "lancelote/advent_of_code",
+  "file_path": "src/year2019/intcode.py",
+  "target": "RelativeBaseOffset.execute",
+  "params": [
+   "computer"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "\"PMap[Tk, Tv]\""
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Computer"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "medtagger/MedTagger",
+  "file_path": "backend/medtagger/api/scans/business.py",
+  "target": "get_scan",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Scan"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/dataset/split/splitter.py",
+  "target": "AbstractBaseSplitter.split",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TrainTestSplit"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "trezor/trezor-firmware",
+  "file_path": "core/src/trezor/log.py",
+  "target": "info",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mlenzen/lenzm_utils",
+  "file_path": "lenzm_utils/flask/url_converters.py",
+  "target": "UUIDConverter.to_python",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "uuid.UUID"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "UUID"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "Shougo/deoplete.nvim",
+  "file_path": "rplugin/python3/deoplete/context.py",
+  "target": "Context.__init__",
+  "params": [
+   "vim"
+  ],
+  "predictions": [
+   [
+    "denite.util.Nvim"
+   ],
+   [
+    "defx.util.Nvim"
+   ],
+   [
+    "deoplete.util.Nvim"
+   ],
+   [
+    "pynvim.Nvim"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Nvim"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "k8s-team/asynql",
+  "file_path": "asynql/gqlmodel.py",
+  "target": "_get_fields_from_annotations",
+  "params": [
+   "namespace"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "icgood/pymap",
+  "file_path": "pymap/backend/maildir/subscriptions.py",
+  "target": "Subscriptions.__init__",
+  "params": [
+   "base_dir"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rotkehlchenio/rotkehlchen",
+  "file_path": "rotkehlchen/args.py",
+  "target": "CommandAction.__init__",
+  "params": [
+   "option_strings"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "bradwood/pyskyq",
+  "file_path": "src/pyskyq/examples/cli_remote.py",
+  "target": "parse_args",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "argparse.Namespace"
+   ],
+   [
+    "Optional[List[str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "argparse.Namespace"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "programl/task/dataflow/ggnn.py",
+  "target": "TrainDataflowGGNN",
+  "params": [
+   "run_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[Callable[[dict], dict]]"
+   ],
+   [
+    "Union[str, IO[bytes]]"
+   ],
+   [
+    "pathlib.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kurusugawa-computer/annofab-cli",
+  "file_path": "annofabcli/task/list_tasks_added_task_history.py",
+  "target": "ListTasksAddedTaskHistory._add_task_history_info_by_phase",
+  "params": [
+   "phase"
+  ],
+  "predictions": [
+   [
+    "List[google.cloud.tasks_v2.types.task_pb2.Task]"
+   ],
+   [
+    "list"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ],
+   [
+    "List[annofabapi.models.Task]"
+   ],
+   [
+    "List[src.scrape.models.ProductSearchResult]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TaskPhase"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "courageousillumination/django-flags",
+  "file_path": "flags/flag_overrider.py",
+  "target": "FlagOverrider.get_override",
+  "params": [
+   "flag"
+  ],
+  "predictions": [
+   [
+    "Dict[str, bool]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Iterator[str]"
+   ],
+   [
+    "Set[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Flag"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "barufa/TriviaSolver",
+  "file_path": "code/Solvers/Method.py",
+  "target": "Method.solve",
+  "params": [
+   "data"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "WebInfo"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "pycontw/mail_handler",
+  "file_path": "mail_handler/render_mail.py",
+  "target": "render_all_content",
+  "params": [
+   "template"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[Dict[str, Any]]"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "pathlib.Path"
+   ],
+   [
+    "Dict[str, object]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Template"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ratkins7/best-practices-template",
+  "file_path": "best_practices_template/best_practices_template.py",
+  "target": "fib",
+  "params": [
+   "n"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "arnavb/github_unfollower.py",
+  "file_path": "github_unfollower.py",
+  "target": "AuthenticatedGithubUser.__init__",
+  "params": [
+   "password"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "SUNET/cnaas-nms",
+  "file_path": "src/cnaas_nms/scheduler/wrapper.py",
+  "target": "insert_job_id",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[Dict]"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "JobResult"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "dpnova/pynerstat",
+  "file_path": "minerstat/utils.py",
+  "target": "Config.__init__",
+  "params": [
+   "accesskey"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "saswata-dutta/aws-feature-store",
+  "file_path": "featurestore/clients/spark_utils.py",
+  "target": "read",
+  "params": [
+   "fname"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "amnda-d/sideeye",
+  "file_path": "sideeye/parser/experiment.py",
+  "target": "parse",
+  "params": [
+   "experiment_file"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "playpauseandstop/rororo",
+  "file_path": "src/rororo/openapi/openapi.py",
+  "target": "create_schema_and_spec",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Path"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ahawker/lopper",
+  "file_path": "chalicelib/payload.py",
+  "target": "is_acceptable_payload",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "response.Response"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zhammer/morning-cd-front",
+  "file_path": "front/use_listens.py",
+  "target": "get_song_of_listen",
+  "params": [
+   "listen"
+  ],
+  "predictions": [
+   [
+    "playlists.definitions.Listen"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Listen"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "michaelAlvarino/NaiveBayesDemo",
+  "file_path": "nbc/main.py",
+  "target": "normalize_column",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "numpy.ndarray"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[float]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "typing.Tuple[float, float]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "lefta/ehlit-prototype",
+  "file_path": "ehlit/parser/grammar.py",
+  "target": "parenthesised_expression",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "GrammarType"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "spectria/tildes",
+  "file_path": "tildes/tildes/lib/datetime.py",
+  "target": "SimpleHoursPeriod.as_short_form",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ymoch/preacher",
+  "file_path": "tests/core/test_status.py",
+  "target": "test_merge_statuses",
+  "params": [
+   "expected"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "preacher.core.status.Status"
+   ],
+   [
+    "Status"
+   ],
+   [
+    "Tuple[str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Status"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zackmdavis/Finetooth",
+  "file_path": "core/colorize.py",
+  "target": "populate_stops",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[int]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Tuple[int, int]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[int, str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "jauhararifin/ugrade",
+  "file_path": "server/contests/contest/resolvers.py",
+  "target": "update_user_permissions_mutate",
+  "params": [
+   "permissions"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "discord.User"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "authentication.session.models.current_user.CurrentUser"
+   ],
+   [
+    "transfer.models.TopicID"
+   ],
+   [
+    "contests.models.User"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "PetrochukM/allennlp",
+  "file_path": "allennlp/commands/__init__.py",
+  "target": "main",
+  "params": [
+   "prog"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[Union[int, str]]"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "RMeli/pynn",
+  "file_path": "pynn/layer.py",
+  "target": "Activation.__repr__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "transitive_roll",
+  "params": [
+   "surface"
+  ],
+  "predictions": [
+   [
+    "adam.situation.templates.phase1_templates.TemplateObjectVariable"
+   ],
+   [
+    "Iterable[adam.situation.templates.phase1_templates.TemplateObjectVariable]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TemplateObjectVariable"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "naoki344/PhotoLog",
+  "file_path": "app/application/folder.py",
+  "target": "FolderCommandService.register",
+  "params": [
+   "folder"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "lib.model.file.file.File"
+   ],
+   [
+    "lib.model.folder.folder.Folder"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Folder"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "quinoa42/dotfiles",
+  "file_path": "applications/nvim/pack/ui/opt/denite.nvim/rplugin/python3/denite/kind/file.py",
+  "target": "Kind._get_preview_window",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Zabolekar/jezik",
+  "file_path": "lookup/noun/paradigms.py",
+  "target": "c_m",
+  "params": [
+   "suff"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "andrewychoi/cryptopals-challenges",
+  "file_path": "challenge11.py",
+  "target": "generate_16_random_bytes",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bytes"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rsksmart/lumino",
+  "file_path": "raiden/tests/utils/protocol.py",
+  "target": "WaitForMessage.wait_for_message",
+  "params": [
+   "attributes"
+  ],
+  "predictions": [
+   [
+    "dict"
+   ],
+   [
+    "type"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Message"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Callable"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "arnavb/github_unfollower.py",
+  "file_path": "github_unfollower.py",
+  "target": "AuthenticatedGithubUser.following",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "spectria/tildes",
+  "file_path": "tildes/tildes/models/comment/comment.py",
+  "target": "Comment.label_counts",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "List[Tuple[str, str]]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Iterable[str]"
+   ],
+   [
+    "Union[str, List[str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Counter"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "wemake-services/wemake-python-styleguide",
+  "file_path": "wemake_python_styleguide/logic/complexity/overuses.py",
+  "target": "is_primitive",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zhammer/morning-cd-front",
+  "file_path": "front/delivery/aws_lambda/graphql.py",
+  "target": "_from_graphql_playground",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "CzarSimon/text-service",
+  "file_path": "python/flask/app/routes.py",
+  "target": "get_text_group",
+  "params": [
+   "group_id"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tir-bogo/BeoAnalyzer",
+  "file_path": "logfile/operations/types/convert_files.py",
+  "target": "ConvertFiles.list_item_in_string",
+  "params": [
+   "arr"
+  ],
+  "predictions": [
+   [
+    "list"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Iterable[float]"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "auredentan/DiscordBdBot",
+  "file_path": "cogs/ping.py",
+  "target": "Ping.__init__",
+  "params": [
+   "bot"
+  ],
+  "predictions": [
+   [
+    "discord.excommands.Bot"
+   ],
+   [
+    "discord.excommands.boBot"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Bot"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "BenevolentAI/guacamol",
+  "file_path": "tests/test_goal_directed_benchmark.py",
+  "target": "MockGenerator.generate_optimized_molecules",
+  "params": [
+   "starting_population"
+  ],
+  "predictions": [
+   [
+    "Optional[List[str]]"
+   ],
+   [
+    "int"
+   ],
+   [
+    "guacamol.scoring_function.ScoringFunction"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[List[str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "fnl/syntok",
+  "file_path": "syntok/_segmentation_states.py",
+  "target": "End.at_sentence",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tb0hdan/twigator_project",
+  "file_path": "twigator/db/queries.py",
+  "target": "get_author_by_id",
+  "params": [
+   "limit"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/model/gpvar/_network.py",
+  "target": "GPVARNetwork.unroll",
+  "params": [
+   "lags"
+  ],
+  "predictions": [
+   [
+    "gluonts.model.common.Tensor"
+   ],
+   [
+    "int"
+   ],
+   [
+    "tensorflow.Tensor"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tensor"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-auth",
+  "file_path": "users/arxiv/users/auth/decorators.py",
+  "target": "scoped",
+  "params": [
+   "resource"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Dict[str, Dict]"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[Callable]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "piccolo-orm/piccolo",
+  "file_path": "piccolo/query/methods/alter.py",
+  "target": "Alter.add_column",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Iterable[cmk.utils.type_defs.SectionName]"
+   ],
+   [
+    "Sequence[str]"
+   ],
+   [
+    "Iterable[Sequence[str]]"
+   ],
+   [
+    "List[Column]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rebase-helper/rebase-helper",
+  "file_path": "rebasehelper/plugins/plugin_manager.py",
+  "target": "PluginManager.get_options",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Union[str, None]"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Options"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "Pegase745/py-intervals",
+  "file_path": "intervals/__init__.py",
+  "target": "get_nb_enclosures",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Set[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "vmarceau/strava-flow",
+  "file_path": "strava_flow/api/strava/http_client.py",
+  "target": "StravaHttpClient.put",
+  "params": [
+   "url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "crazerace/game-service",
+  "file_path": "app/service/game_service.py",
+  "target": "get_game",
+  "params": [
+   "id"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "fal.models.Season"
+   ],
+   [
+    "services.ticketing.transfer.models.TicketID"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "QuTech-Delft/quantuminspire",
+  "file_path": "src/quantuminspire/projectq/backend_qx.py",
+  "target": "QIBackend._map_state_to_bit_string",
+  "params": [
+   "qureg"
+  ],
+  "predictions": [
+   [
+    "Optional[int]"
+   ],
+   [
+    "Sequence[cirq.ops.Operation]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Qubit]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "cassinyio/cassiny-spawner",
+  "file_path": "spawner/probe.py",
+  "target": "Probe.get_env",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "MutableMapping[str, str]"
+   ],
+   [
+    "Dict[str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "apple/apple-llvm-infrastructure-tools",
+  "file_path": "test/pr/github_mock_pr_tool.py",
+  "target": "_GitHubRepo.__init__",
+  "params": [
+   "prs"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "\"DescriptionObserver\""
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[_GitHubPullRequest]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "swabhs/scaffolding",
+  "file_path": "allennlp/service/predictors/predictor.py",
+  "target": "Predictor.predict_batch_json",
+  "params": [
+   "cuda_device"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "robertvunabandi/safe",
+  "file_path": "safe/common/store.py",
+  "target": "Store._get_exception",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Union[StoreException, UnknownStoreException]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "TheAlgorithms/Python",
+  "file_path": "compression/lempel_ziv_decompress.py",
+  "target": "remove_prefix",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "aresik/Cisco_Web_Portal",
+  "file_path": ".venv/lib/python3.5/site-packages/mypy/metastore.py",
+  "target": "FilesystemMetadataStore.read",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jgirardet/mapistarbak",
+  "file_path": "mapistar/actes/permissions.py",
+  "target": "ActesWritePermission.has_permission",
+  "params": [
+   "auth"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Auth"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "medtagger/MedTagger",
+  "file_path": "backend/medtagger/api/scans/service_web_socket.py",
+  "target": "Slices._send_slices",
+  "params": [
+   "count"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "topicdb.core.models.language.Language"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "uwdata/draco",
+  "file_path": "draco/js.py",
+  "target": "cql2asp",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Tuple[str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "flexiooss/flexio-flow",
+  "file_path": "src/FlexioFlow/options/Option.py",
+  "target": "Option.process",
+  "params": [
+   "arg"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "FlexioFlow.Options.Options"
+   ],
+   [
+    "Sequence[str]"
+   ],
+   [
+    "Optional[Dict[str, Any]]"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "everyclass/everyclass-server",
+  "file_path": "everyclass/server/entity/domain.py",
+  "target": "semester_calculate",
+  "params": [
+   "semester_list"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "List[List[int]]"
+   ],
+   [
+    "property"
+   ],
+   [
+    "Type[Iterator[str]]"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "oyarsa/literate-lamp",
+  "file_path": "literate_lamp/models/relational_xlnet.py",
+  "target": "RelationalXL.__init__",
+  "params": [
+   "relation_encoder"
+  ],
+  "predictions": [
+   [
+    "allennlp.modules.seq2vec_encoders.Seq2VecEncoder"
+   ],
+   [
+    "allennlp.modules.Seq2SeqEncoder"
+   ],
+   [
+    "allennlp.modules.text_field_embedders.TextFieldEmbedder"
+   ],
+   [
+    "allennlp.modules.seq2seq_encoders.Seq2SeqEncoder"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Seq2VecEncoder"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "chezou/molehill",
+  "file_path": "molehill/stats.py",
+  "target": "compute_stats",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Tuple[str, str]"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ZippeyKeys12/ambrosia",
+  "file_path": "python3/spiderbot.py",
+  "target": "generate",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "IO[Any]"
+   ],
+   [
+    "Callable[..., None]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Set[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "sherry-ummen/rop",
+  "file_path": "src/rop/result.py",
+  "target": "Result.fail",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Iterable[bytes]"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Result"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "kinecosystem/payment-service",
+  "file_path": "payment/watcher.py",
+  "target": "on_payment",
+  "params": [
+   "address"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "raiden.utils.PrivateKey"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "k8s-team/asynql",
+  "file_path": "asynql/gqlmodel.py",
+  "target": "GQLModel.one",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "GQLQuery"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "babbush/Cirq",
+  "file_path": "cirq/ops/pauli_string.py",
+  "target": "PauliString.merge_and_kickback",
+  "params": [
+   "inv"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "numpy.ndarray"
+   ],
+   [
+    "tuple"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "public-service-academy/ngsc-app",
+  "file_path": "backend/src/sheets_commands/validation.py",
+  "target": "protected_range_request",
+  "params": [
+   "tab_id"
+  ],
+  "predictions": [
+   [
+    "Optional[int]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Optional[Dict]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/webhooks/papertrail/view.py",
+  "target": "api_papertrail_webhook",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "HttpResponse"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "rsksmart/lumino",
+  "file_path": "raiden/transfer/node.py",
+  "target": "get_token_network_by_address",
+  "params": [
+   "token_network_address"
+  ],
+  "predictions": [
+   [
+    "raiden.transfer.state.ChainState"
+   ],
+   [
+    "raiden.utils.TokenNetworkRegistryAddress"
+   ],
+   [
+    "raiden.utils.TokenNetworkAddress"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Union[TokenNetworkID, TokenNetworkAddress]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "matthewdeanmartin/jiggle_version",
+  "file_path": "jiggle_version/utils.py",
+  "target": "ifnull",
+  "params": [
+   "val"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "List[int]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "List[Union[str, int]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "elarivie/pyReaderWriterLock",
+  "file_path": "setup.py",
+  "target": "read",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "Union[pathlib.Path, str]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Caballero93/Hackathon_site",
+  "file_path": "hackathon/hackathon/energy/rating.py",
+  "target": "main_grid",
+  "params": [
+   "power_reference"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "hackobi/AI-Scalpel-Trading-Bot",
+  "file_path": "freqtrade/optimize/hyperopt.py",
+  "target": "Hyperopt.run_optimizer_parallel",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "matq007/fusion-report",
+  "file_path": "fusion_report/parsers/arriba.py",
+  "target": "Arriba.parse",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Tuple[str, Dict[str, Any]]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "henne90gen/tower_defense",
+  "file_path": "tower_defense/user_interface/menu.py",
+  "target": "MainMenu.mouse_click_handler",
+  "params": [
+   "click"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "ui.components.tracks.TracksComponent"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "MouseClick"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/migrations/0248_userprofile_role_start.py",
+  "target": "update_role",
+  "params": [
+   "schema_editor"
+  ],
+  "predictions": [
+   [
+    "django.db.backends.postgresql.schema.DatabaseSchemaEditor"
+   ],
+   [
+    "django.db.backends.postgresql_psycopg2.schema.DatabaseSchemaEditor"
+   ],
+   [
+    "django.db.migrations.state.StateApps"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "DatabaseSchemaEditor"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "freshollie/bacprop",
+  "file_path": "tests/bacnet/test_network.py",
+  "target": "TestVirtualSensorNetwork.test_get_sensor",
+  "params": [
+   "mocker"
+  ],
+  "predictions": [
+   [
+    "pytest_mock.plugin.MockFixture"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "MockFixture"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/migrations/0143_realm_bot_creation_policy.py",
+  "target": "reverse_code",
+  "params": [
+   "apps"
+  ],
+  "predictions": [
+   [
+    "django.db.migrations.state.StateApps"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "StateApps"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "grammofy/whattime",
+  "file_path": "src/whattime/day.py",
+  "target": "DayTimeInfo.is_midmorning",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kelsos/test-environment-scripts",
+  "file_path": "raiden_api/api.py",
+  "target": "Api.payment",
+  "params": [
+   "request"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "PaymentRequest"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "lyft/amundsenfrontendlibrary",
+  "file_path": "amundsen_application/proxy/issue_tracker_clients/jira_client.py",
+  "target": "JiraClient.create_issue",
+  "params": [
+   "table_uri"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Dict[str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mclearning2/Baseline_RL",
+  "file_path": "common/abstract/base_project.py",
+  "target": "BaseProject.init_agent",
+  "params": [
+   "env"
+  ],
+  "predictions": [
+   [
+    "abc.BaseConfig"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Union[Atari, Gym]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ChazZeromus/web-switch",
+  "file_path": "tests/common.py",
+  "target": "TimeBox.__init__",
+  "params": [
+   "window"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ],
+   [
+    "List[Tuple[str, str, str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "nelson-liu/contextual-repr-analysis",
+  "file_path": "contexteval/models/word_conditional_majority_selective_tagger.py",
+  "target": "WordConditionalMajoritySelectiveTagger.get_metrics",
+  "params": [
+   "reset"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-references",
+  "file_path": "references/services/scienceparse/__init__.py",
+  "target": "extract_references",
+  "params": [
+   "filename"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kigawas/minichain",
+  "file_path": "chain/transaction.py",
+  "target": "Transaction.__repr__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "sara0871/railsgirls",
+  "file_path": "homeassistant/helpers/__init__.py",
+  "target": "extract_domain_configs",
+  "params": [
+   "config"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "ConfigType"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "betagouv/zam",
+  "file_path": "repondeur/zam_repondeur/views/import_liasse.py",
+  "target": "upload_liasse_xml",
+  "params": [
+   "request"
+  ],
+  "predictions": [
+   [
+    "pyramid.requesRequest"
+   ],
+   [
+    "aiohttp.web.Request"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Request"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "rsksmart/lumino",
+  "file_path": "raiden/transfer/state_change.py",
+  "target": "ActionChannelClose.__init__",
+  "params": [
+   "signed_close_tx"
+  ],
+  "predictions": [
+   [
+    "raiden.utils.Locksroot"
+   ],
+   [
+    "raiden.utils.AdditionalHash"
+   ],
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "trezor.messages.SignTx.SignTx"
+   ],
+   [
+    "raiden.utils.ChannelID"
+   ],
+   [
+    "raiden.utils.Address"
+   ],
+   [
+    "raiden.utils.MessageID"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Hanaasagi/rikka",
+  "file_path": "rikka/protocol.py",
+  "target": "PKGBuilder.pbuild_hs_s2m",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Union[bytes, str]"
+   ],
+   [
+    "Callable"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bytes"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "bachya/py17track",
+  "file_path": "py17track/client.py",
+  "target": "Client._request",
+  "params": [
+   "params"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Optional[dict]"
+   ],
+   [
+    "Optional[Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[dict]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "pdasigi/generative-semparse",
+  "file_path": "tests/modules/rnn_grammar_state_test.py",
+  "target": "is_nonterminal",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "qutebrowser/qutebrowser",
+  "file_path": "qutebrowser/config/configcommands.py",
+  "target": "ConfigCommands.config_list_remove",
+  "params": [
+   "value"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Optional[dict]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "i-lovelife/allennlp-speech",
+  "file_path": "src/data/mel_spectrogram.py",
+  "target": "MelSpectrogram.__init__",
+  "params": [
+   "frame_shift"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Union[Tuple[int, int], int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "public-service-academy/ngsc-app",
+  "file_path": "backend/src/data/sheet_formulas.py",
+  "target": "count_if",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "BinaryIO"
+   ],
+   [
+    "IO[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "HyperionGray/trio-chrome-devtools-protocol",
+  "file_path": "trio_cdp/generated/network.py",
+  "target": "set_cookie",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Sequence[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "NeonSpectrum/neonbot-python",
+  "file_path": "neonbot/cogs/administration.py",
+  "target": "Administration.prune",
+  "params": [
+   "count"
+  ],
+  "predictions": [
+   [
+    "discord.excommands.Context"
+   ],
+   [
+    "discord.Member"
+   ],
+   [
+    "discord.Role"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "stan-dev/httpstan",
+  "file_path": "tests/test_user_inits.py",
+  "target": "test_user_inits",
+  "params": [
+   "api_url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kurusugawa-computer/annofab-cli",
+  "file_path": "annofabcli/input_data/list_input_data.py",
+  "target": "ListInputData.get_input_data_list",
+  "params": [
+   "add_details"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Optional[Tuple]"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "stan-dev/httpstan",
+  "file_path": "tests/helpers.py",
+  "target": "sample_then_extract",
+  "params": [
+   "fit_payload"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Optional[Tuple[int, int]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "kkew3/cse291g-sv2p",
+  "file_path": "src/sv2p/cdna.py",
+  "target": "CDNA.transform_inputs",
+  "params": [
+   "inputs"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "torch.LongTensor"
+   ],
+   [
+    "torch.Tensor"
+   ],
+   [
+    "List[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "torch.Tensor"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "rotkehlchenio/rotkehlchen",
+  "file_path": "rotkehlchen/serialization/deserialize.py",
+  "target": "deserialize_fee",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "Tuple[float, float, float]"
+   ],
+   [
+    "int"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Fee"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "Gsllchb/Handright",
+  "file_path": "handright/_template.py",
+  "target": "Template.set_perturb_theta_sigma",
+  "params": [
+   "perturb_theta_sigma"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "Tuple[float, float]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mihirkale815/augment",
+  "file_path": "allennlp/allennlp/semparse/worlds/text2sql_world.py",
+  "target": "Text2SqlWorld._initialize_grammar_dictionary",
+  "params": [
+   "grammar_dictionary"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Dict]"
+   ],
+   [
+    "Dict[str, Dict[str, int]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, List[str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "melizeche/listaHu",
+  "file_path": "backend/extras.py",
+  "target": "create_thumbnail",
+  "params": [
+   "basewidth"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Tuple[int, int]"
+   ],
+   [
+    "float"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "crazyfish1111/home",
+  "file_path": "homeassistant/components/geo_location/__init__.py",
+  "target": "GeolocationEvent.longitude",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "Optional[datetime.datetime]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[float]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "SamDudley/triplestore",
+  "file_path": "triplestore/store/memory.py",
+  "target": "MemoryStore.delete",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "lyutyuh/semantic_parser",
+  "file_path": "allennlp/allennlp/training/trainer_base.py",
+  "target": "TrainerBase.from_params",
+  "params": [
+   "params"
+  ],
+  "predictions": [
+   [
+    "allennlp.common.Params"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "allennlp.common.params.Params"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Params"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "lschlessinger1/MS-project",
+  "file_path": "src/autoks/postprocessing/report_generator.py",
+  "target": "ExperimentReportGenerator._add_model_plot",
+  "params": [
+   "width"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "babbush/Cirq",
+  "file_path": "docs/conf.py",
+  "target": "convert_markdown_mathjax_for_rst",
+  "params": [
+   "lines"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Set[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "edmondburnett/coding-challenges",
+  "file_path": "leetcode/01_twosum.py",
+  "target": "Solution.TwoSum2",
+  "params": [
+   "nums"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "List[int]"
+   ],
+   [
+    "List[List[Any]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "IvanVrecicDev/Python",
+  "file_path": "ariadne-master/ariadne/wsgi_middleware.py",
+  "target": "GraphQLMiddleware.get_request_body",
+  "params": [
+   "environ"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "apache/incubator-superset",
+  "file_path": "superset/models/slice.py",
+  "target": "Slice.get_explore_url",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "deavid/pineboo",
+  "file_path": "pineboolib/core/system.py",
+  "target": "System.getenv",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zeromake/aiko",
+  "file_path": "aiko/request.py",
+  "target": "Request.href",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "eecs-autograder/autograder-sandbox",
+  "file_path": "autograder_sandbox/autograder_sandbox.py",
+  "target": "AutograderSandbox._raise_sandbox_command_error",
+  "params": [
+   "stdout"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[IO[str]]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "IO[bytes]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ezsetup/ezsetup",
+  "file_path": "api/cloudops/configurations/__init__.py",
+  "target": "generate_userdata",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Gtrxs/Dotfiles",
+  "file_path": ".config/sublime-text-3/Packages/Anaconda/commands/goto.py",
+  "target": "AnacondaGotoPythonObject.input_package",
+  "params": [
+   "package"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "yoppinews/yoppinews-calendar-bot",
+  "file_path": "src/layers/shared_files/python/calendar_config.py",
+  "target": "GoogleCalendar.__init__",
+  "params": [
+   "notification_message_template"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "src-d/formatml",
+  "file_path": "formatml/data/vocabulary.py",
+  "target": "Vocabulary.get_index",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "MPI-Dortmund/transphire_transform",
+  "file_path": "transphire_transform/dump_load/xml.py",
+  "target": "get_level_0_xml",
+  "params": [
+   "key"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "Mapping[str, str]"
+   ],
+   [
+    "MutableMapping"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "victorpoluceno/find-station-toy",
+  "file_path": "src/core.py",
+  "target": "enrich_stations_with_power",
+  "params": [
+   "device"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Device"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "lk-geimfari/mimesis",
+  "file_path": "mimesis/providers/text.py",
+  "target": "Text._hex_to_rgb",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Tuple[int]"
+   ],
+   [
+    "tuple"
+   ],
+   [
+    "Iterator[int]"
+   ],
+   [
+    "List[Tuple[Any, ...]]"
+   ],
+   [
+    "Tuple[str]"
+   ],
+   [
+    "Tuple[int, int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[int, ...]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "karol-gruszczyk/forex-trader",
+  "file_path": "oanda/api.py",
+  "target": "OandaApi.instruments",
+  "params": [
+   "account_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "hackobi/AI-Scalpel-Trading-Bot",
+  "file_path": "freqtrade/optimize/hyperopt.py",
+  "target": "Hyperopt.get_lock_filename",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ptzianos/hermes",
+  "file_path": "carbon-ledger/bin/carbon-ledger.py",
+  "target": "schedule_streams",
+  "params": [
+   "logging_level"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "arkutils/Purlovia",
+  "file_path": "export/maps/region_maps/func.py",
+  "target": "make_biome_link",
+  "params": [
+   "biome_name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Optional[Dict[str, str]]"
+   ],
+   [
+    "Set[str]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "matq007/fusion-report",
+  "file_path": "fusion_report/common/logger.py",
+  "target": "Logger.get_critical_handler",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TimedRotatingFileHandler"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "medtagger/MedTagger",
+  "file_path": "backend/medtagger/repositories/tasks.py",
+  "target": "update",
+  "params": [
+   "image_path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Optional[dict]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "radeklat/issue-watcher",
+  "file_path": "tests/unit/github/test_live.py",
+  "target": "TestChecksLive.test_closed_issue_check_does_not_fail_when_closed",
+  "params": [
+   "assert_github_issue_no_cache"
+  ],
+  "predictions": [
+   [
+    "issuewatcher.AssertGitHubIssue"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "AssertGitHubIssue"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "robertvunabandi/safe",
+  "file_path": "safe/common/store.py",
+  "target": "Store.set",
+  "params": [
+   "key"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "StoreKey"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zspatter/network-simulation",
+  "file_path": "network_simulator/OrganList.py",
+  "target": "OrganList.add_organ",
+  "params": [
+   "organ"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ],
+   [
+    "set"
+   ],
+   [
+    "Callable[[T], List[T]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Organ"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-references",
+  "file_path": "references/services/scienceparse/__init__.py",
+  "target": "extract_references",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "\"RequirementsFile\""
+   ],
+   [
+    "tuple"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "libcloud.storage.base.Object"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Reference]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "dragonchain/dragonchain",
+  "file_path": "dragonchain/lib/dto/btc.py",
+  "target": "BitcoinNetwork.get_network_string",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "nix-community/pypi2nix",
+  "file_path": "integrationtests/framework.py",
+  "target": "IntegrationTest.rendered_dependency_graph",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "SUNET/cnaas-nms",
+  "file_path": "src/cnaas_nms/confpush/init_device.py",
+  "target": "discover_device",
+  "params": [
+   "scheduled_by"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Union[str, List[str], Tuple[str, ...]]"
+   ],
+   [
+    "Sequence[Tuple[str, str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "make_drink_from_template",
+  "params": [
+   "agent"
+  ],
+  "predictions": [
+   [
+    "adam.situation.templates.phase1_templates.TemplateObjectVariable"
+   ],
+   [
+    "Iterable[adam.situation.templates.phase1_templates.TemplateObjectVariable]"
+   ],
+   [
+    "Iterable[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TemplateObjectVariable"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "JustFixNYC/tenants2",
+  "file_path": "project/util/testing_util.py",
+  "target": "one_field_err",
+  "params": [
+   "field"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "smart-minds/smart-home",
+  "file_path": "api/homeassistant/util/package.py",
+  "target": "package_loadable",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "JakobGM/WikiLinks",
+  "file_path": "dataporten/api.py",
+  "target": "usergroups",
+  "params": [
+   "token"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zadaya/CourseTB",
+  "file_path": ".venv/Lib/site-packages/mypy/server/target.py",
+  "target": "trigger_to_target",
+  "params": [
+   "s"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kigawas/minichain",
+  "file_path": "chain/mempool.py",
+  "target": "Mempool.is_double_spent",
+  "params": [
+   "transaction"
+  ],
+  "predictions": [
+   [
+    "Transaction"
+   ],
+   [
+    "list"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Transaction"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "saswata-dutta/aws-feature-store",
+  "file_path": "featurestore/clients/spark_utils.py",
+  "target": "_get_file",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Union[str, 'Path']"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mbarkhau/markdown-aafigure",
+  "file_path": "src/markdown_aafigure/extension.py",
+  "target": "make_marker_id",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tqa236/python_exercism",
+  "file_path": "yacht/yacht.py",
+  "target": "THREES",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ],
+   [
+    "tuple"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "deeplearning/ml4pl/models/log_analysis.py",
+  "target": "RunLogAnalyzer.NodeConfusionMatrix",
+  "params": [
+   "output_graph"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "deeplearning.ml4pl.graphs.llvm2graph.legacy.cfg.llvm_util.LlvmControlFlowGraph"
+   ],
+   [
+    "programl.models.base_batch_builder.BaseBatchBuilder"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "graph_tuple.GraphTuple"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "octoenergy/tentaclio",
+  "file_path": "src/tentaclio/clients/gs_client.py",
+  "target": "GSClient.get",
+  "params": [
+   "key_name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "tentaclio.protocols.ByteWriter"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mokamoto12/pairpair",
+  "file_path": "src/domain/model/pair/history.py",
+  "target": "EvaluationService.pair_should_not_exist_same_pair_in_near_history",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "List[List[str]]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "set"
+   ],
+   [
+    "List[object]"
+   ],
+   [
+    "List[Tuple[str, int]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Pairs]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "guilhermehas/crypto",
+  "file_path": "src/transaction_pool.py",
+  "target": "TransactionPool.receive_transaction",
+  "params": [
+   "blockchain"
+  ],
+  "predictions": [
+   [
+    "ethereum.transactions.Transaction"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Blockchain"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "henne90gen/tower_defense",
+  "file_path": "tower_defense/entities/entity.py",
+  "target": "SmallBoulder.__init__",
+  "params": [
+   "position"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Vector"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "lyutyuh/semantic_parser",
+  "file_path": "allennlp/allennlp/models/event2mind.py",
+  "target": "StateDecoder.__init__",
+  "params": [
+   "num_classes"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "MaximBoyarskiy/DrawingToolELE",
+  "file_path": "drawing/__init__.py",
+  "target": "Canvas.set_point",
+  "params": [
+   "value"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jmickey/logmon",
+  "file_path": "logmon/log_utils.py",
+  "target": "LogTailer.get_new_lines",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ddionrails/ddionrails",
+  "file_path": "ddionrails/workspace/views/script.py",
+  "target": "script_raw",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "HttpResponse"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "AlexLemna/rosevomit",
+  "file_path": "rosevomit/programcli/formatting.py",
+  "target": "menu_title",
+  "params": [
+   "ARG_menuname"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Tuple[List[int], Optional[Any]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "make_drink_from_template",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "adam.ontology.OntologyNode"
+   ],
+   [
+    "adam.situation.templates.phase1_templates.TemplateObjectVariable"
+   ],
+   [
+    "Iterable[adam.situation.templates.phase1_templates.TemplateObjectVariable]"
+   ],
+   [
+    "Direction"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Phase1SituationTemplate"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "jstern/aoc2018",
+  "file_path": "aoc2018/grid.py",
+  "target": "Rect.points",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Point2D]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "lancelote/advent_of_code",
+  "file_path": "src/year2017/day6a.py",
+  "target": "solve",
+  "params": [
+   "task"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "PacktPublishing/Mastering-Python-3.x",
+  "file_path": "section4/video1/union.py",
+  "target": "filter",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[List[str]]"
+   ],
+   [
+    "IO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[Single]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "spectria/tildes",
+  "file_path": "tildes/tildes/schemas/group.py",
+  "target": "GroupSchema.validate_path",
+  "params": [
+   "value"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "sqlalchemy_utils.Ltree"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "sqlalchemy_utils.Ltree"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "mblayman/conductor",
+  "file_path": "conductor/tests/request_factory.py",
+  "target": "RequestFactory.post",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "RMeli/pynn",
+  "file_path": "pynn/layer.py",
+  "target": "Linear.__repr__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "volfpeter/markyp-bootstrap4",
+  "file_path": "markyp_bootstrap4/popovers.py",
+  "target": "popover",
+  "params": [
+   "auto_dismissed"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[bool]"
+   ],
+   [
+    "Optional[Iterable[str]]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "IntelAI/nauta",
+  "file_path": "applications/tensorboard-service/app/k8s/client.py",
+  "target": "K8SAPIClient.delete_deployment",
+  "params": [
+   "namespace"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "PennyDreadfulMTG/Penny-Dreadful-Tools",
+  "file_path": "decksite/auth.py",
+  "target": "decorated_function",
+  "params": [
+   "kwargs"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "lschlessinger1/MS-project",
+  "file_path": "src/autoks/postprocessing/report_generator.py",
+  "target": "ExperimentReportGenerator._add_model_scores",
+  "params": [
+   "doc"
+  ],
+  "predictions": [
+   [
+    "datetime.datetime.datetime"
+   ],
+   [
+    "float"
+   ],
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Sequence[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Document"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "Chatie/python-wechaty",
+  "file_path": "src/wechaty/user/mini_program.py",
+  "target": "MiniProgram.create_from_json",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytearray"
+   ],
+   [
+    "utils.CWLObjectType"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "MiniProgram"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "golemfactory/concent",
+  "file_path": "concent_api/core/validation.py",
+  "target": "validate_that_golem_messages_are_signed_with_key",
+  "params": [
+   "public_key"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ],
+   [
+    "golem_messages.message.base.Message"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bytes"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "betagouv/zam",
+  "file_path": "repondeur/zam_repondeur/models/events/lecture.py",
+  "target": "AmendementsRecuperes.summary_template",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Template"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "pandas-dev/pandas",
+  "file_path": "scripts/validate_rst_title_capitalization.py",
+  "target": "correct_title_capitalization",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "nickciaravella/bullwatcher",
+  "file_path": "bullwatcher.api/app/handlers/watchlist_handler.py",
+  "target": "get_watchlists",
+  "params": [
+   "user_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "medtagger/MedTagger",
+  "file_path": "backend/medtagger/api/scans/business.py",
+  "target": "_add_brush_element",
+  "params": [
+   "files"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "types.CompilationTarget"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, bytes]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "gfg/dp/fibonacci_numbers.py",
+  "target": "fibonacci_space_optimized",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "douglasdaly/frequent-py",
+  "file_path": "tests/test_messaging.py",
+  "target": "TestMessageBus.test_create",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "None"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zeromake/aiko",
+  "file_path": "aiko/utils.py",
+  "target": "ProxyAttr.access",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "khoihd/pyDcop",
+  "file_path": "pydcop/computations_graph/objects.py",
+  "target": "ComputationGraph.computation",
+  "params": [
+   "node_name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "misterfusion/shmooganography2019",
+  "file_path": "stegano/tools.py",
+  "target": "n_at_a_time",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ],
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Deque"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterator[Tuple[Union[int, str]]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/views/realm.py",
+  "target": "update_realm",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "Optional[zerver.models.UserProfile]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "neiljdo/dotfiles",
+  "file_path": ".config/sublime-text-3/osx/Packages/Anaconda/anaconda_lib/explore_panel.py",
+  "target": "ExplorerPanel.on_select",
+  "params": [
+   "index"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "public-service-academy/ngsc-app",
+  "file_path": "scripts/utils/git.py",
+  "target": "_generate_commit_reminder",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "halhorn/openapi_tutorial",
+  "file_path": "openapitutorial/controller/auth.py",
+  "target": "AuthData._get_data_from_db",
+  "params": [
+   "api_key"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "oyarsa/literate-lamp",
+  "file_path": "literate_lamp/models/util.py",
+  "target": "attention_over_sequence",
+  "params": [
+   "vector"
+  ],
+  "predictions": [
+   [
+    "torch.Tensor"
+   ],
+   [
+    "List[List[int]]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "torch.Tensor"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "JustFixNYC/nycdb-k8s-loader",
+  "file_path": "wowutil.py",
+  "target": "main",
+  "params": [
+   "argv"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "gacou54/pyorthanc",
+  "file_path": "pyorthanc/patient.py",
+  "target": "Patient.is_empty",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Tuple[str, bool]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kurusugawa-computer/annofab-cli",
+  "file_path": "annofabcli/input_data/list_input_data.py",
+  "target": "ListInputData._find_task_id_list",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "list"
+   ],
+   [
+    "Optional[List[str]]"
+   ],
+   [
+    "Optional[Dict[str, Any]]"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "wemake-services/wemake-python-styleguide",
+  "file_path": "wemake_python_styleguide/logic/tree/loops.py",
+  "target": "has_break",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tulustul/MusicPlayer",
+  "file_path": "src/core/plugging.py",
+  "target": "Plugin.__init__",
+  "params": [
+   "module"
+  ],
+  "predictions": [
+   [
+    "types.ModuleType"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "ModuleType"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "home-assistant/home-assistant",
+  "file_path": "homeassistant/components/insteon/climate.py",
+  "target": "InsteonClimateEntity.target_temperature_high",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[float]"
+   ],
+   [
+    "float"
+   ],
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Union[int, float]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Tuple[str, str]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[float]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zhammer/morning-cd-front",
+  "file_path": "front/use_listens.py",
+  "target": "get_listen",
+  "params": [
+   "context"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[Mapping]"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[Sequence]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Context"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "pmulcaire/rosita",
+  "file_path": "allennlp/data/dataset_readers/universal_dependencies.py",
+  "target": "UniversalDependenciesDatasetReader.text_to_instance",
+  "params": [
+   "upos_tags"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "List[fonduer.parser.models.Sentence]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "naturalness/sensibility",
+  "file_path": "sensibility/format_fix.py",
+  "target": "Replace.pos",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "AsyncIterator[T]"
+   ],
+   [
+    "Set[int]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "eddieantonio/pseudo-plains-cree",
+  "file_path": "pseudo_plains_cree/_grammar.py",
+  "target": "Concatenation.to_regex",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "takahi-i/hideout",
+  "file_path": "hideout/area.py",
+  "target": "Keeper.resume_or_generate",
+  "params": [
+   "func"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Callable"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Sequence[Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Callable"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "guilhermehas/crypto",
+  "file_path": "src/transaction_pool.py",
+  "target": "TransactionPool.get_best_transactions",
+  "params": [
+   "n"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "bkgoksel/squid",
+  "file_path": "model/text_processor.py",
+  "target": "TextProcessor.process",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kigawas/minichain",
+  "file_path": "chain/transaction.py",
+  "target": "Transaction.total_input",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "List[int]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Decimal"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ZhengDeQuan/allennlp-dureader",
+  "file_path": "allennlp/models/model.py",
+  "target": "Model.decode",
+  "params": [
+   "output_dict"
+  ],
+  "predictions": [
+   [
+    "Dict[str, torch.Tensor]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, torch.Tensor]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "latk/ggga.py",
+  "file_path": "ggga/tests/test_ggga.py",
+  "target": "fmt_loc_info",
+  "params": [
+   "msg"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-base",
+  "file_path": "arxiv/mail/mail.py",
+  "target": "_send",
+  "params": [
+   "password"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "Dict[str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "crazerace/game-service",
+  "file_path": "app/service/game_service.py",
+  "target": "start_game",
+  "params": [
+   "game_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "article.transfer.models.ArticleNumber"
+   ],
+   [
+    "transfer.models.BoardID"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "eddieantonio/ad-hoc-miner",
+  "file_path": "sensibility/miner/util.py",
+  "target": "filehashes",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterator[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "amackillop/pymonads",
+  "file_path": "tests/applicative_laws.py",
+  "target": "applicative_is_interchangeable",
+  "params": [
+   "ap"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Dict[str, float]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Ap"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "excars/excars-back",
+  "file_path": "excars/config.py",
+  "target": "get_bool",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "volfpeter/markyp-bootstrap4",
+  "file_path": "markyp_bootstrap4/collapses.py",
+  "target": "collapse",
+  "params": [
+   "accordion_id"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "public-service-academy/ngsc-app",
+  "file_path": "scripts/utils/git.py",
+  "target": "assert_on_branch",
+  "params": [
+   "error_message"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mbarkhau/lib3to6",
+  "file_path": "src/lib3to6/utils.py",
+  "target": "transpile_and_dump",
+  "params": [
+   "module_str"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rsksmart/lumino",
+  "file_path": "raiden/lightclient/lightclientmessages/light_client_protocol_message.py",
+  "target": "DbLightClientProtocolMessage.__init__",
+  "params": [
+   "light_client_protocol_message"
+  ],
+  "predictions": [
+   [
+    "raiden.utils.Address"
+   ],
+   [
+    "int"
+   ],
+   [
+    "raiden.storage.wal.WriteAheadLog"
+   ],
+   [
+    "raiden.utils.BlockTimeout"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "LightClientProtocolMessage"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "lschlessinger1/MS-project",
+  "file_path": "src/autoks/core/covariance.py",
+  "target": "Covariance.as_dot",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "daily_problems/problem_201_to_300/220.py",
+  "target": "_max_amount_rec",
+  "params": [
+   "size"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "cheeseywhiz/dotfiles",
+  "file_path": ".config/sublime-text-3/Packages/Anaconda/commands/get_lines.py",
+  "target": "AnacondaGetLines._harvest_errors",
+  "params": [
+   "error_type"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kurusugawa-computer/annofab-api-python-client",
+  "file_path": "annofabapi/generated_api2.py",
+  "target": "AbstractAnnofabApi2.get_organization_members_v2",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[Any, requests.Response]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/webhooks/circleci/view.py",
+  "target": "api_circleci_webhook",
+  "params": [
+   "user_profile"
+  ],
+  "predictions": [
+   [
+    "django.http.HttpRequest"
+   ],
+   [
+    "zerver.models.UserProfile"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "UserProfile"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "piccolo-orm/piccolo",
+  "file_path": "piccolo/query/methods/alter.py",
+  "target": "Alter.add_foreign_key_constraint",
+  "params": [
+   "referenced_table_name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "dragorhast/server",
+  "file_path": "tests/service/test_verify_token.py",
+  "target": "TestFirebaseVerifier.test_verify",
+  "params": [
+   "passes"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Coroutine"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-base",
+  "file_path": "arxiv/mail/mail.py",
+  "target": "_get_default_sender",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "datasets/benchmarks/gpgpu/gpgpu.py",
+  "target": "RodiniaBenchmarkSuite.benchmarks",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "Union[str, bytes, int]"
+   ],
+   [
+    "BinaryIO"
+   ],
+   [
+    "Union[bytes, str]"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "TextIO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "typing.List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "PennyDreadfulMTG/Penny-Dreadful-Tools",
+  "file_path": "decksite/controllers/people.py",
+  "target": "achievements_redirect",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "werkzeug.wrappers.Response"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "wrappers.Response"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "skeept/dotvim",
+  "file_path": "pack/bundle/opt/denite/rplugin/python3/denite/filter/matcher/clap.py",
+  "target": "Filter._get_clap_result",
+  "params": [
+   "candidates"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[Tuple[str, str]]"
+   ],
+   [
+    "Tuple[str, str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Candidates"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "AnesBenmerzoug/depender",
+  "file_path": "depender/graph/structure.py",
+  "target": "StructureGraph.add_edge",
+  "params": [
+   "source"
+  ],
+  "predictions": [
+   [
+    "Callable"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "networkx.DiGraph"
+   ],
+   [
+    "\"CharSource\""
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "radekm/guitar-tricks-downloader",
+  "file_path": "gtd.py",
+  "target": "get_lessons",
+  "params": [
+   "course_url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "deeplearning/ml4pl/testing/random_unlabelled_graph_database_generator_test.py",
+  "target": "node_y_dimensionality",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "List[bool]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "3lpsy/bountydns",
+  "file_path": "boucanpy/api/routers/dns_record/router.py",
+  "target": "destroy",
+  "params": [
+   "dns_record_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "szymanskir/SpeechCommands-RNN",
+  "file_path": "rnnhearer/data_reader.py",
+  "target": "DataReader.read",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Tuple[str, str]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[List[Tuple[Path, str]], List[Tuple[Path, str]]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "dragonchain/dragonchain",
+  "file_path": "dragonchain/lib/interfaces/local/disk.py",
+  "target": "does_superkey_exist",
+  "params": [
+   "location"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Sequence[Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "chernals/zgoubidoo",
+  "file_path": "zgoubidoo/outputs.py",
+  "target": "read_fai_file",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "openzipkin-contrib/apache-release-verification",
+  "file_path": "src/main.py",
+  "target": "fetch_project",
+  "params": [
+   "base_url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "recipeyak/recipeyak",
+  "file_path": "backend/core/schedule/test_team_calendar.py",
+  "target": "test_fetching_team_cal_v2_content",
+  "params": [
+   "recipe"
+  ],
+  "predictions": [
+   [
+    "django.conf.settings.AUTH_USER_MODEL"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Recipe"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "icgood/pymap",
+  "file_path": "pymap/interfaces/backend.py",
+  "target": "ServiceInterface.__init__",
+  "params": [
+   "backend"
+  ],
+  "predictions": [
+   [
+    "github_labels_sync.config.Config"
+   ],
+   [
+    "Mapping"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "config.Config"
+   ],
+   [
+    "yacron.config.JobConfig"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "BackendInterface"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "identinetics/PVZDweb",
+  "file_path": "portaladmin/tests/test_mdstatement_model.py",
+  "target": "assert_equal",
+  "params": [
+   "ed_path_no"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Union[str, pathlib.Path]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "icgood/pymap",
+  "file_path": "pymap/parsing/response/code.py",
+  "target": "UidNext.__init__",
+  "params": [
+   "next_"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "pyslackers/slack-sansio",
+  "file_path": "slack/io/aiohttp.py",
+  "target": "SlackAPI._request",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "\"request_response\""
+   ],
+   [
+    "Callable"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[int, bytes, MutableMapping]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "datawire/kubernaut",
+  "file_path": "kubernaut/config/cmd.py",
+  "target": "_fmt_backend",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[Any]"
+   ],
+   [
+    "Union[Dict[str, Any], List[Any]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tir-bogo/BeoAnalyzer",
+  "file_path": "logfile/operations/operation_base.py",
+  "target": "OperationBase.regex_expression_instruction",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "hpand3/amundsen-test",
+  "file_path": "amundsenfrontendlibrary/amundsen_application/api/metadata/v0.py",
+  "target": "_update_table_owner",
+  "params": [
+   "owner"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "jfinances.models.TransactionModel"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "adbpy/wire-protocol",
+  "file_path": "adbwp/message.py",
+  "target": "write",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "IO[str]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Message"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "aharabara/psyduck",
+  "file_path": "psy/client/message.py",
+  "target": "Message.__str__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "IO[bytes]"
+   ],
+   [
+    "Union[str, bytes]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "steemit/jussi",
+  "file_path": "jussi/cache/ttl.py",
+  "target": "TTL.__hash__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jmolinski/traktpy",
+  "file_path": "trakt/core/paths/endpoint_mappings/scrobble.py",
+  "target": "ScrobbleI._prepare_episode_data",
+  "params": [
+   "show"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Tuple[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[Union[Show, int, str]]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zspatter/network-simulation",
+  "file_path": "network_simulator/OrganAllocator.py",
+  "target": "OrganAllocator.find_best_match",
+  "params": [
+   "weights"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[int, float]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "visit-dav/visit-deps",
+  "file_path": "windowsbuild/MSVC2017/python/3.7.7/Lib/site-packages/Sphinx-2.2.1-py3.7.egg/sphinx/environment/__init__.py",
+  "target": "BuildEnvironment._read_parallel",
+  "params": [
+   "docnames"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "NeonSpectrum/neonbot-python",
+  "file_path": "neonbot/cogs/administration.py",
+  "target": "Administration.reload",
+  "params": [
+   "ext"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "myslak71/koles",
+  "file_path": "src/koles/checker.py",
+  "target": "KolesChecker._get_bad_words",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Sequence[Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Generator[str, None, None]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "deeplearning/ml4pl/testing/random_unlabelled_graph_database_generator_test.py",
+  "target": "graph_x_dimensionality",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "sashgorokhov/edp",
+  "file_path": "edp/journal.py",
+  "target": "JournalReader.get_latest_file_events",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Event]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "eecs-autograder/autograder-sandbox",
+  "file_path": "autograder_sandbox/autograder_sandbox.py",
+  "target": "AutograderSandbox.run_command",
+  "params": [
+   "args"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "spectria/tildes",
+  "file_path": "tildes/tildes/models/comment/comment.py",
+  "target": "Comment.labels_by_user",
+  "params": [
+   "user"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "cleancoderscom.entities.user.User"
+   ],
+   [
+    "User"
+   ],
+   [
+    "Optional[user.User]"
+   ],
+   [
+    "discord.User"
+   ],
+   [
+    "zerver.models.UserProfile"
+   ],
+   [
+    "daylighdb.models.User"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "User"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "trustlines-protocol/contract-deploy-tools",
+  "file_path": "src/deploy_tools/deploy.py",
+  "target": "decrypt_private_key",
+  "params": [
+   "password"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "lk-geimfari/mimesis",
+  "file_path": "mimesis/providers/text.py",
+  "target": "Text.title",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "daily_problems/problem_101_to_200/problem_157.py",
+  "target": "has_palindrome",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "TheAlgorithms/Python",
+  "file_path": "ciphers/atbash.py",
+  "target": "atbash_slow",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "TextIO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/views/upload.py",
+  "target": "serve_file_url_backend",
+  "params": [
+   "filename"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "django.http.HttpRequest"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "lmacken/binance-chain-python",
+  "file_path": "binancechain/wallet.py",
+  "target": "Wallet.__init__",
+  "params": [
+   "testnet"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "dbgrigsby/Postr",
+  "file_path": "postr/instagram_postr.py",
+  "target": "Instagram.post_video",
+  "params": [
+   "url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "hnakamur/sphinx-deb",
+  "file_path": "doc/usage/extensions/example_google.py",
+  "target": "function_with_pep484_type_annotations",
+  "params": [
+   "param1"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "fyndata/gcp-utils-python",
+  "file_path": "fd_gcp/gcp_kms.py",
+  "target": "compose_key_ring_grn",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "pycodegen/python-codegen",
+  "file_path": "py_type_extractor/test_fixtures/func_return_none.py",
+  "target": "func_return_none",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Union[str, int]"
+   ],
+   [
+    "Optional[Callable[[Callable], None]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "None"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "hellonarrativ/stilly",
+  "file_path": "src/stilly/actors/base_actor.py",
+  "target": "BaseActor.__init__",
+  "params": [
+   "address"
+  ],
+  "predictions": [
+   [
+    "Tuple[str, int]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "raiden.utils.Secret"
+   ],
+   [
+    "raiden.utils.Address"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/learner/functional_learner.py",
+  "target": "ConceptFunctionCounter.sort_by_counts",
+  "params": [
+   "tok_to_count"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[ObjectConcept, int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "eecs230/code",
+  "file_path": "lec03/collisions.py",
+  "target": "input_circle",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "Union[int, float]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Circle"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "JojiKoike/OMWebAppEngine",
+  "file_path": "app/omwebapp/entity/response/body/default_values.py",
+  "target": "DefaultValues.__init__",
+  "params": [
+   "simulation_options"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[Dict[str, Any]]"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "Optional[dict]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Union[float, str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "datasets/benchmarks/gpgpu/gpgpu.py",
+  "target": "AmdAppSdkBenchmarkSuite.benchmarks",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "pathlib.Path"
+   ],
+   [
+    "List[pathlib.Path]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "typing.List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "spectria/tildes",
+  "file_path": "tildes/scripts/lift_expired_temporary_bans.py",
+  "target": "lift_expired_temporary_bans",
+  "params": [
+   "config_path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Hanaasagi/pymem",
+  "file_path": "pymem/debugger/lldb.py",
+  "target": "LLDBDebugger._format_command",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "oyarsa/literate-lamp",
+  "file_path": "literate_lamp/models/advanced_xlnet.py",
+  "target": "AdvancedXLNetClassifier.__init__",
+  "params": [
+   "encoder_dropout"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "allennlp.modules.FeedForward"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "matthewdeanmartin/jiggle_version",
+  "file_path": "jiggle_version/utils.py",
+  "target": "die",
+  "params": [
+   "why"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/learner/functional_learner.py",
+  "target": "FunctionalLearner.enrich_during_description",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Tuple[Set[str], Set[str]]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Sequence[\"Expr\"]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "PerceptionSemanticAlignment"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "lefta/ehlit-prototype",
+  "file_path": "ehlit/parser/grammar.py",
+  "target": "statement",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "GrammarType"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "HyperionGray/trio-chrome-devtools-protocol",
+  "file_path": "trio_cdp/generated/audits.py",
+  "target": "get_encoded_response",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "Iterable[bytes]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "typing.Tuple[typing.Optional[str], int, int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "irrdnet/irrd4",
+  "file_path": "irrd/utils/pgp.py",
+  "target": "validate_pgp_signature",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[bytes]"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Generator"
+   ],
+   [
+    "Optional[Any]"
+   ],
+   [
+    "Optional[VT]"
+   ],
+   [
+    "Optional[bool]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[Optional[str], Optional[str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ZubAnt/lingany-data-access",
+  "file_path": "manage/data_manager/manager/models/category.py",
+  "target": "Category.__init__",
+  "params": [
+   "uid"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "UUID"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "GoC-Spending/fuzzy-tribble",
+  "file_path": "src/tribble/transformers/vendor_name_normalizer.py",
+  "target": "VendorNameNormalizer._remove_punctuation",
+  "params": [
+   "vendor_name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zeromake/aiko",
+  "file_path": "aiko/request.py",
+  "target": "Request.schema",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "bitpanda-labs/loggo",
+  "file_path": "loggo/_loggo.py",
+  "target": "Loggo.stop",
+  "params": [
+   "allow_errors"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "TheAlgorithms/Python",
+  "file_path": "maths/armstrong_numbers.py",
+  "target": "narcissistic_number",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jonasrauber/foolbox",
+  "file_path": "foolbox/attacks/fast_gradient_method.py",
+  "target": "LinfFastGradientAttack.__init__",
+  "params": [
+   "random_start"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Optional[float]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "dharmab/mangadex-ranker",
+  "file_path": "mangadex.py",
+  "target": "format_tag_list",
+  "params": [
+   "c"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "Set[str]"
+   ],
+   [
+    "Union[str, List[Any]]"
+   ],
+   [
+    "IO[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Set[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "raiden-network/raiden-contracts",
+  "file_path": "raiden_contracts/tests/fixtures/contracts.py",
+  "target": "f",
+  "params": [
+   "kwargs"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "Curt-Park/rainbow-is-all-you-need",
+  "file_path": "segment_tree.py",
+  "target": "SegmentTree.__init__",
+  "params": [
+   "capacity"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kitovu-bot/kitovu",
+  "file_path": "src/kitovu/sync/syncplugin.py",
+  "target": "AbstractSyncPlugin.retrieve_file",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "pathlib.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "pathlib.PurePath"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "francislata/Image-Caption-Generator",
+  "file_path": "image_caption_generator/datasets/coco2014.py",
+  "target": "COCO2014._create_img_to_lbl_csv",
+  "params": [
+   "ds_path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "pathlib.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "redzej/graphene-permissions",
+  "file_path": "graphene_permissions/permissions.py",
+  "target": "BasePermission.has_filter_permission",
+  "params": [
+   "info"
+  ],
+  "predictions": [
+   [
+    "dict"
+   ],
+   [
+    "graphql.ResolveInfo"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "ResolveInfo"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "common-workflow-language/cwltool",
+  "file_path": "cwltool/docker_id.py",
+  "target": "boot2docker_running",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Callable[[str], None]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "pilosus/pili",
+  "file_path": "pili/connectors/redis.py",
+  "target": "_inner",
+  "params": [
+   "args"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "hpand3/amundsen-test",
+  "file_path": "amundsenfrontendlibrary/amundsen_application/base/base_preview_client.py",
+  "target": "BasePreviewClient.get_preview_data",
+  "params": [
+   "params"
+  ],
+  "predictions": [
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[Dict[str, str]]"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "bitranox/lib_list",
+  "file_path": "lib_list/lib_list.py",
+  "target": "ls_strip_list",
+  "params": [
+   "list_of_strings"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Sequence[int]"
+   ],
+   [
+    "List[Tuple[str, str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/model/transformer/_estimator.py",
+  "target": "TransformerEstimator.__init__",
+  "params": [
+   "time_features"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[List[TimeFeature]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "make_drink_from_template",
+  "params": [
+   "noise_objects"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "adam.learner.surface_templates.SurfaceTemplate.BoundToSemanticNodes"
+   ],
+   [
+    "adam.learner.alignments.LanguagePerceptionSemanticAlignment"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[int]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "srittau/dbupgrade",
+  "file_path": "dbupgrade/args.py",
+  "target": "Arguments.__init__",
+  "params": [
+   "api_level"
+  ],
+  "predictions": [
+   [
+    "Optional[int]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[List[str]]"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Tuple[int, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[int]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "byceps/byceps",
+  "file_path": "byceps/services/attendance/service.py",
+  "target": "_get_attendee_ticket_sort_key",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[bool, str, bool]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "TheAlgorithms/Python",
+  "file_path": "cellular_automata/one_dimensional.py",
+  "target": "new_generation",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "raiden-network/raiden",
+  "file_path": "tools/debugging/replay_wal.py",
+  "target": "print_attributes",
+  "params": [
+   "translator"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Union[None, int, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[Translator]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "icgood/pymap",
+  "file_path": "pymap/parsing/specials/options.py",
+  "target": "ExtensionOptions._parse_paren",
+  "params": [
+   "buf"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "IO[bytes]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "memoryview"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "dtr-org/unit-e-experiments",
+  "file_path": "blockchain/simnet.py",
+  "target": "SimNet.__init__",
+  "params": [
+   "num_blocks_for_median_timestamp"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "List[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "crazerace/game-service",
+  "file_path": "app/service/game_service.py",
+  "target": "_map_questions_to_game",
+  "params": [
+   "game_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "daylighdb.models.User"
+   ],
+   [
+    "int"
+   ],
+   [
+    "daylighdb.models.Photo"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "daylighdb.models.Profile"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "h4nyu/aplf",
+  "file_path": "app/aplf/t3tsc/train.py",
+  "target": "train_cv",
+  "params": [
+   "val_indices"
+  ],
+  "predictions": [
+   [
+    "Sequence[int]"
+   ],
+   [
+    "Union[int, str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "t.Sequence[int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "henne90gen/tower_defense",
+  "file_path": "tower_defense/entities/entity.py",
+  "target": "Entity.render",
+  "params": [
+   "batch"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "pyglet.graphics.Batch"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "qt/qtqa",
+  "file_path": "scripts/jira/jira-bug-closer/config/config.py",
+  "target": "Config.__init__",
+  "params": [
+   "section"
+  ],
+  "predictions": [
+   [
+    "Sequence[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "spectria/tildes",
+  "file_path": "tildes/tildes/lib/datetime.py",
+  "target": "SimpleHoursPeriod.from_short_form",
+  "params": [
+   "short_form"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "raccoonrat/nucypher",
+  "file_path": "nucypher/blockchain/eth/constants.py",
+  "target": "datetime_to_period",
+  "params": [
+   "datetime"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "maya.MayaDT"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "wemake-services/wemake-python-styleguide",
+  "file_path": "wemake_python_styleguide/logic/naming/logical.py",
+  "target": "is_too_short_name",
+  "params": [
+   "trim"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "Iterable[Tuple[int, int]]"
+   ],
+   [
+    "float"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "stxnext/pymongo-migrate",
+  "file_path": "src/pymongo_migrate/loader.py",
+  "target": "load_module_migrations",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Generator[MigrationModuleWrapper, None, None]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "naturalness/sensibility",
+  "file_path": "sensibility/vocabulary.py",
+  "target": "Vocabulary.__init__",
+  "params": [
+   "entries"
+  ],
+  "predictions": [
+   [
+    "Sequence[object]"
+   ],
+   [
+    "Mapping[str, Sequence[str]]"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "18-2-SKKU-OSS/2018-2-OSS-L5",
+  "file_path": "tools/droplets/create.py",
+  "target": "exit_if_droplet_exists",
+  "params": [
+   "recreate"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "betagouv/zam",
+  "file_path": "repondeur/zam_repondeur/models/__init__.py",
+  "target": "_get_one",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[Any, bool]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "extsoft/dp-151",
+  "file_path": "oct/tests/web/login.py",
+  "target": "Login.login_nonexistent_email",
+  "params": [
+   "grid"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "epiqc/qutrits",
+  "file_path": "cirq/contrib/paulistring/pauli_string_optimize.py",
+  "target": "pauli_string_optimized_circuit",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "AsyncIterator[T]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "circuits.Circuit"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "capnfabs/emoji-haiku",
+  "file_path": "emoji/spec_parser.py",
+  "target": "_scan_codepoints_file",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[Tuple[str, str, Optional[str]]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "daily_problems/problem_0_to_100/problem_41.py",
+  "target": "backtrack_fi",
+  "params": [
+   "start"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Union[List[str], List[Any]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "_x_has_y_template",
+  "params": [
+   "person"
+  ],
+  "predictions": [
+   [
+    "adam.situation.templates.phase1_templates.TemplateObjectVariable"
+   ],
+   [
+    "Iterable[adam.situation.templates.phase1_templates.TemplateObjectVariable]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TemplateObjectVariable"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "emkor/audiopyle",
+  "file_path": "backend/audiopyle/lib/models/metric_transform.py",
+  "target": "SegmentLabelShareRatioTransformation._call_on_variable_step",
+  "params": [
+   "feature"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Iterable[Any]"
+   ],
+   [
+    "Iterable[float]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "VampyVariableStepFeature"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "braveheart12/Raiden",
+  "file_path": "raiden/utils/upgrades.py",
+  "target": "get_file_lock",
+  "params": [
+   "db_filename"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Path"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ChazZeromus/web-switch",
+  "file_path": "webswitch/router/connection.py",
+  "target": "ConnectionList.__len__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "float"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "extsoft/dp-151",
+  "file_path": "oct/pages/brands.py",
+  "target": "BrandsPage.load",
+  "params": [
+   "device"
+  ],
+  "predictions": [
+   [
+    "pyats.topology.Device"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Device"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "tqa236/python_exercism",
+  "file_path": "yacht/yacht.py",
+  "target": "FOURS",
+  "params": [
+   "dice"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Dict[str, int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "zhammer/adventure-anywhere",
+  "file_path": "adventure_anywhere/game.py",
+  "target": "GameEngine.last_output",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tir-bogo/BeoAnalyzer",
+  "file_path": "logfile/operations/operation_base.py",
+  "target": "OperationBase.sort_type_instruction",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/webhooks/papertrail/view.py",
+  "target": "api_papertrail_webhook",
+  "params": [
+   "request"
+  ],
+  "predictions": [
+   [
+    "zerver.models.UserProfile"
+   ],
+   [
+    "django.http.HttpRequest"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "HttpRequest"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ymoch/preacher",
+  "file_path": "examples/plugin/custom_matcher.py",
+  "target": "IsEven._matches",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "gfg/trees/tree_density.py",
+  "target": "density",
+  "params": [
+   "root_node"
+  ],
+  "predictions": [
+   [
+    "daily_problems.binary_tree_node.Node"
+   ],
+   [
+    "gfg.bsbst_and_node.Node"
+   ],
+   [
+    "Optional[\"TreeNode\"]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Node"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "persephone-tools/persephone-web-API",
+  "file_path": "persephone_api/api_endpoints/audio.py",
+  "target": "create_audio",
+  "params": [
+   "base_path"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "path.Path"
+   ],
+   [
+    "pathlib2.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Path"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zackhsi/n26stats",
+  "file_path": "n26stats/money.py",
+  "target": "quantize",
+  "params": [
+   "value"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "Union[int, float]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Decimal"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "NRCan/energuide_api",
+  "file_path": "extract_endpoint/tests/test_azure_utils.py",
+  "target": "sample_filename",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "CarlBeek/eth2.0-deposit-tooling",
+  "file_path": "utils/crypto.py",
+  "target": "scrypt",
+  "params": [
+   "n"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-filemanager",
+  "file_path": "filemanager/domain/index.py",
+  "target": "FileIndex.items",
+  "params": [
+   "is_removed"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "uploaded_file.UserFile"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "lykius/bdd-yolo",
+  "file_path": "yolo/darknet.py",
+  "target": "Darknet.__init__",
+  "params": [
+   "height"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "python-dirbtuves/it-brandos-egzaminai",
+  "file_path": "exams/E2014/pagrindinis/u2/u2.py",
+  "target": "main",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Path"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "cympfh/fastcnn",
+  "file_path": "core/entity/metadata.py",
+  "target": "Metadata.dump",
+  "params": [
+   "file_path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ABitMoreDepth/twitterELK",
+  "file_path": "containers/ingress/ingress/data_processing/processing.py",
+  "target": "DataProcessor.store_data",
+  "params": [
+   "data"
+  ],
+  "predictions": [
+   [
+    "dict"
+   ],
+   [
+    "list"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "TheAlgorithms/Python",
+  "file_path": "maths/volume.py",
+  "target": "vol_cone",
+  "params": [
+   "height"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/mx/representation/mean_scaling.py",
+  "target": "MeanScaling.post_transform",
+  "params": [
+   "rep_params"
+  ],
+  "predictions": [
+   [
+    "gluonts.model.common.Tensor"
+   ],
+   [
+    "List[gluonts.model.common.Tensor]"
+   ],
+   [
+    "torch.Tensor"
+   ],
+   [
+    "Optional[torch.Tensor]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Tensor]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/model/deep_factor/_estimator.py",
+  "target": "DeepFactorEstimator.__init__",
+  "params": [
+   "context_length"
+  ],
+  "predictions": [
+   [
+    "Optional[int]"
+   ],
+   [
+    "Optional[List[int]]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[int]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "DeepDarkOdyssey/uatu",
+  "file_path": "uatu/core/run.py",
+  "target": "Run.save",
+  "params": [
+   "metrics"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Sequence[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "AleksanderGondek/pipwatch",
+  "file_path": "api/pipwatch_api/namespaces/v1/tags.py",
+  "target": "Tag.delete",
+  "params": [
+   "tag_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Iterable[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ZhengDeQuan/allennlp-dureader",
+  "file_path": "allennlp/models/model.py",
+  "target": "Model.load",
+  "params": [
+   "cuda_device"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Union[str, os.PathLike]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "allennlp.common.params.Params"
+   ],
+   [
+    "Union[int, List]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/model/seq2seq/_seq2seq_estimator.py",
+  "target": "RNN2QRForecaster.__init__",
+  "params": [
+   "encoder_rnn_layer"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Union[float, int]"
+   ],
+   [
+    "tuple"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "raiden-network/raiden-services",
+  "file_path": "tests/monitoring/monitoring_service/test_handlers.py",
+  "target": "setup_state_with_closed_channel",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Context"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "nikialeksey/imeerk",
+  "file_path": "imeerk/migrations/DbVersion.py",
+  "target": "DbVersion.__init__",
+  "params": [
+   "table"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "byceps/byceps",
+  "file_path": "byceps/util/checkdigit.py",
+  "target": "calculate_check_digit",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Tuple[float, float, float]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "corporate/models.py",
+  "target": "get_customer_by_realm",
+  "params": [
+   "realm"
+  ],
+  "predictions": [
+   [
+    "zerver.models.Realm"
+   ],
+   [
+    "Realm"
+   ],
+   [
+    "Optional[Realm]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Realm"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zeromake/aiko",
+  "file_path": "aiko/request.py",
+  "target": "Request.fresh",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "homeworkprod/byceps",
+  "file_path": "byceps/services/news/service.py",
+  "target": "find_aggregated_item_by_slug",
+  "params": [
+   "published_only"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Optional[bool]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Hashable"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "robinhood/faust",
+  "file_path": "faust/tables/base.py",
+  "target": "Collection.remove_from_stream",
+  "params": [
+   "stream"
+  ],
+  "predictions": [
+   [
+    "types.streams.StreamT"
+   ],
+   [
+    "StreamT"
+   ],
+   [
+    "IO[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Iterable[str]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "StreamT"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "akeebismail/tradebot",
+  "file_path": "trade/data/history.py",
+  "target": "load_cached_data_for_updating",
+  "params": [
+   "timerage"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "str"
+   ],
+   [
+    "pandas.DataFrame"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[TimeRange]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "nikitanovosibirsk/jj",
+  "file_path": "jj/logs/formatters/_simple_formatter.py",
+  "target": "SimpleFormatter.format_response",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "BNDKPNTR/EmployeeScheduler",
+  "file_path": "DeepQScheduler/addOnlyEnvironment.py",
+  "target": "AddOnlyEnvironment.num_actions",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "OpenAgInitiative/openag-device-software",
+  "file_path": "device/peripherals/common/adt7470/driver.py",
+  "target": "ADT7470Driver.read_version",
+  "params": [
+   "retry"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "equinor/gordo-components",
+  "file_path": "gordo/util/text.py",
+  "target": "replace_all_non_ascii_chars",
+  "params": [
+   "s"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Union[str, bytes]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rotkehlchenio/rotkehlchen",
+  "file_path": "tools/data_faker/data_faker/fake_binance.py",
+  "target": "FakeBinance.get_balance",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[rotkehlchen.balances.manual.ManuallyTrackedBalance]"
+   ],
+   [
+    "rotkehlchen.db.utils.BlockchainAccounts"
+   ],
+   [
+    "Set[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[FVal]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ocf/ocfweb",
+  "file_path": "ocfweb/docs/views/buster_upgrade.py",
+  "target": "ThingToUpgrade.from_hostname",
+  "params": [
+   "comments"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[Dict[str, str]]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "src-d/formatml",
+  "file_path": "formatml/training/trainer.py",
+  "target": "Trainer._compute_metrics",
+  "params": [
+   "send_event"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[Dict[str, Any]]"
+   ],
+   [
+    "Mapping[str, Any]"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "scality/metalk8s",
+  "file_path": "buildchain/buildchain/utils.py",
+  "target": "bind_mount",
+  "params": [
+   "source"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Union[str, bytes]"
+   ],
+   [
+    "pathlib.Path"
+   ],
+   [
+    "Union[str, bytes, IO[bytes]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Path"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "daily_problems/problem_101_to_200/problem_172.py",
+  "target": "get_indices",
+  "params": [
+   "text"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "naturalness/sensibility",
+  "file_path": "sensibility/miner/corpus.py",
+  "target": "Corpus.get_source",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "BinaryIO"
+   ],
+   [
+    "pathlib.Path"
+   ],
+   [
+    "str"
+   ],
+   [
+    "IO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bytes"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jstern/aoc2018",
+  "file_path": "aoc2018/grid.py",
+  "target": "cross",
+  "params": [
+   "o"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Tuple[int, int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Point2D"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "steemit/jussi",
+  "file_path": "jussi/cache/ttl.py",
+  "target": "TTL.__ge__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "barufa/TriviaSolver",
+  "file_path": "code/Solvers/Method.py",
+  "target": "zip",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "List[Dict]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Tuple[Tvar1, Tvar2]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "rrwt/daily-coding-challenge",
+  "file_path": "daily_problems/problem_101_to_200/problem_192.py",
+  "target": "can_reach_end",
+  "params": [
+   "arr"
+  ],
+  "predictions": [
+   [
+    "list"
+   ],
+   [
+    "List[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[int]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "mihirkale815/augment",
+  "file_path": "allennlp/allennlp/commands/evaluate.py",
+  "target": "evaluate",
+  "params": [
+   "instances"
+  ],
+  "predictions": [
+   [
+    "Iterable[allennlp.data.Instance]"
+   ],
+   [
+    "allennlp.data.iterators.DataIterator"
+   ],
+   [
+    "torch.utils.data.DataLoader"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Iterable[allennlp.data.instance.Instance]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[Instance]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "reddit/baseplate.py",
+  "file_path": "baseplate/lib/message_queue.py",
+  "target": "MessageQueue.put",
+  "params": [
+   "message"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bytes"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "bocadilloproject/bocadillo",
+  "file_path": "bocadillo/compat.py",
+  "target": "is_asgi3",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Curt-Park/rainbow-is-all-you-need",
+  "file_path": "segment_tree.py",
+  "target": "SegmentTree._operate_helper",
+  "params": [
+   "node_end"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Tuple[float, float]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Zenith00/aur-sync",
+  "file_path": "aursync/sync.py",
+  "target": "Sync.publish",
+  "params": [
+   "channels"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "Callable[[dict], None]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Exception"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "ty.Union[str, ty.List[str]]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Bigfootjon/lowerpines",
+  "file_path": "lowerpines/endpoints/group.py",
+  "target": "GroupMessagesManager.recent",
+  "params": [
+   "count"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "List[int]"
+   ],
+   [
+    "DefaultDict[Any, int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "golemfactory/concent",
+  "file_path": "concent_api/core/validation.py",
+  "target": "validate_resolution",
+  "params": [
+   "resolution"
+  ],
+  "predictions": [
+   [
+    "List[int]"
+   ],
+   [
+    "float"
+   ],
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "List[float]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[float]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/mx/representation/representation_chain.py",
+  "target": "RepresentationChain.post_transform",
+  "params": [
+   "rep_params"
+  ],
+  "predictions": [
+   [
+    "gluonts.model.common.Tensor"
+   ],
+   [
+    "Union[numpy.ndarray, pandas.DataFrame]"
+   ],
+   [
+    "torch.Tensor"
+   ],
+   [
+    "List[gluonts.model.common.Tensor]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[Tensor]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "CrossR/nvim_diary_template",
+  "file_path": "rplugin/python3/nvim_diary_template/helpers/neovim_helpers.py",
+  "target": "set_line_content",
+  "params": [
+   "line_offset"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "BinaryIO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kurusugawa-computer/annofab-api-python-client",
+  "file_path": "annofabapi/generated_api2.py",
+  "target": "AbstractAnnofabApi2.get_annotation_specs_v2",
+  "params": [
+   "project_id"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[Dict[str, Any]]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "fnl/syntok",
+  "file_path": "syntok/_segmentation_states.py",
+  "target": "State.next_is_alphanumeric",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "bare_move_template",
+  "params": [
+   "background"
+  ],
+  "predictions": [
+   [
+    "adam.situation.templates.phase1_templates.TemplateObjectVariable"
+   ],
+   [
+    "Iterable[adam.situation.templates.phase1_templates.TemplateObjectVariable]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[TemplateObjectVariable]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ddionrails/ddionrails",
+  "file_path": "ddionrails/data/views.py",
+  "target": "variable_json",
+  "params": [
+   "request"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "django.http.HttpRequest"
+   ],
+   [
+    "django.http.requesHttpRequest"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "WSGIRequest"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "abmazhr/lets_talk",
+  "file_path": "bidirectional-communication-service/src/domain/gateway/http_client.py",
+  "target": "HttpClient.post",
+  "params": [
+   "url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Optional[bytes]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "p7g/py262",
+  "file_path": "py262/environment/global_environment_record.py",
+  "target": "GlobalEnvironmentRecord.get_binding_value",
+  "params": [
+   "strict"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Callable[[float], bool]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Value"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "raiden-network/raiden",
+  "file_path": "tools/debugging/stress_test_transfers.py",
+  "target": "transfer_and_assert_successful",
+  "params": [
+   "base_url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "PennyDreadfulMTG/Penny-Dreadful-Tools",
+  "file_path": "modo_bugs/scrape_announcements.py",
+  "target": "parse_build_notes",
+  "params": [
+   "h"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "shared.container.Container"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tag"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zhammer/adventure-anywhere",
+  "file_path": "sms_adventure/handler.py",
+  "target": "preprocess_command",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "oughtinc/patchwork",
+  "file_path": "patchwork/interface.py",
+  "target": "UserInterface.do_ask",
+  "params": [
+   "arg"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[Union[Any, Any]]"
+   ],
+   [
+    "Callable[[int], str]"
+   ],
+   [
+    "T"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ahawker/lopper",
+  "file_path": "chalicelib/payload.py",
+  "target": "_is_pull_request_head_branch_included",
+  "params": [
+   "head_branch_exclusion"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "typing.List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "i-lovelife/allennlp-speech",
+  "file_path": "src/data/mel_spectrogram.py",
+  "target": "MelSpectrogram.__init__",
+  "params": [
+   "max_db"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[Union[int, float]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "quinoa42/dotfiles",
+  "file_path": "applications/nvim/pack/ui/opt/denite.nvim/rplugin/python3/denite/kind/file.py",
+  "target": "Kind.action_preview",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "IO"
+   ],
+   [
+    "TextIO"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[bool]"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "None"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "eddieantonio/pseudo-plains-cree",
+  "file_path": "pseudo_plains_cree/_grammar.py",
+  "target": "Grammar.__setitem__",
+  "params": [
+   "definition"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Production"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "PacktPublishing/Mastering-Object-Oriented-Python-Second-Edition",
+  "file_path": "Chapter_4/ch04_ex4.py",
+  "target": "Card.__init__",
+  "params": [
+   "suit"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Suit"
+   ],
+   [
+    "Chapter_3.ch03_ex1.Suit"
+   ],
+   [
+    "Chapter_2.ch02_ex3.Suit"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Suit"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "invinst/invisible-flow",
+  "file_path": "invisible_flow/storage/local_storage.py",
+  "target": "LocalStorage.store_byte_string",
+  "params": [
+   "path"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jamescooke/flake8-aaa",
+  "file_path": "src/flake8_aaa/checker.py",
+  "target": "Checker.__init__",
+  "params": [
+   "filename"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Abstract-Tech/derex.runner",
+  "file_path": "tests/test_project.py",
+  "target": "create_settings_file",
+  "params": [
+   "project_root"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Path"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "raiden-network/raiden",
+  "file_path": "tools/debugging/stress_test_transfers.py",
+  "target": "restart_network",
+  "params": [
+   "running_nodes"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[RunningNode]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "pyslackers/website",
+  "file_path": "pyslackersweb/middleware.py",
+  "target": "request_context_middleware",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "web.StreamResponse"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "home-assistant/home-assistant",
+  "file_path": "homeassistant/components/elgato/light.py",
+  "target": "ElgatoLight.device_info",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "MutableMapping[str, Any]"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/model/gpvar/_network.py",
+  "target": "GPVARPredictionNetwork.hybrid_forward",
+  "params": [
+   "past_target_cdf"
+  ],
+  "predictions": [
+   [
+    "gluonts.model.common.Tensor"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tensor"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "kkweon/icarebot",
+  "file_path": "icarebot/main.py",
+  "target": "with_reddit_prefix",
+  "params": [
+   "url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Caballero93/Hackathon_site",
+  "file_path": "hackathon/hackathon/energy/rating.py",
+  "target": "get_physics_metrics",
+  "params": [
+   "match"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Union[bool, str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "feluxe/sty",
+  "file_path": "make.py",
+  "target": "build_wheel",
+  "params": [
+   "cfg"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Cfg"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "healty-diet/nutrition",
+  "file_path": "nutrition/recipe_planner_widget/widgets/plan.py",
+  "target": "PlanWidget.__init__",
+  "params": [
+   "meals_amount"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "Tuple[str, bool]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "zeromake/restful_model",
+  "file_path": "restful_model/utils.py",
+  "target": "insert_sql",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dml.Insert"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "PhilippSchindler/hydrand",
+  "file_path": "hydrand/ed25519/test_signatures.py",
+  "target": "test_raw",
+  "params": [
+   "v"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "TestVector"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "fire015/run-my-image",
+  "file_path": "app/monitor.py",
+  "target": "process_log",
+  "params": [
+   "message"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "dbgrigsby/Postr",
+  "file_path": "postr/discord_api.py",
+  "target": "post_text",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "aaront/puckdb",
+  "file_path": "tests/test_fetch.py",
+  "target": "database_teams",
+  "params": [
+   "pool"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Iterable[int]"
+   ],
+   [
+    "aioquic.asyncio.QuicConnectionProtocol"
+   ],
+   [
+    "asyncpg.pool.Pool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Pool"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "jaywink/socialhome",
+  "file_path": "socialhome/users/serializers.py",
+  "target": "ProfileSerializer.get_followed_tags",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Iterable[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "nikialeksey/meerk",
+  "file_path": "meerk/slack/SimpleApi.py",
+  "target": "SimpleApi.call",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "kobinpy/kobin",
+  "file_path": "tests/test_routes.py",
+  "target": "view_int",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "rest_framework.response.Response"
+   ],
+   [
+    "str"
+   ],
+   [
+    "\"Cake\""
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Response"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "Kartones/finished-games",
+  "file_path": "finishedgames/catalogsources/admin/decorators.py",
+  "target": "hyperlink_fg_platform",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "apache/incubator-superset",
+  "file_path": "superset/utils/webdriver.py",
+  "target": "WebDriverProxy.destroy",
+  "params": [
+   "driver"
+  ],
+  "predictions": [
+   [
+    "selenium.webdriver.remote.webdriver.WebDriver"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "WebDriver"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "cdgreenidge/leabra7",
+  "file_path": "leabra7/layer.py",
+  "target": "Layer.observe_parts_attr",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "log.PartsObs"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "trustlines-protocol/contract-deploy-tools",
+  "file_path": "src/deploy_tools/cli.py",
+  "target": "transact",
+  "params": [
+   "function_name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[pathlib.Path]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "volfpeter/markyp-html",
+  "file_path": "markyp_html/text.py",
+  "target": "StyledTextFactory.p",
+  "params": [
+   "kwargs"
+  ],
+  "predictions": [
+   [
+    "Any"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "PropertyValue"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "tools/format/formatters/base/file_formatter.py",
+  "target": "FileFormatter.Action",
+  "params": [
+   "paths"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "pathlib.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[pathlib.Path]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "byceps/byceps",
+  "file_path": "byceps/services/seating/seat_service.py",
+  "target": "find_seat",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "transfer.models.SiteID"
+   ],
+   [
+    "Set[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[DbSeat]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "reddit/baseplate.py",
+  "file_path": "baseplate/lib/ratelimit/ratelimit.py",
+  "target": "RateLimiter.__init__",
+  "params": [
+   "backend"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "float"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "RateLimitBackend"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "tf-encrypted/tf-encrypted",
+  "file_path": "examples/deprecated/bench_conv2d_sigmoid.py",
+  "target": "provide_input_conv11weights",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Callable[[], Iterable[Any]]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "BinaryIO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "tf.Tensor"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "rsksmart/lumino-contracts",
+  "file_path": "raiden_contracts/tests/test_token.py",
+  "target": "test_approve_transfer",
+  "params": [
+   "get_accounts"
+  ],
+  "predictions": [
+   [
+    "Callable"
+   ],
+   [
+    "Callable[[int], Tuple]"
+   ],
+   [
+    "web3.Web3"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Callable"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "AleksanderGondek/pipwatch",
+  "file_path": "api/pipwatch_api/core/after_request_handlers.py",
+  "target": "allow_any_cors_request",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "dict"
+   ],
+   [
+    "flask.Response"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "None"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/mx/trainer/_base.py",
+  "target": "Trainer.__init__",
+  "params": [
+   "minimum_learning_rate"
+  ],
+  "predictions": [
+   [
+    "float"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "qt/qtqa",
+  "file_path": "scripts/jira/jira-bug-closer/gerrit/streamparser.py",
+  "target": "GerritStreamParser.parse",
+  "params": [
+   "data"
+  ],
+  "predictions": [
+   [
+    "bytes"
+   ],
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "karlch/vimiv-qt",
+  "file_path": "tests/unit/utils/test_files.py",
+  "target": "create_subdirectory",
+  "params": [
+   "index"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Metatavu/reifer-monitor",
+  "file_path": "src/serverconnection.py",
+  "target": "ServerConnection.refresh_work_run",
+  "params": [
+   "workstation_code"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kurusugawa-computer/annofab-cli",
+  "file_path": "annofabcli/input_data/list_input_data_merged_task.py",
+  "target": "ListInputDataMergedTaskMain._filter_input_data",
+  "params": [
+   "input_data_name_list"
+  ],
+  "predictions": [
+   [
+    "List[str]"
+   ],
+   [
+    "pandas.DataFrame"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Optional[List[str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[List[str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "jaywhy13/ml-mentorship",
+  "file_path": "mentorship/gmail/api.py",
+  "target": "GmailApi.get_messages",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Dict[bytes, int]"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[MessageId]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "JakobGM/WikiLinks",
+  "file_path": "examiner/models.py",
+  "target": "PdfUrl.__repr__",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Bigfootjon/lowerpines",
+  "file_path": "lowerpines/endpoints/group.py",
+  "target": "GroupsChangeOwnersRequest.__init__",
+  "params": [
+   "group_id"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Set[int]"
+   ],
+   [
+    "list"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Dict[int, Dict[str, str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "isi-vista/adam",
+  "file_path": "adam/curriculum/phase1_curriculum.py",
+  "target": "_make_come_curriculum",
+  "params": [
+   "num_samples"
+  ],
+  "predictions": [
+   [
+    "adam.language.language_generator.LanguageGenerator[adam.situation.high_level_semantics_situation.HighLevelSemanticsSituation, adam.language.dependency.LinearizedDependencyTree]"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[int]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "programl/task/dataflow/ggnn.py",
+  "target": "TrainDataflowGGNN",
+  "params": [
+   "val_seed"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "Optional[str]"
+   ],
+   [
+    "Union[int, List]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "fabiandevia/home",
+  "file_path": "homeassistant/components/switcher_kis/switch.py",
+  "target": "SwitcherControl.name",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "src-d/formatml",
+  "file_path": "formatml/data/fields/roles_field.py",
+  "target": "RolesField.to",
+  "params": [
+   "tensor"
+  ],
+  "predictions": [
+   [
+    "torch.Tensor"
+   ],
+   [
+    "torch.device"
+   ],
+   [
+    "List[List[str]]"
+   ],
+   [
+    "Dict[str, torch.Tensor]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "RolesFieldOutput"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zulip/zulip",
+  "file_path": "zerver/views/user_settings.py",
+  "target": "json_change_settings",
+  "params": [
+   "email"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "zerver.models.UserProfile"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mozilla/redash-ui-tests",
+  "file_path": "tests/conftest.py",
+  "target": "fixture_root_user",
+  "params": [
+   "org"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "list"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "deeplearning/ml4pl/models/logger.py",
+  "target": "Logger.OnBatchEnd",
+  "params": [
+   "data"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Sequence[str]"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "deeplearning.ml4pl.models.batch.BatchIterator"
+   ],
+   [
+    "Optional[int]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "batch.Data"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "ChazZeromus/web-switch",
+  "file_path": "tests/common.py",
+  "target": "filter_records",
+  "params": [
+   "records"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[List[str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[Tuple[str, str, str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "dbgrigsby/Postr",
+  "file_path": "postr/main2.py",
+  "target": "setup",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "TextIO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tk"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "NRCan/energuide_api",
+  "file_path": "nrcan_etl/tests/conftest.py",
+  "target": "database_coordinates",
+  "params": [
+   "port"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "p7g/py262",
+  "file_path": "py262/environment/global_environment_record.py",
+  "target": "GlobalEnvironmentRecord.create_global_var_binding",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "Value"
+   ],
+   [
+    "py262.value.Value"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Value"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "arXiv/arxiv-fulltext",
+  "file_path": "fulltext/services/store/tests.py",
+  "target": "TestRetrieveExtraction.create_meta",
+  "params": [
+   "version"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "nlpodyssey/colonel",
+  "file_path": "colonel/conllu/parser.py",
+  "target": "ConlluParserBuilder.p_sentence_without_comments",
+  "params": [
+   "prod"
+  ],
+  "predictions": [
+   [
+    "list"
+   ],
+   [
+    "int"
+   ],
+   [
+    "List[float]"
+   ],
+   [
+    "Dict[Tuple[int, int], int]"
+   ],
+   [
+    "List[List[Any]]"
+   ],
+   [
+    "List[List[int]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "YaccProduction"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "zoeimogen/AoC2018",
+  "file_path": "aoc2018/day15.py",
+  "target": "runpart2rounds",
+  "params": [
+   "inputs"
+  ],
+  "predictions": [
+   [
+    "Sequence[float]"
+   ],
+   [
+    "[[]]"
+   ],
+   [
+    "Mapping[str, Union[int, slice]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Input"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "shashigowdak/zulip",
+  "file_path": "zerver/webhooks/github_legacy/view.py",
+  "target": "api_github_landing",
+  "params": [
+   "commit_stream"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "django.http.HttpRequest"
+   ],
+   [
+    "zerver.models.Realm"
+   ],
+   [
+    "zerver.models.UserProfile"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jmolinski/traktpy",
+  "file_path": "trakt/core/components/oauth.py",
+  "target": "DefaultOauthComponent.get_token",
+  "params": [
+   "redirect_uri"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "jmuelbert/jmopenorders",
+  "file_path": "noxfile.py",
+  "target": "tests",
+  "params": [
+   "session"
+  ],
+  "predictions": [
+   [
+    "nox.sessions.Session"
+   ],
+   [
+    "sqlalchemy.orm.Session"
+   ],
+   [
+    "sqlalchemy.orm.session.Session"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Session"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "NRCan/energuide_api",
+  "file_path": "nrcan_etl/tests/conftest.py",
+  "target": "production",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Watemlifts/Alfa",
+  "file_path": "homeassistant/components/stream/hls.py",
+  "target": "HlsStreamOutput.video_codec",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "equinor/gordo-components",
+  "file_path": "gordo/util/disk_registry.py",
+  "target": "write_key",
+  "params": [
+   "registry_dir"
+  ],
+  "predictions": [
+   [
+    "pathlib.Path"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Union[str, pathlib.Path]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Union[os.PathLike, str]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "p7g/py262",
+  "file_path": "py262/environment/global_environment_record.py",
+  "target": "GlobalEnvironmentRecord.initialize_binding",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Iterable[str]"
+   ],
+   [
+    "Tuple[bytes, bytes]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Completion"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "IntelAI/nauta",
+  "file_path": "applications/tensorboard-service/app/k8s/client.py",
+  "target": "K8SAPIClient.get_ingress",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tommilligan/pytest-jobserver",
+  "file_path": "pytest_jobserver/system.py",
+  "target": "environ_get_first",
+  "params": [
+   "keys"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "rickygalliani/Hanna",
+  "file_path": "src/api.py",
+  "target": "HoldingInfo.__init__",
+  "params": [
+   "name"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "ubclaunchpad/rocket2",
+  "file_path": "app/controller/webhook/github/events/base.py",
+  "target": "GitHubEventHandler.__init__",
+  "params": [
+   "conf"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Config"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "allenai/vampire",
+  "file_path": "vampire/data/dataset_readers/vampire_reader.py",
+  "target": "VampireReader.text_to_instance",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[List[Dict]]"
+   ],
+   [
+    "Optional[Dict[str, Any]]"
+   ],
+   [
+    "Iterable[allennlp.data.instance.Instance]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Instance"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "macklenc/mtnlion",
+  "file_path": "mtnlion/loader.py",
+  "target": "collect_files",
+  "params": [
+   "format_key"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bytes"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "List[dict]"
+   ],
+   [
+    "Dict[str, int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Callable"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "pynamodb/PynamoDB",
+  "file_path": "pynamodb/expressions/condition.py",
+  "target": "Condition.serialize",
+  "params": [
+   "placeholder_names"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, str]"
+   ],
+   [
+    "Mapping[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "colonelpringles/pringles",
+  "file_path": "pringles/serializers/json.py",
+  "target": "JsonSerializer.model_to_dict",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "dict"
+   ],
+   [
+    "jumeaux.models.FinalAddOnReference"
+   ],
+   [
+    "jumeaux.models.FinalAddOnPayload"
+   ],
+   [
+    "Type"
+   ],
+   [
+    "jumeaux.models.StoreCriterionAddOnPayload"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "dict"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "zoeimogen/AoC2018",
+  "file_path": "aoc2018/day21.py",
+  "target": "runpart1",
+  "params": [
+   "program"
+  ],
+  "predictions": [
+   [
+    "Dict[str, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Program"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "HTTP-APIs/falcon-http-hydra",
+  "file_path": "hydrus/data/exceptions.py",
+  "target": "ClassNotFound.get_HTTP",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "str"
+   ],
+   [
+    "Tuple[str, bytes, Dict[str, str]]"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[HTTPStatus, Dict[str, str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "apple/apple-llvm-infrastructure-tools",
+  "file_path": "git_apple_llvm/pr/pr_tool.py",
+  "target": "PRTool.create_pr",
+  "params": [
+   "base_branch"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "List[Tuple[str, str]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "je-l/fmi.py",
+  "file_path": "fmi/model.py",
+  "target": "Coordinates.__init__",
+  "params": [
+   "lon"
+  ],
+  "predictions": [
+   [
+    "float"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "float"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "dyntopia/luoda",
+  "file_path": "luoda/plugins/markdown.py",
+  "target": "Render.header",
+  "params": [
+   "raw"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[str]"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "sara0871/dev",
+  "file_path": "homeassistant/components/switch/rachio.py",
+  "target": "RachioStandbySwitch.icon",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "IO[bytes]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Galbar/norfs",
+  "file_path": "norfs/client.py",
+  "target": "FileSystemClient.file",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "norfs.fs.base.Path"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "File"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "bitranox/lib_list",
+  "file_path": "lib_list/lib_list.py",
+  "target": "ls_strip_elements",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "list"
+   ],
+   [
+    "List[Union[float, int, str]]"
+   ],
+   [
+    "Iterable[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[str]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "arXiv/arxiv-base",
+  "file_path": "arxiv/taxonomy/__init__.py",
+  "target": "get_category_display",
+  "params": [
+   "canonical"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "arxiv.taxonomy.Category"
+   ],
+   [
+    "Category"
+   ],
+   [
+    "Optional[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "HyperionGray/trio-chrome-devtools-protocol",
+  "file_path": "trio_cdp/generated/log.py",
+  "target": "disable",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ],
+   [
+    "str"
+   ],
+   [
+    "tuple"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "None"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "kelsos/test-environment-scripts",
+  "file_path": "scripts/start_private_chain.py",
+  "target": "MineJob.__init__",
+  "params": [
+   "web3"
+  ],
+  "predictions": [
+   [
+    "web3.Web3"
+   ],
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "web3.contracContract"
+   ],
+   [
+    "int"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Web3"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "F-shakalaka/abcd",
+  "file_path": "Anaconda3/Lib/site-packages/astroid/_ast.py",
+  "target": "parse_function_type_comment",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[FunctionType]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "3lpsy/bountydns",
+  "file_path": "boucanpy/api/routers/user/router.py",
+  "target": "update",
+  "params": [
+   "user_repo"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "medtagger.database.models.User"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "UserRepo"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "UKPLab/naacl2019-like-humans-visual-attacks",
+  "file_path": "code/AllenNLP_Modifications/allennlp_selmo30k/allennlp/modules/similarity_functions/dot_product.py",
+  "target": "DotProductSimilarity.__init__",
+  "params": [
+   "scale_output"
+  ],
+  "predictions": [
+   [
+    "List[float]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "dict"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "WyzePal/api",
+  "file_path": "wyzepal_bots/wyzepal_bots/bots/beeminder/beeminder.py",
+  "target": "get_beeminder_response",
+  "params": [
+   "message_content"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Dict[str, Any]"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "bytes"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "bayesbench/bayesbench",
+  "file_path": "bayesbench_stan/bayesbench_stan/__init__.py",
+  "target": "nuts",
+  "params": [
+   "method_specific_arguments"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Iterable[str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Mapping[str, Any]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "k8s-team/asynql",
+  "file_path": "asynql/gqlmodel.py",
+  "target": "_get_fields_from_annotations",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "Optional[str]"
+   ],
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Dict[str, Union[Field, GQLModel]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "PennyDreadfulMTG/Penny-Dreadful-Tools",
+  "file_path": "decksite/auth.py",
+  "target": "decorated_function",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "werkzeug.wrappers.Response"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Any"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "awslabs/gluon-ts",
+  "file_path": "src/gluonts/transform/_base.py",
+  "target": "MapTransformation.__call__",
+  "params": [
+   "data_it"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Iterable[DataEntry]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "ChrisCummins/phd",
+  "file_path": "programl/graph/format/py/graph_serializer.py",
+  "target": "SerializeInstructionsInProgramGraph",
+  "params": [
+   "max_nodes"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "T"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "datawire/kubernaut",
+  "file_path": "kubernaut/config/cmd.py",
+  "target": "remove_backend",
+  "params": [
+   "name_url"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "shashigowdak/zulip",
+  "file_path": "zerver/lib/url_preview/preview.py",
+  "target": "link_embed_data_from_cache",
+  "params": [
+   "url"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Iterable[Tuple[int, int]]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "Instagram/MonkeyType",
+  "file_path": "tests/util.py",
+  "target": "Dummy.a_property",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "bool"
+   ],
+   [
+    "Optional[types.FrameType]"
+   ],
+   [
+    "Tuple[str, str]"
+   ],
+   [
+    "Exception"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Optional[FrameType]"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "src-d/formatml",
+  "file_path": "formatml/modules/graph_encoders/ggnn.py",
+  "target": "GGNN.__init__",
+  "params": [
+   "out_feats"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "int"
+   ],
+   [
+    "List[int]"
+   ],
+   [
+    "torch.nn.Module"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "pyinv/damm32",
+  "file_path": "tests/utils.py",
+  "target": "random_string",
+  "params": [
+   "length"
+  ],
+  "predictions": [
+   [
+    "int"
+   ],
+   [
+    "Optional[int]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "int"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "waltermoreira/gmailchecker",
+  "file_path": "gmailchecker.py",
+  "target": "notify",
+  "params": [
+   "title"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Dict[str, str]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "tiangolo/full-stack-fastapi-postgresql",
+  "file_path": "{{cookiecutter.project_slug}}/backend/app/app/core/security.py",
+  "target": "verify_password",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "IO[str]"
+   ],
+   [
+    "BinaryIO"
+   ],
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mihirkale815/augment",
+  "file_path": "allennlp/allennlp/data/dataset_readers/conll2000.py",
+  "target": "Conll2000DatasetReader.__init__",
+  "params": [
+   "lazy"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "JustFixNYC/tenants2",
+  "file_path": "hpaction/hotdocs_cmp.py",
+  "target": "HDRepeatedVariables.py_prop_name",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "str"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "mihirkale815/augment",
+  "file_path": "allennlp/allennlp/semparse/worlds/text2sql_world.py",
+  "target": "Text2SqlWorld.get_action_sequence_and_all_actions",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "List[str]"
+   ],
+   [
+    "allennlp.data.vocabulary.Vocabulary"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Tuple[List[str], List[str]]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "lendingblock/lb-py",
+  "file_path": "lendingblock/component.py",
+  "target": "ReadComponent.get_list",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "dict"
+   ],
+   [
+    "BinaryIO"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "List[dict]"
+  ],
+  "cat": "builtins",
+  "generic": true
+ },
+ {
+  "repo_name": "turfaa/url-shortener-api",
+  "file_path": "url_shortener/services/ip_address.py",
+  "target": "IpAddressService.is_valid_ip",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ },
+ {
+  "repo_name": "rakitaj/daily-programmer",
+  "file_path": "challenge335/cribbage_tests.py",
+  "target": "CribbageTests.hand_0_nobs",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "str"
+   ],
+   [
+    "Tuple[Any, Any, Any]"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "Hand"
+  ],
+  "cat": "user-defined",
+  "generic": false
+ },
+ {
+  "repo_name": "Metatavu/reifer-monitor",
+  "file_path": "src/client_test.py",
+  "target": "FakeSensorSystem.proximity",
+  "params": [
+   "__RET__"
+  ],
+  "predictions": [
+   [
+    "bool"
+   ]
+  ],
+  "total_predictions": null,
+  "expects": [
+   "bool"
+  ],
+  "cat": "builtins",
+  "generic": false
+ }
+]

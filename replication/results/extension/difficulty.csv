@@ -1,0 +1,13 @@
+Model,Original rank,Targets,Improved,Worsened,Top-1 after (%)
+tiger,Rank 1,354,0,9,97.5
+tiger,Ranks 2-3,36,24,1,66.7
+tiger,Ranks 4-5,8,8,0,87.5
+tiger,Ranks 6-10,10,10,0,80.0
+tiger,Not in top 10,92,31,0,8.7
+llm_qwen2_5-coder_7b,Rank 1,397,0,1,99.7
+llm_qwen2_5-coder_7b,Ranks 2-3,30,28,0,86.7
+llm_qwen2_5-coder_7b,Not in top 10,73,15,0,9.6
+type4py,Rank 1,199,0,0,100.0
+type4py,Ranks 2-3,55,52,0,94.5
+type4py,Ranks 4-5,8,7,0,75.0
+type4py,Not in top 10,238,86,0,21.0

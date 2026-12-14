@@ -1,0 +1,5 @@
+Mode,Checker,Top-1 only with Pyright,Top-1 only with this checker,p (exact McNemar)
+rerank,mypy,4,6,0.754
+rerank,pyrefly,4,4,1
+both,mypy,4,16,0.0118
+both,pyrefly,3,4,1

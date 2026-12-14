@@ -1,0 +1,7 @@
+Run,n,No final ranking,Top-1 before,Top-1 after,Top-1 gain,Top-3 before,Top-3 after,Top-3 gain,Top-5 before,Top-5 after,Top-5 gain
+mypy_both,500,0,70.8,80.8,10.0,78.0,85.0,7.0,79.6,85.8,6.2
+mypy_rerank,500,0,70.8,77.0,6.2,78.0,80.6,2.6,79.6,81.4,1.8
+pyrefly_both,500,0,70.8,78.6,7.8,78.0,83.6,5.6,79.6,85.6,6.0
+pyrefly_rerank,500,0,70.8,76.6,5.8,78.0,80.4,2.4,79.6,81.2,1.6
+pyright_both,500,0,70.8,78.4,7.6,78.0,83.8,5.8,79.6,85.0,5.4
+pyright_rerank,500,0,70.8,76.6,5.8,78.0,81.0,3.0,79.6,81.2,1.6
