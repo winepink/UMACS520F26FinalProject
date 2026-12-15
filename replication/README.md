@@ -66,6 +66,12 @@ Full runs can take hours. Copy each completed result from `/content/vas_typecare
 
 The report compares Qwen and Type4Py with TIGER, then compares Pyright, mypy and Pyrefly on the same 500 targets. The reported Top-1 values are in [extension-summary.csv](results/extension-summary.csv). The report's vector graphs are [Figure 2](results/model-gains.pdf) and [Figure 3](results/checker-gains.pdf). The targets, per-target results, predictions and logs are in [results/extension](results/extension).
 
+To rebuild the report figures from the saved CSV files after installing `requirements.txt`:
+
+```sh
+python scripts/generate_report_figures.py
+```
+
 To rebuild the extension tables from the saved results:
 
 ```sh
