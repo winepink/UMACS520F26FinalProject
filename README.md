@@ -53,6 +53,12 @@ The separate TypeT5 run with both steps was interrupted, so the “Both” score
 
 The [shared 500-target extension summary](replication/results/extension-summary.csv) is also included, along with its [scripts and per-target results](replication/README.md#shared-500-target-extension).
 
+## Final files
+
+- [Report PDF](submission/Team_VAS_Final_Report.pdf)
+- [Slides PDF](submission/Team_VAS_Final_Slides.pdf)
+- [Editable slides](submission/Team_VAS_Final_Slides.pptx)
+
 ## Project files
 
 - [Analyze the TypeCare results](replication/analyze_typecare_results.ipynb) to explore model accuracy, component comparisons and TIGER rank changes.
